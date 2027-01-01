@@ -1,0 +1,9 @@
+{
+  "churches": [
+    { "id": "ch_002", "name": "Cathédrale Saint-Pierre-et-Saint-Paul de Nantes (Nantes Cathedral)", "city": "Nantes", "lat": 47.218, "lon": -1.5508 },
+    { "id": "ch_001", "name": "Notre-Dame de Paris", "city": "Paris", "lat": 48.853056, "lon": 2.35 }
+  ],
+  "incidents": [
+    { "id": "inc_002", "church_id": "ch_002", "incident_date": "2020-07-18" }
+  ]
+}

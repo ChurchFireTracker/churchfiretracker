@@ -1,0 +1,36 @@
+name: Pipeline CI
+
+on:
+  pull_request:
+    paths:
+      - "pipeline/**"
+      - ".github/workflows/pipeline-*.yml"
+      - "supabase/functions/**"
+      - "supabase/migrations/20270101110000_pipeline.sql"
+      - "supabase/migrations/20270101120000_pipeline_cron.sql"
+      - "supabase/config.toml"
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/**"
+      - ".github/workflows/pipeline-*.yml"
+      - "supabase/functions/**"
+      - "supabase/config.toml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: pipeline/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test

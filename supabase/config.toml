@@ -1,0 +1,14 @@
+# Edge Functions that pg_cron calls with x-cron-token.
+# verify_jwt is off because cron does not send a user JWT.
+
+[functions.ingest]
+verify_jwt = false
+
+[functions.wikidata]
+verify_jwt = false
+
+[functions.archive]
+verify_jwt = false
+
+[functions.linkcheck]
+verify_jwt = false
