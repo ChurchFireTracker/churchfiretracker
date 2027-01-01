@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_135",
+    "city": "Las Cruces",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "New Mexico",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_1036",
+        "url": "https://www.justice.gov/usao-nm/pr/las-cruces-man-charged-federal-firearms-offense-after-firing-shots-catholic-church",
+        "title": "Las Cruces Man Charged with Federal Firearms Offense After Firing Shots at Catholic Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, District of New Mexico",
+        "archive_url": "https://web.archive.org/web/20260831055720/https://www.justice.gov/usao-nm/pr/las-cruces-man-charged-federal-firearms-offense-after-firing-shots-catholic-church",
+        "source_type": "official_statement",
+        "published_at": "2026-08-03"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_135",
+    "data_notes": "Charged in federal court as of 2026-08-03; classified as suspected_criminal pending conviction. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "St. Genevieve's Catholic Church",
+    "description": "On May 4, 2026, a gunman fired multiple rounds into the front glass entrance of St. Genevieve's Catholic Church in Las Cruces, New Mexico, leaving five bullet holes in the doorway. Federal prosecutors charged Matthew Albain Alarcon in connection with the shooting.",
+    "country_iso2": "US",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2026-05-04",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2026-08-03",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:05.78414+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -106.77834,
+    "latitude": 32.31232
+  }
+}

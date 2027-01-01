@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in IL</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
-  <updated>2017-12-12T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <title>ChurchFireTracker incidents in Israel</title>
+  <link href="https://churchfiretracker.com/feed/il.xml" rel="self"/>
+  <updated>2023-02-02T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/il.xml</id>
+  <entry>
+    <title>Church of the Flagellation (2023-02-02)</title>
+    <link href="https://churchfiretracker.com/incident/inc_557/"/>
+    <id>https://churchfiretracker.com/incident/inc_557/</id>
+    <updated>2023-02-02T00:00:00Z</updated>
+    <summary>A wooden statue of Jesus inside the Church of the Flagellation in Jerusalem's Old City was toppled and damaged. Israeli police arrested a visiting tourist on suspicion of vandalizing the statue.</summary>
+  </entry>
+  <entry>
+    <title>Church of All Nations (Basilica of the Agony) (2020-12-04)</title>
+    <link href="https://churchfiretracker.com/incident/inc_556/"/>
+    <id>https://churchfiretracker.com/incident/inc_556/</id>
+    <updated>2020-12-10T00:00:00Z</updated>
+    <summary>An arsonist poured flammable liquid inside the Church of All Nations near the Garden of Gethsemane in East Jerusalem and ignited a fire that damaged wooden pews before being extinguished. Israeli police arrested a suspect at the scene and prosecutors later filed charges.</summary>
+  </entry>
   <entry>
     <title>Church of the Multiplication of the Loaves and Fishes (2015-06-18)</title>
     <link href="https://churchfiretracker.com/incident/inc_014/"/>

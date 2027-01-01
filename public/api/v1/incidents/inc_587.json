@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_587",
+    "city": "Chan Thar",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Sagaing",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4053",
+        "url": "https://www.ucanews.com/news/myanmar-junta-torches-century-old-catholic-church/100060",
+        "title": "Myanmar junta torches century-old Catholic church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "UCA News",
+        "archive_url": "http://web.archive.org/web/20250515224621/https://www.ucanews.com/news/myanmar-junta-torches-century-old-catholic-church/100060",
+        "source_type": "news",
+        "published_at": "2023-01-17"
+      },
+      {
+        "id": "src_4054",
+        "url": "https://www.rfa.org/english/news/myanmar/sagaing-church-arson-01172023054626.html",
+        "title": "Junta troops destroy 129-year-old church in Myanmar's Sagaing region",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Radio Free Asia",
+        "archive_url": "http://web.archive.org/web/20260929231300/https://www.rfa.org/english/news/myanmar/sagaing-church-arson-01172023054626.html",
+        "source_type": "news",
+        "published_at": "2023-01-17"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_587",
+    "data_notes": "Cause: suspected_criminal (local residents and church sources reported deliberate arson by military forces; no judicial finding). Severity: total_loss (roof, interior, and bells destroyed, only outer brick shell left).",
+    "year_built": 1894,
+    "church_name": "Assumption Church, Chan Thar",
+    "description": "The 129-year-old Assumption Church in Chan Thar village, Ye-U township, Sagaing region, was set ablaze and completely destroyed during a raid by Myanmar military troops and pro-military militia, according to local residents and church reports. Only the outer brick shell remained standing after the roof, interior pillars, and bells were destroyed.",
+    "country_iso2": "MM",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2023-01-15",
+    "incident_type": "fire",
+    "outcome_as_of": "2023-01-17",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:52.659393+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 95.433,
+    "latitude": 22.767
+  }
+}

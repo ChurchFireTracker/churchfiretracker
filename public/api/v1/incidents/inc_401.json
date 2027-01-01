@@ -1,0 +1,77 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_401",
+    "city": "Santiago",
+    "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BioBioChile",
+      "height": null,
+      "license": null,
+      "image_url": "https://media.biobiochile.cl/wp-content/uploads/2020/10/social-a_uno_1223145-600x315.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2020/10/18/incendio-se-registra-en-la-iglesia-de-carabineros-en-santiago-en-medio-de-manifestaciones.shtml"
+    },
+    "region": "Región Metropolitana",
+    "outcome": "arrested",
+    "sources": [
+      {
+        "id": "src_3002",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2020/10/18/incendio-se-registra-en-la-iglesia-de-carabineros-en-santiago-en-medio-de-manifestaciones.shtml",
+        "title": "Iglesia de Carabineros fue incendiada y saqueada durante manifestaciones",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "BioBioChile",
+        "archive_url": "https://web.archive.org/web/20240917180611/https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2020/10/18/incendio-se-registra-en-la-iglesia-de-carabineros-en-santiago-en-medio-de-manifestaciones.shtml",
+        "source_type": "news",
+        "published_at": "2020-10-18"
+      },
+      {
+        "id": "src_3003",
+        "url": "https://www.emol.com/noticias/Nacional/2020/10/18/1001070/Detenidos-incendio-iglesia-miembro-Armada.html",
+        "title": "Incendio en iglesia de Carabineros: Uno de los detenidos es funcionario de la Armada",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date"
+        ],
+        "publisher": "Emol",
+        "archive_url": "https://web.archive.org/web/20201031172606/https://www.emol.com/noticias/Nacional/2020/10/18/1001070/Detenidos-incendio-iglesia-miembro-Armada.html",
+        "source_type": "news",
+        "published_at": "2020-10-18"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_401",
+    "data_notes": "Cause: suspected_criminal per Carabineros reports of looting and arson. Outcome: arrested (police reported five to six arrests on Oct 18, 2020, including a Chilean Navy member).",
+    "year_built": null,
+    "church_name": "Iglesia de San Francisco de Borja",
+    "description": "Masked individuals broke into Iglesia de San Francisco de Borja, the institutional church of Carabineros in Santiago, looted furnishings for barricades, and set the building on fire during protests. After firefighters extinguished an initial blaze, the church burned again that night, destroying much of its interior.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2020-10-18",
+    "incident_type": "fire",
+    "outcome_as_of": "2020-10-18",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -70.6371616,
+    "latitude": -33.4396043
+  }
+}

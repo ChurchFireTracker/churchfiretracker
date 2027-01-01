@@ -1,0 +1,60 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_024",
+    "city": "Geita",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "ACI Africa",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.aciafrica.org/index.php/images/tanzania_1677737904_1705531674.webp?w=1200&amp;format=jpeg",
+      "license_url": null,
+      "source_page_url": "https://www.aciafrica.org/index.php/news/10041/desecrator-of-catholic-cathedral-in-tanzania-sentenced-to-three-years-in-prison"
+    },
+    "region": "Geita",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_050",
+        "url": "https://www.aciafrica.org/index.php/news/10041/desecrator-of-catholic-cathedral-in-tanzania-sentenced-to-three-years-in-prison",
+        "title": "Desecrator of Catholic Cathedral in Tanzania Sentenced to Three Years in Prison",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "ACI Africa",
+        "archive_url": "https://web.archive.org/web/20250617145909/https://www.aciafrica.org/index.php/news/10041/desecrator-of-catholic-cathedral-in-tanzania-sentenced-to-three-years-in-prison",
+        "source_type": "news",
+        "published_at": "2024-01-17"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_024",
+    "data_notes": "Type: vandalism because the reported harm is deliberate destruction of church property; the defendant was also charged with breaking and entering, but that charge failed because the charge sheet did not state the time of the offence. Cause: confirmed_criminal because the defendant was found guilty of damaging property and had confessed. Outcome: convicted and sentenced to three years in prison on January 16, 2024. Severity: minor_damage is a judgment call. The sources give the value of the destroyed property but do not describe which items or how much of the building was damaged; the cathedral was reopened after being blessed on March 18, 2023. Location: the GCatholic page for the cathedral gives a plus code that matches an OpenStreetMap catholic church in Geita town, so precision is approximate.",
+    "year_built": null,
+    "church_name": "Mary Queen of Peace Cathedral",
+    "description": "Mary Queen of Peace Cathedral in Geita was broken into during the night and church property was destroyed. The court found the defendant had destroyed church property worth about TZS 48.2 million.",
+    "country_iso2": "TZ",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2023-02-26",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2024-01-17",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": 32.240813,
+    "latitude": -2.878938
+  }
+}

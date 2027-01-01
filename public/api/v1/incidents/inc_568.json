@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_568",
+    "city": "Mardan",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Khyber Pakhtunkhwa",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4027",
+        "url": "https://www.ucanews.com/news/bishop-appeals-for-aid-after-arson-attack/61981",
+        "title": "Bishop appeals for aid after arson attack",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "UCA News",
+        "archive_url": "http://web.archive.org/web/20211204134447/https://www.ucanews.com/news/bishop-appeals-for-aid-after-arson-attack/61981",
+        "source_type": "news",
+        "published_at": "2012-10-08"
+      },
+      {
+        "id": "src_4028",
+        "url": "https://www.dawn.com/news/751171/mardan-christians-unhappy-with-security-demand-reconstruction-of-burnt-church",
+        "title": "Mardan Christians unhappy with security; demand reconstruction of burnt church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Dawn",
+        "archive_url": "http://web.archive.org/web/20250625051604/https://www.dawn.com/news/751171/mardan-christians-unhappy-with-security-demand-reconstruction-of-burnt-church",
+        "source_type": "news",
+        "published_at": "2012-09-22"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_568",
+    "data_notes": "Cause: suspected_criminal (mob arson during protests; no arrests/convictions reported in linked sources). Severity: total_loss (described as razed / burned down).",
+    "year_built": null,
+    "church_name": "Sarhadi Lutheran Church (Paul Lutheran Church)",
+    "description": "A mob set fire to the Sarhadi Lutheran Church (also referred to as Paul Lutheran Church) in Mardan during protests against an anti-Islam video, burning the church building down along with adjacent school and clergy residences.",
+    "country_iso2": "PK",
+    "denomination": "Lutheran",
+    "history_note": null,
+    "incident_date": "2012-09-21",
+    "incident_type": "fire",
+    "outcome_as_of": "2012-10-08",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 72.0404,
+    "latitude": 34.1986
+  }
+}

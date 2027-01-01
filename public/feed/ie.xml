@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Ireland</title>
+  <link href="https://churchfiretracker.com/feed/ie.xml" rel="self"/>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/ie.xml</id>
+  <entry>
+    <title>Our Lady Help of Christians (2025-07-14)</title>
+    <link href="https://churchfiretracker.com/incident/inc_026/"/>
+    <id>https://churchfiretracker.com/incident/inc_026/</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <summary>Two people entered Our Lady Help of Christians church on Navan Road in Cabra, Dublin, and damaged a cushion and a pew with cigarette burns. They broke into the sacristy and stole donation envelopes containing about €200.</summary>
+  </entry>
+  <entry>
+    <title>St Mel's Cathedral (2009-12-25)</title>
+    <link href="https://churchfiretracker.com/incident/inc_257/"/>
+    <id>https://churchfiretracker.com/incident/inc_257/</id>
+    <updated>2014-12-29T00:00:00Z</updated>
+    <summary>A fire broke out in a chimney flue in the heating system of St Mel's Cathedral in Longford on Christmas morning 2009, gutting the neo-classical cathedral to a shell and destroying historic artefacts. The cathedral was later reconstructed in a €30 million rebuilding project.</summary>
+  </entry>
+</feed>

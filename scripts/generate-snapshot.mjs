@@ -55,159 +55,119 @@ function parseCsv(text) {
   });
 }
 
-function emptyToNull(value) {
-  return value === "" || value == null ? null : value;
+function readSeedIds() {
+  return parseCsv(readFileSync(join(seedDir, "incidents.csv"), "utf8")).map((row) => row.id);
 }
 
-function readSeed(name) {
-  return parseCsv(readFileSync(join(seedDir, name), "utf8"));
+function isCompleteSnapshot(collection, seedIds) {
+  if (
+    !collection ||
+    collection.type !== "FeatureCollection" ||
+    !Array.isArray(collection.features)
+  ) {
+    return false;
+  }
+  if (collection.features.length === 0) {
+    return false;
+  }
+
+  const ids = [];
+  for (const feature of collection.features) {
+    const props = feature?.properties;
+    if (!feature?.id || !props?.church_name || !props?.description) {
+      return false;
+    }
+    if (!Array.isArray(props.sources) || props.sources.length === 0) {
+      return false;
+    }
+    ids.push(feature.id);
+  }
+
+  const idSet = new Set(ids);
+  const seedOnly = ids.length === seedIds.length && seedIds.every((id) => idSet.has(id));
+  return !seedOnly;
 }
 
-function snapshotFromSeed() {
-  const churches = new Map(readSeed("churches.csv").map((row) => [row.id, row]));
-  const sources = new Map(readSeed("sources.csv").map((row) => [row.id, row]));
-  const links = readSeed("incident_sources.csv");
-  const incidents = readSeed("incidents.csv");
-
-  const features = incidents
-    .map((incident) => {
-      const church = churches.get(incident.church_id);
-      if (!church) {
-        throw new Error(`Missing church ${incident.church_id} for ${incident.id}`);
-      }
-      const incidentSources = links
-        .filter((link) => link.incident_id === incident.id)
-        .map((link) => {
-          const source = sources.get(link.source_id);
-          if (!source) {
-            throw new Error(`Missing source ${link.source_id} for ${incident.id}`);
-          }
-          return {
-            id: source.id,
-            url: source.url,
-            archive_url: emptyToNull(source.archive_url),
-            publisher: source.publisher,
-            title: source.title,
-            published_at: emptyToNull(source.published_at),
-            source_type: source.source_type,
-            language: emptyToNull(source.language),
-            supports: link.supports.split(";").filter(Boolean),
-          };
-        })
-        .sort((a, b) => a.id.localeCompare(b.id));
-
-      if (!incident.incident_type) {
-        throw new Error(`${incident.id} is missing incident_type`);
-      }
-      if (
-        incident.cause === "accidental" &&
-        incident.incident_type !== "fire" &&
-        incident.incident_type !== "explosion"
-      ) {
-        throw new Error(`${incident.id} cannot be accidental for type ${incident.incident_type}`);
-      }
-
-      const supports = new Set(incidentSources.flatMap((source) => source.supports));
-      for (const field of ["description", "cause", "severity"]) {
-        if (!supports.has(field)) {
-          throw new Error(`${incident.id} cannot be published: sources do not support ${field}`);
-        }
-      }
-
-      return {
-        type: "Feature",
-        id: incident.id,
-        geometry: {
-          type: "Point",
-          coordinates: [Number(church.lon), Number(church.lat)],
-        },
-        properties: {
-          id: incident.id,
-          church_id: church.id,
-          church_name: church.name,
-          denomination: emptyToNull(church.denomination),
-          country_iso2: church.country_iso2,
-          region: emptyToNull(church.region),
-          city: emptyToNull(church.city),
-          location_precision: church.location_precision,
-          incident_date: incident.incident_date,
-          date_precision: incident.date_precision,
-          incident_type: incident.incident_type,
-          description: incident.description,
-          cause: incident.cause,
-          severity: incident.severity,
-          outcome: incident.outcome,
-          outcome_as_of: emptyToNull(incident.outcome_as_of),
-          data_notes: emptyToNull(incident.data_notes),
-          last_verified_at: null,
-          year_built: church.year_built === "" ? null : Number(church.year_built),
-          year_built_note: null,
-          history_note: null,
-          history_source_id: null,
-          image: null,
-          sources: incidentSources,
-        },
-      };
-    })
-    .sort((a, b) => {
-      const byDate = a.properties.incident_date.localeCompare(b.properties.incident_date);
-      return byDate !== 0 ? byDate : a.id.localeCompare(b.id);
-    });
-
-  return { type: "FeatureCollection", features };
+function readExistingSnapshot() {
+  if (!existsSync(outFile)) return null;
+  try {
+    return JSON.parse(readFileSync(outFile, "utf8"));
+  } catch {
+    return null;
+  }
 }
 
 async function snapshotFromSupabase() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   if (!url || !key) {
-    return null;
+    throw new Error("Supabase credentials are missing");
   }
 
-  const response = await fetch(`${url.replace(/\/$/, "")}/rest/v1/rpc/public_incidents_geojson`, {
-    method: "POST",
-    headers: {
-      apikey: key,
-      Authorization: `Bearer ${key}`,
-      "Content-Type": "application/json",
-    },
-    body: "{}",
-  });
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch(`${url.replace(/\/$/, "")}/rest/v1/rpc/public_incidents_geojson`, {
+      method: "POST",
+      headers: {
+        apikey: key,
+        Authorization: `Bearer ${key}`,
+        "Content-Type": "application/json",
+      },
+      body: "{}",
+      signal: controller.signal,
+    });
 
-  if (!response.ok) {
-    throw new Error(`Supabase snapshot request failed: ${response.status}`);
-  }
+    if (!response.ok) {
+      throw new Error(`Supabase snapshot request failed: ${response.status}`);
+    }
 
-  const data = await response.json();
-  if (!data || data.type !== "FeatureCollection" || !Array.isArray(data.features)) {
-    throw new Error("Supabase snapshot was not a GeoJSON FeatureCollection");
+    const data = await response.json();
+    if (!data || data.type !== "FeatureCollection" || !Array.isArray(data.features)) {
+      throw new Error("Supabase snapshot was not a GeoJSON FeatureCollection");
+    }
+    return data;
+  } finally {
+    clearTimeout(timer);
   }
-  return data;
+}
+
+function writeSnapshot(collection, origin) {
+  const payload = {
+    ...collection,
+    generated_at: new Date().toISOString(),
+  };
+  mkdirSync(dirname(outFile), { recursive: true });
+  writeFileSync(outFile, `${JSON.stringify(payload)}\n`);
+  console.log(
+    `Wrote ${collection.features.length} published incidents to public/data/incidents.geojson from ${origin}`,
+  );
 }
 
 async function main() {
-  mkdirSync(dirname(outFile), { recursive: true });
-  let collection = null;
-  let origin = "seed";
+  const seedIds = readSeedIds();
+  const existing = readExistingSnapshot();
 
   try {
-    collection = await snapshotFromSupabase();
-    if (collection) {
-      origin = "supabase";
+    const live = await snapshotFromSupabase();
+    if (!Array.isArray(live.features) || live.features.length === 0) {
+      throw new Error("Live snapshot was empty");
     }
+    writeSnapshot(live, "supabase");
+    return;
   } catch (error) {
-    console.warn(`Live snapshot unavailable, using seed CSVs: ${error.message}`);
+    const message = error instanceof Error ? error.message : String(error);
+    if (isCompleteSnapshot(existing, seedIds)) {
+      console.warn(
+        `Live snapshot unavailable (${message}); keeping the committed complete snapshot.`,
+      );
+      return;
+    }
+    console.error(
+      `Live snapshot unavailable (${message}) and no complete committed snapshot is present. Refusing to publish the seed dataset.`,
+    );
+    process.exit(1);
   }
-
-  if (!collection) {
-    collection = snapshotFromSeed();
-  }
-
-  writeFileSync(outFile, `${JSON.stringify(collection)}\n`);
-  const existing = existsSync(outFile);
-  console.log(
-    `Wrote ${collection.features.length} published incidents to public/data/incidents.geojson from ${origin}${existing ? "" : ""}`,
-  );
 }
 
 main().catch((error) => {

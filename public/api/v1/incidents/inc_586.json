@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_586",
+    "city": "Manila",
+    "cause": "undetermined",
+    "image": null,
+    "region": "Metro Manila",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4051",
+        "url": "https://www.ucanews.com/news/fire-engulfs-centuries-old-philippine-church/88751",
+        "title": "Fire engulfs centuries old Philippine church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "UCA News",
+        "archive_url": "http://web.archive.org/web/20240421022549/https://www.ucanews.com/news/fire-engulfs-centuries-old-philippine-church/88751",
+        "source_type": "news",
+        "published_at": "2020-07-13"
+      },
+      {
+        "id": "src_4052",
+        "url": "https://newsinfo.inquirer.net/1305875/centuries-old-sto-nino-image-lost-in-pandacan-church-fire",
+        "title": "Centuries-old Santo Niño image lost in Pandacan church fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Philippine Daily Inquirer",
+        "archive_url": "http://web.archive.org/web/20211231001630/https://newsinfo.inquirer.net/1305875/centuries-old-sto-nino-image-lost-in-pandacan-church-fire",
+        "source_type": "news",
+        "published_at": "2020-07-13"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_586",
+    "data_notes": "Cause: undetermined (linked sources state the fire started on the second floor but do not report an official final cause). Severity: total_loss (interior gutted and historic church destroyed).",
+    "year_built": 1732,
+    "church_name": "Santo Niño de Pandacan Parish Church",
+    "description": "A fire broke out on the second floor of the centuries-old Santo Niño de Pandacan Parish Church in Manila on July 10, 2020, gutting the church's wooden interior and destroying its 400-year-old statue of the Child Jesus along with historic religious artifacts.",
+    "country_iso2": "PH",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2020-07-10",
+    "incident_type": "fire",
+    "outcome_as_of": "2020-07-13",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:52.659393+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 121.0067,
+    "latitude": 14.5882
+  }
+}

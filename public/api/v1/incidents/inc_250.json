@@ -1,0 +1,75 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_250",
+    "city": "Rautjärvi",
+    "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Yle News",
+      "height": null,
+      "license": null,
+      "image_url": "https://img.img-cdn.yle.fi/crop_extract,w_4638,h_2608,x_1,y_275/crop_fill,w_1200,h_628/f_auto/39-105294263a846f61dae2/1672049326",
+      "license_url": null,
+      "source_page_url": "https://yle.fi/a/74-20010317"
+    },
+    "region": "South Karelia",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2000",
+        "url": "https://yle.fi/a/74-20010317",
+        "title": "Fire burns South Karelian church to the ground",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Yle News",
+        "archive_url": "https://web.archive.org/web/20241230043750/https://yle.fi/a/74-20010317",
+        "source_type": "news",
+        "published_at": "2022-12-25"
+      },
+      {
+        "id": "src_2001",
+        "url": "https://yle.fi/a/74-20010385",
+        "title": "Police suspect elderly man set Rautjärvi church on fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date"
+        ],
+        "publisher": "Yle News",
+        "archive_url": "https://web.archive.org/web/20241229201926/https://yle.fi/a/74-20010385",
+        "source_type": "news",
+        "published_at": "2022-12-27"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_250",
+    "data_notes": "Cause recorded as suspected_criminal because police suspected arson by an elderly man who died in a second fire the same day; no criminal conviction was possible. Coordinates from Wikidata (Q17114835).",
+    "year_built": null,
+    "church_name": "Rautjärvi Church (Rautjärven kirkko)",
+    "description": "A fire broke out at the historic wooden Rautjärvi Church during a Christmas Day morning service, burning the building to the ground. Police launched an investigation into suspected arson and said they suspected an elderly man found dead at a second fire nearby was responsible.",
+    "country_iso2": "FI",
+    "denomination": "Evangelical Lutheran",
+    "history_note": null,
+    "incident_date": "2022-12-25",
+    "incident_type": "fire",
+    "outcome_as_of": "2022-12-27",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 29.13025599,
+    "latitude": 61.299532
+  }
+}

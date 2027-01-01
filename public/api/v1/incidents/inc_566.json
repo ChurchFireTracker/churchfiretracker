@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_566",
+    "city": "Quetta",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Balochistan",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4023",
+        "url": "https://www.bbc.com/news/world-asia-42383436",
+        "title": "Deadly attack on Methodist church in Pakistan",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20251112050200/https://www.bbc.com/news/world-asia-42383436",
+        "source_type": "news",
+        "published_at": "2017-12-18"
+      },
+      {
+        "id": "src_4024",
+        "url": "https://www.dawn.com/news/1377184",
+        "title": "9 killed in suicide attack on Quetta's Bethel Memorial Methodist Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "Dawn",
+        "archive_url": "http://web.archive.org/web/20250808082140/https://www.dawn.com/news/1377184",
+        "source_type": "news",
+        "published_at": "2017-12-17"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_566",
+    "data_notes": "Cause: confirmed_criminal per Balochistan Home Minister and ISIS claim of responsibility.",
+    "year_built": null,
+    "church_name": "Bethel Memorial Methodist Church",
+    "description": "Militants attacked Bethel Memorial Methodist Church in Quetta during a Sunday service, with one attacker detonating a suicide vest at the entrance and damaging the church compound. Balochistan officials confirmed the bombing, and the Islamic State group claimed responsibility.",
+    "country_iso2": "PK",
+    "denomination": "Methodist",
+    "history_note": null,
+    "incident_date": "2017-12-17",
+    "incident_type": "explosion",
+    "outcome_as_of": "2017-12-18",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 67.0112,
+    "latitude": 30.1897
+  }
+}

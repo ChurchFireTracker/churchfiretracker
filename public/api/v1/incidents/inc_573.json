@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_573",
+    "city": "New Delhi",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Delhi",
+    "outcome": "arrested",
+    "sources": [
+      {
+        "id": "src_4035",
+        "url": "https://www.thehindu.com/news/cities/Delhi/vikaspuri-vandalism-three-arrested/article6792813.ece",
+        "title": "Vikaspuri vandalism: three arrested",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "The Hindu",
+        "archive_url": "http://web.archive.org/web/20250815113103/https://www.thehindu.com/news/cities/Delhi/vikaspuri-vandalism-three-arrested/article6792813.ece",
+        "source_type": "news",
+        "published_at": "2015-01-16"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_573",
+    "data_notes": "Cause: suspected_criminal (three suspects arrested by Delhi Police based on CCTV footage). Severity: minor_damage (grotto glass broken and statue toppled).",
+    "year_built": null,
+    "church_name": "Church of Our Lady of Graces, Vikaspuri",
+    "description": "Assailants broke the glass frame of the outdoor grotto and toppled a statue at the Church of Our Lady of Graces in West Delhi's Vikaspuri early on January 14, 2015. Delhi Police arrested three men after reviewing CCTV footage.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2015-01-14",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2015-01-16",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 77.0715,
+    "latitude": 28.6378
+  }
+}

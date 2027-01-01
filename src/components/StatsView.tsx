@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { loadIncidents } from "@/lib/load-incidents";
+import { formatSavedDataDate, loadIncidents } from "@/lib/load-incidents";
+import { OUTCOME_LABELS, SEVERITY_LABELS, causeLabel, incidentTypeLabel } from "@/lib/labels";
 import {
   countsByCause,
   countsByCountry,
@@ -29,7 +30,8 @@ function downloadCsv(incidents: IncidentFeature[]) {
     ...incidents.map((incident) =>
       header
         .map((key) => {
-          const value = String(incident.properties[key as keyof typeof incident.properties] ?? "");
+          const raw = incident.properties[key as keyof typeof incident.properties];
+          const value = csvLabel(key, raw, incident);
           return `"${value.replaceAll('"', '""')}"`;
         })
         .join(","),
@@ -42,6 +44,28 @@ function downloadCsv(incidents: IncidentFeature[]) {
   link.download = "churchfiretracker-incidents.csv";
   link.click();
   URL.revokeObjectURL(url);
+}
+
+function csvLabel(key: string, raw: unknown, incident: IncidentFeature): string {
+  if (key === "incident_type" && typeof raw === "string") {
+    return incidentTypeLabel(raw as IncidentFeature["properties"]["incident_type"]);
+  }
+  if (key === "cause" && typeof raw === "string") {
+    return causeLabel(
+      raw as IncidentFeature["properties"]["cause"],
+      incident.properties.incident_type,
+    );
+  }
+  if (key === "severity" && typeof raw === "string") {
+    return SEVERITY_LABELS[raw as IncidentFeature["properties"]["severity"]] ?? String(raw);
+  }
+  if (key === "outcome" && typeof raw === "string") {
+    return OUTCOME_LABELS[raw as IncidentFeature["properties"]["outcome"]] ?? String(raw);
+  }
+  if (key === "country_iso2" && typeof raw === "string") {
+    return countryName(raw);
+  }
+  return String(raw ?? "");
 }
 
 function ChartBlock({ title, rows }: { title: string; rows: CountRow[] }) {
@@ -96,14 +120,19 @@ function ChartBlock({ title, rows }: { title: string; rows: CountRow[] }) {
 
 export function StatsView({ initialIncidents }: { initialIncidents: IncidentFeature[] }) {
   const [incidents, setIncidents] = useState<IncidentFeature[]>(initialIncidents);
-  const [error, setError] = useState<string | null>(null);
+  const [savedNotice, setSavedNotice] = useState<string | null>(null);
 
   useEffect(() => {
     loadIncidents()
       .then((result) => {
-        if (result.origin === "live") setIncidents(result.collection.features);
+        setIncidents(result.collection.features);
+        if (result.origin === "snapshot") {
+          setSavedNotice(`Showing saved data from ${formatSavedDataDate(result.savedAt)}.`);
+        } else {
+          setSavedNotice(null);
+        }
       })
-      .catch(() => setError("Published incident data could not be loaded."));
+      .catch(() => setSavedNotice("Showing saved data from an earlier build."));
   }, []);
 
   const years = useMemo(() => countsByYear(incidents), [incidents]);
@@ -119,7 +148,7 @@ export function StatsView({ initialIncidents }: { initialIncidents: IncidentFeat
         Published incidents only. Each chart has a table, and the current published set can be
         downloaded as CSV.
       </p>
-      {error ? <p>{error}</p> : null}
+      {savedNotice ? <p className="snapshot-note">{savedNotice}</p> : null}
       <div className="stat-grid">
         <div className="stat-card">
           <p className="muted">Published incidents</p>
@@ -165,31 +194,33 @@ function CoverageTable({ incidents }: { incidents: IncidentFeature[] }) {
         This dataset reflects available reporting. It is not a census of every church fire or
         criminal attack.
       </p>
-      <table>
-        <caption>Incident count and highest source tier by country</caption>
-        <thead>
-          <tr>
-            <th scope="col">Country</th>
-            <th scope="col">Incidents</th>
-            <th scope="col">Court record</th>
-            <th scope="col">Investigators</th>
-            <th scope="col">Official statement</th>
-            <th scope="col">News only</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((row) => (
-            <tr key={row.key}>
-              <td>{countryName(row.key)}</td>
-              <td>{row.count}</td>
-              <td>{row.tiers.court}</td>
-              <td>{row.tiers.investigators}</td>
-              <td>{row.tiers.official}</td>
-              <td>{row.tiers.news}</td>
+      <div className="table-scroll">
+        <table>
+          <caption>Incident count and highest source tier by country</caption>
+          <thead>
+            <tr>
+              <th scope="col">Country</th>
+              <th scope="col">Incidents</th>
+              <th scope="col">Court record</th>
+              <th scope="col">Investigators</th>
+              <th scope="col">Official statement</th>
+              <th scope="col">News only</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {rows.map((row) => (
+              <tr key={row.key}>
+                <td>{countryName(row.key)}</td>
+                <td>{row.count}</td>
+                <td>{row.tiers.court}</td>
+                <td>{row.tiers.investigators}</td>
+                <td>{row.tiers.official}</td>
+                <td>{row.tiers.news}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       <p className="muted">
         {EVIDENCE_LABELS.news} means the highest linked source is a news report.
       </p>

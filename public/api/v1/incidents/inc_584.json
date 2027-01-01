@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_584",
+    "city": "Surakarta",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Central Java",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4048",
+        "url": "https://www.bbc.com/news/world-asia-pacific-15051334",
+        "title": "Indonesia suicide church bomber kills at least one",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20250825011801/https://www.bbc.com/news/world-asia-pacific-15051334",
+        "source_type": "news",
+        "published_at": "2011-09-25"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_584",
+    "data_notes": "Cause: confirmed_criminal per Indonesian security minister and police statements identifying a suicide bombing. Severity: minor_damage (recorded conservatively; blast occurred at entrance).",
+    "year_built": null,
+    "church_name": "Bethel Injil Sepenuh Church (GBIS Kepunton)",
+    "description": "A suicide bomber detonated an explosive device near the entrance of Bethel Injil Sepenuh Church (GBIS Kepunton) in Solo, Central Java, as worshippers exited a Sunday service, damaging the church entrance.",
+    "country_iso2": "ID",
+    "denomination": "Pentecostal",
+    "history_note": null,
+    "incident_date": "2011-09-25",
+    "incident_type": "explosion",
+    "outcome_as_of": "2011-09-25",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:52.659393+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": 110.835,
+    "latitude": -7.567
+  }
+}

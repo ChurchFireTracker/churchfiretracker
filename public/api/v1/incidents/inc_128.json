@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_128",
+    "city": "Calgary",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Alberta",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1029",
+        "url": "https://www.cbc.ca/news/canada/calgary/calgary-vandal-churches-red-paint-residential-school-graves-1.6832319",
+        "title": "Red paint vandal who hit 4 churches after residential school graves found gets 3 months",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20261011161119/https://www.cbc.ca/news/canada/calgary/calgary-vandal-churches-red-paint-residential-school-graves-1.6832319",
+        "source_type": "news",
+        "published_at": "2023-05-04"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_128",
+    "data_notes": "Rodriguez-Huerta pleaded guilty to hate-motivated mischief and was sentenced on 2023-05-04 to a three-month conditional sentence and nine months probation. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Grace Presbyterian Church",
+    "description": "In the early morning of July 1, 2021, Sebastian Rodriguez-Huerta vandalized Grace Presbyterian Church in Calgary, Alberta, spraying red paint on the building as part of a four-church vandalism spree.",
+    "country_iso2": "CA",
+    "denomination": "Presbyterian",
+    "history_note": null,
+    "incident_date": "2021-07-01",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2023-05-04",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:06:23.603034+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -114.08529,
+    "latitude": 51.05011
+  }
+}

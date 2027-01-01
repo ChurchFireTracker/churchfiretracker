@@ -1,0 +1,60 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_100",
+    "city": "Wiggins",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "U.S. Department of Justice",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "license_url": null,
+      "source_page_url": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-federal-civil-rights-and-arson-charges-setting-fire-mormon-church"
+    },
+    "region": "Mississippi",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1000",
+        "url": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-federal-civil-rights-and-arson-charges-setting-fire-mormon-church",
+        "title": "Mississippi Man Sentenced for Federal Civil Rights and Arson Charges for Setting Fire to Mormon Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Department of Justice",
+        "archive_url": "https://web.archive.org/web/20260814225619/https://www.justice.gov/opa/pr/mississippi-man-sentenced-federal-civil-rights-and-arson-charges-setting-fire-mormon-church",
+        "source_type": "official_statement",
+        "published_at": "2026-02-03"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_100",
+    "data_notes": "Covers both July 5 and July 7, 2024 arsons by the same defendant as one prosecuted episode. Convicted at federal jury trial in September 2025 and sentenced to 360 months on 2026-02-03. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "The Church of Jesus Christ of Latter-day Saints (Wiggins)",
+    "description": "On July 5 and July 7, 2024, Stefan Day Rowold broke into the Church of Jesus Christ of Latter-day Saints building in Wiggins, Mississippi, vandalized interior walls, and set two fires inside the building. Fire damage prevented the congregation from holding services in the building for months, with court-ordered restitution of $176,564.",
+    "country_iso2": "US",
+    "denomination": "Church of Jesus Christ of Latter-day Saints",
+    "history_note": null,
+    "incident_date": "2024-07-05",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-02-03",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -89.13533,
+    "latitude": 30.85824
+  }
+}

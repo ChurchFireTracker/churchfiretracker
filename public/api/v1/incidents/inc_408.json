@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_408",
+    "city": "Freire",
+    "cause": "undetermined",
+    "image": null,
+    "region": "La Araucanía",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3017",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2022/05/18/carabineros-descarta-intencionalidad-en-incendio-que-destruyo-iglesia-en-ruta-entre-freire-y-radal.shtml",
+        "title": "Carabineros descarta intencionalidad en incendio que destruyó iglesia en ruta entre Freire y Radal",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BioBioChile",
+        "archive_url": "https://web.archive.org/web/20260123195857/https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2022/05/18/carabineros-descarta-intencionalidad-en-incendio-que-destruyo-iglesia-en-ruta-entre-freire-y-radal.shtml",
+        "source_type": "news",
+        "published_at": "2022-05-18"
+      },
+      {
+        "id": "src_3018",
+        "url": "https://www.vidanuevadigital.com/2022/05/20/chile-incendio-destruye-capilla-en-la-araucania/",
+        "title": "Chile: un incendio destruye capilla en La Araucanía",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Vida Nueva Digital",
+        "archive_url": "https://web.archive.org/web/20250916101536/https://www.vidanuevadigital.com/2022/05/20/chile-incendio-destruye-capilla-en-la-araucania/",
+        "source_type": "news",
+        "published_at": "2022-05-20"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_408",
+    "data_notes": "Cause: undetermined because Carabineros ruled out intentional third-party involvement in initial inquiries but sources did not report a definitive accidental ignition source.",
+    "year_built": 1953,
+    "church_name": "Capilla Nuestra Señora de Fátima (Allipén)",
+    "description": "An early-morning fire completely destroyed Capilla Nuestra Señora de Fátima in the Allipén area along the road between Freire and Radal. Carabineros stated that initial investigative findings ruled out intentional third-party involvement.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2022-05-18",
+    "incident_type": "fire",
+    "outcome_as_of": "2022-05-20",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": -72.4705195,
+    "latitude": -38.981895
+  }
+}

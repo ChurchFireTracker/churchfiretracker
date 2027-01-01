@@ -1,0 +1,74 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_400",
+    "city": "Santiago",
+    "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Emol",
+      "height": null,
+      "license": null,
+      "image_url": "https://static.emol.cl/emol50/Fotos/2020/10/18/file_20201018201000.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.emol.com/noticias/Nacional/2020/10/18/1001061/incendio-iglesia-Asuncion-bomberos.html"
+    },
+    "region": "Región Metropolitana",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3000",
+        "url": "https://www.emol.com/noticias/Nacional/2020/10/18/1001061/incendio-iglesia-Asuncion-bomberos.html",
+        "title": "Incendian iglesia de la Asunción en Santiago Centro: Se derrumbó el campanario",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Emol",
+        "archive_url": "https://web.archive.org/web/20240601161247/https://www.emol.com/noticias/Nacional/2020/10/18/1001061/incendio-iglesia-Asuncion-bomberos.html",
+        "source_type": "news",
+        "published_at": "2020-10-18"
+      },
+      {
+        "id": "src_3001",
+        "url": "https://www.cde.cl/cde-valora-sentencias-que-rechazan-demandas-contra-el-estado-por-incendios-en-las-iglesias-la-veracruz-y-de-la-asuncion-durante-el-estallido-social/",
+        "title": "CDE valora sentencias que rechazan demandas contra el Estado por incendios en las iglesias la Veracruz y La Asunción durante el Estallido Social",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "date"
+        ],
+        "publisher": "Consejo de Defensa del Estado (Chile)",
+        "archive_url": "https://web.archive.org/web/20260816034557/https://www.cde.cl/cde-valora-sentencias-que-rechazan-demandas-contra-el-estado-por-incendios-en-las-iglesias-la-veracruz-y-de-la-asuncion-durante-el-estallido-social/",
+        "source_type": "official_statement",
+        "published_at": "2026-05-05"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_400",
+    "data_notes": "Cause: suspected_criminal based on news and state defense council reports describing an arson attack during protests; no criminal conviction reported in sources. Severity: major_damage because the bell tower collapsed and interior burned heavily while the parish later underwent rehabilitation.",
+    "year_built": null,
+    "church_name": "Parroquia de la Asunción",
+    "description": "A fire was set at Parroquia de la Asunción in central Santiago during protests marking the anniversary of the October 2019 unrest. The blaze engulfed much of the church and caused its bell tower to collapse.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2020-10-18",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-05-05",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -70.6510671,
+    "latitude": -33.4376995
+  }
+}

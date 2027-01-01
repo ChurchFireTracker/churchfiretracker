@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_103",
+    "city": "Rockford",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Illinois",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1003",
+        "url": "https://www.justice.gov/usao-ndil/pr/man-sentenced-five-years-prison-setting-fire-two-rockford-churches",
+        "title": "Man Sentenced to Five Years in Prison for Setting Fire to Two Rockford Churches",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Northern District of Illinois",
+        "archive_url": "https://web.archive.org/web/20260715175428/https://www.justice.gov/usao-ndil/pr/man-sentenced-five-years-prison-setting-fire-two-rockford-churches",
+        "source_type": "official_statement",
+        "published_at": "2026-04-07"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_103",
+    "data_notes": "Severity recorded as minor_damage as the DOJ release reports combined damage over $35,000 across two churches without reporting structural loss. Sentenced to five years on 2026-04-07. Exact address geocoded via US Census Geocoder.",
+    "year_built": null,
+    "church_name": "Bethesda Covenant Church",
+    "description": "On October 19, 2022, Marzavious Thomas poured gasoline on the entrance doors and ground at Bethesda Covenant Church in Rockford, Illinois, and ignited a fire. Combined damage across Bethesda Covenant Church and a second Rockford church targeted the same day exceeded $35,000.",
+    "country_iso2": "US",
+    "denomination": "Evangelical Covenant",
+    "history_note": null,
+    "incident_date": "2022-10-19",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-04-07",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -89.06182987,
+    "latitude": 42.266944213
+  }
+}

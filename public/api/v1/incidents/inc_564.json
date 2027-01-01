@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_564",
+    "city": "Lahore",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Punjab",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4021",
+        "url": "https://www.nation.com.pk/16-Mar-2015/taliban-bombers-kill-15-at-two-lahore-churches",
+        "title": "Taliban bombers kill 15 at two Lahore churches",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Nation",
+        "archive_url": "http://web.archive.org/web/20250225174003/https://www.nation.com.pk/16-Mar-2015/taliban-bombers-kill-15-at-two-lahore-churches",
+        "source_type": "news",
+        "published_at": "2015-03-16"
+      },
+      {
+        "id": "src_4022",
+        "url": "https://www.asianews.it/en/south-asia/pakistan/lahore-14-dead-and-more-than-70-wounded-in-taliban-attack-against-two-christian-churches",
+        "title": "Lahore: 14 dead and more than 70 wounded in Taliban attack against two Christian churches",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "AsiaNews",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2015-03-15"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_564",
+    "data_notes": "One of two coordinated Youhanabad church bombings on March 15, 2015. Cause: confirmed_criminal per Punjab police and Taliban claim.",
+    "year_built": null,
+    "church_name": "St. John's Catholic Church, Youhanabad",
+    "description": "A suicide bomber detonated explosives at the entrance of St. John's Catholic Church in Lahore's Youhanabad neighborhood during Sunday services, damaging the church gate and exterior. Taliban-linked militants claimed responsibility for the twin church bombings.",
+    "country_iso2": "PK",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2015-03-15",
+    "incident_type": "explosion",
+    "outcome_as_of": "2015-03-16",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": 74.3575,
+    "latitude": 31.4253
+  }
+}

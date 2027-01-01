@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_132",
+    "city": "Nashville",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Tennessee",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1033",
+        "url": "https://www.justice.gov/usao-mdtn/pr/nashville-man-sentenced-federal-prison-series-church-arsons",
+        "title": "Nashville Man Sentenced To Federal Prison For Series Of Church Arsons",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Middle District of Tennessee",
+        "archive_url": "https://web.archive.org/web/20260615093246/https://www.justice.gov/usao-mdtn/pr/nashville-man-sentenced-federal-prison-series-church-arsons",
+        "source_type": "official_statement",
+        "published_at": "2022-02-16"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_132",
+    "data_notes": "Fox pleaded guilty on 2021-10-20 and was sentenced to seven years in federal prison on 2022-02-16. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Saint Ignatius of Antioch Catholic Church",
+    "description": "On June 25, 2019, Alan Douglas Fox intentionally set fire to Saint Ignatius of Antioch Catholic Church in Nashville, Tennessee, as part of a four-church arson spree. The fire caused significant damage to the church.",
+    "country_iso2": "US",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-06-25",
+    "incident_type": "fire",
+    "outcome_as_of": "2022-02-16",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:05.78414+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -86.78444,
+    "latitude": 36.16589
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_415",
+    "city": "St Kilda East",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Victoria",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3027",
+        "url": "https://www.bbc.com/news/world-australia-32126847",
+        "title": "Victoria police probe church fires",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "https://web.archive.org/web/20260418050213/https://www.bbc.com/news/world-australia-32126847",
+        "source_type": "news",
+        "published_at": "2015-04-01"
+      },
+      {
+        "id": "src_3028",
+        "url": "https://www.news.com.au/national/crime/melbourne-church-blaze-sites-house-shameful-history-of-abuse/news-story/b23939b06ee6e1614df3964cf9190ee8",
+        "title": "Melbourne church blaze sites house shameful history of abuse",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "news.com.au",
+        "archive_url": "https://web.archive.org/web/20260103062857/https://www.news.com.au/national/crime/melbourne-church-blaze-sites-house-shameful-history-of-abuse/news-story/b23939b06ee6e1614df3964cf9190ee8",
+        "source_type": "news",
+        "published_at": "2015-04-02"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_415",
+    "data_notes": "Cause: suspected_criminal per Victoria Police treating the fire as suspicious. Severity: minor_damage (conservative; sources report the church was damaged without indicating major structural loss).",
+    "year_built": null,
+    "church_name": "St Mary's Catholic Church (St Kilda East)",
+    "description": "A suspicious fire damaged St Mary's Catholic Church in St Kilda East, Melbourne, on the same day as a fire at St James Church in Brighton. Victoria Police investigated both blazes alongside a third church fire in Dandenong.",
+    "country_iso2": "AU",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2015-03-30",
+    "incident_type": "fire",
+    "outcome_as_of": "2015-04-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 145.0021657,
+    "latitude": -37.8668218
+  }
+}

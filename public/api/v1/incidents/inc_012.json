@@ -3,67 +3,55 @@
   "attribution": "ChurchFireTracker, https://churchfiretracker.com",
   "incident": {
     "id": "inc_012",
-    "church_id": "ch_012",
-    "church_name": "St Paul's Presbyterian Church",
-    "denomination": "Presbyterian",
-    "country_iso2": "NZ",
-    "region": "Hawke's Bay",
     "city": "Napier",
-    "location_precision": "exact",
-    "incident_date": "2026-10-26",
-    "date_precision": "day",
-    "incident_type": "fire",
-    "description": "A fire broke out at about 1 a.m. at St Paul's Presbyterian Church on Tennyson Street, Napier. The interior was largely burned out and the main sanctuary was later slated for demolition, while the church offices were untouched.",
     "cause": "suspected_criminal",
-    "severity": "total_loss",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "RNZ",
+      "height": null,
+      "license": null,
+      "image_url": "https://media.rnztools.nz/rnz/image/upload/s--ZUxjclnl--/t_tohu-badge-facebook/f_auto/q_auto/4JG5J1H_St_Paul_s_Damage_Church_FB_1_jpg",
+      "license_url": null,
+      "source_page_url": "https://www.rnz.co.nz/news/crime-and-justice/2168504/everything-s-pretty-charred-police-seek-cause-of-fire-that-gutted-napier-church"
+    },
+    "region": "Hawke's Bay",
     "outcome": "charged",
-    "outcome_as_of": "2026-11-03",
-    "data_notes": "Cause: suspected_criminal because police arrested a 54-year-old man and charged him with arson; there is no conviction, so it is not confirmed_criminal. Date: police said the fire was on \"last Sunday, 25 October\", but 25 October 2026 was a Sunday and the fire was at about 1 a.m. on Monday 26 October, Labour Day, according to 1News; 26 October is used. Severity: total_loss is a judgment call. Reports say the church was destroyed or gutted and the main sanctuary would be demolished, but the offices were untouched and some of the 1931 rebuild may be salvageable. Outcome: charged as of November 3, 2026; no later court outcome was found.",
-    "last_verified_at": null,
-    "year_built": null,
-    "year_built_note": null,
-    "history_note": null,
-    "history_source_id": null,
-    "image": null,
     "sources": [
       {
         "id": "src_023",
         "url": "https://www.police.govt.nz/news/release/man-charged-arson-following-napier-church-fire",
-        "archive_url": "https://web.archive.org/web/20261111050933/https://www.police.govt.nz/news/release/man-charged-arson-following-napier-church-fire",
-        "publisher": "New Zealand Police",
         "title": "Man charged with arson following Napier church fire",
-        "published_at": "2026-11-03",
-        "source_type": "police_fire_record",
         "language": "en",
         "supports": [
           "cause",
           "outcome",
           "date"
-        ]
+        ],
+        "publisher": "New Zealand Police",
+        "archive_url": "https://web.archive.org/web/20261111050933/https://www.police.govt.nz/news/release/man-charged-arson-following-napier-church-fire",
+        "source_type": "police_fire_record",
+        "published_at": "2026-11-03"
       },
       {
         "id": "src_024",
         "url": "https://www.rnz.co.nz/news/crime-and-justice/2168504/everything-s-pretty-charred-police-seek-cause-of-fire-that-gutted-napier-church",
-        "archive_url": "https://web.archive.org/web/20261105094650/https://www.rnz.co.nz/news/crime-and-justice/2168504/everything-s-pretty-charred-police-seek-cause-of-fire-that-gutted-napier-church",
-        "publisher": "RNZ",
         "title": "'Everything's pretty charred': Police seek cause of fire that gutted Napier church",
-        "published_at": "2026-10-26",
-        "source_type": "news",
         "language": "en",
         "supports": [
           "description",
           "severity",
           "location"
-        ]
+        ],
+        "publisher": "RNZ",
+        "archive_url": "https://web.archive.org/web/20261105094650/https://www.rnz.co.nz/news/crime-and-justice/2168504/everything-s-pretty-charred-police-seek-cause-of-fire-that-gutted-napier-church",
+        "source_type": "news",
+        "published_at": "2026-10-26"
       },
       {
         "id": "src_025",
         "url": "https://www.1news.co.nz/2026/11/03/after-1929-fire-and-1931-quake-napier-church-faces-third-iteration/",
-        "archive_url": "https://web.archive.org/web/20261103050619/https://www.1news.co.nz/2026/11/03/after-1929-fire-and-1931-quake-napier-church-faces-third-iteration/",
-        "publisher": "1News",
         "title": "After 1929 fire and 1931 quake, Napier church faces 'third iteration'",
-        "published_at": "2026-11-03",
-        "source_type": "news",
         "language": "en",
         "supports": [
           "description",
@@ -71,9 +59,30 @@
           "date",
           "history",
           "outcome"
-        ]
+        ],
+        "publisher": "1News",
+        "archive_url": "https://web.archive.org/web/20261103050619/https://www.1news.co.nz/2026/11/03/after-1929-fire-and-1931-quake-napier-church-faces-third-iteration/",
+        "source_type": "news",
+        "published_at": "2026-11-03"
       }
     ],
+    "severity": "total_loss",
+    "church_id": "ch_012",
+    "data_notes": "Cause: suspected_criminal because police arrested a 54-year-old man and charged him with arson; there is no conviction, so it is not confirmed_criminal. Date: police said the fire was on \"last Sunday, 25 October\", but 25 October 2026 was a Sunday and the fire was at about 1 a.m. on Monday 26 October, Labour Day, according to 1News; 26 October is used. Severity: total_loss is a judgment call. Reports say the church was destroyed or gutted and the main sanctuary would be demolished, but the offices were untouched and some of the 1931 rebuild may be salvageable. Outcome: charged as of November 3, 2026; no later court outcome was found.",
+    "year_built": null,
+    "church_name": "St Paul's Presbyterian Church",
+    "description": "A fire broke out at about 1 a.m. at St Paul's Presbyterian Church on Tennyson Street, Napier. The interior was largely burned out and the main sanctuary was later slated for demolition, while the church offices were untouched.",
+    "country_iso2": "NZ",
+    "denomination": "Presbyterian",
+    "history_note": null,
+    "incident_date": "2026-10-26",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-11-03",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
     "longitude": 176.915824,
     "latitude": -39.489765
   }

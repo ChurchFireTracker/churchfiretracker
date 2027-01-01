@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_134",
+    "city": "Ridgeview",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "South Dakota",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1035",
+        "url": "https://www.justice.gov/usao-sd/pr/three-eagle-butte-men-sentenced-burning-down-church",
+        "title": "Three Eagle Butte Men Sentenced for Burning Down Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, District of South Dakota",
+        "archive_url": "https://web.archive.org/web/20260524080754/https://www.justice.gov/usao-sd/pr/three-eagle-butte-men-sentenced-burning-down-church",
+        "source_type": "official_statement",
+        "published_at": "2016-04-23"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_134",
+    "data_notes": "Cody Yellow (41 months), Ake Kyle Eagle Hunter (35 months), and Robert Grindstone (37 months) pleaded guilty and were sentenced in federal court on 2016-04-18. City-level coordinates via Open-Meteo.",
+    "year_built": 1917,
+    "church_name": "St. Basil's Church (Mossman Church)",
+    "description": "On July 19, 2015, three men from Eagle Butte broke into and vandalized the 98-year-old St. Basil's Church (also known as Mossman Church) on the Cheyenne River Indian Reservation near Ridgeview, South Dakota, and burned it down.",
+    "country_iso2": "US",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2015-07-19",
+    "incident_type": "fire",
+    "outcome_as_of": "2016-04-23",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:05.78414+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -100.80042,
+    "latitude": 45.08498
+  }
+}

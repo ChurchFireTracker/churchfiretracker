@@ -1,0 +1,87 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_017",
+    "city": "Jolo",
+    "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Al Jazeera",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2019/01/dfe9b7b427e846d58af7fabf4814c53f_18.jpeg?resize=1200%2C675",
+      "license_url": null,
+      "source_page_url": "https://www.aljazeera.com/news/2019/1/27/philippines-church-bombing-twin-blasts-hit-jolo-cathedral"
+    },
+    "region": "Sulu",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_037",
+        "url": "https://www.aljazeera.com/news/2019/1/27/philippines-church-bombing-twin-blasts-hit-jolo-cathedral",
+        "title": "Philippines church bombing: Twin blasts hit Jolo cathedral",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Al Jazeera",
+        "archive_url": "https://web.archive.org/web/20260618071712/https://www.aljazeera.com/news/2019/1/27/philippines-church-bombing-twin-blasts-hit-jolo-cathedral",
+        "source_type": "news",
+        "published_at": "2019-01-27"
+      },
+      {
+        "id": "src_038",
+        "url": "https://reliefweb.int/report/philippines/dswd-dromic-report-3-bombing-incident-cathedral-our-lady-mount-carmel-jolo-sulu",
+        "title": "DSWD DROMIC Report #3 on the Bombing Incident in Cathedral of Our Lady of Mount Carmel Jolo, Sulu",
+        "language": "en",
+        "supports": [
+          "description",
+          "date",
+          "location"
+        ],
+        "publisher": "Philippine Department of Social Welfare and Development (via ReliefWeb)",
+        "archive_url": "https://web.archive.org/web/20260128053424/https://reliefweb.int/report/philippines/dswd-dromic-report-3-bombing-incident-cathedral-our-lady-mount-carmel-jolo-sulu",
+        "source_type": "official_statement",
+        "published_at": "2019-02-08"
+      },
+      {
+        "id": "src_039",
+        "url": "https://www.gmanetwork.com/news/topstories/nation/684026/5-jolo-bombing-suspects-charged-for-murder-frustrated-murder/story/",
+        "title": "5 Jolo bombing suspects charged for murder, frustrated murder",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome"
+        ],
+        "publisher": "GMA News Online",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2019-02-06"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_017",
+    "data_notes": "Cause: suspected_criminal because prosecutors filed murder charges against five suspects identified by police as members of the Abu Sayyaf Group; no conviction was found. Outcome: charged, as reported on February 6, 2019; a later arrest of another suspect was reported in 2021, but no verdict or later outcome was found in sources that could be loaded. Severity: minor_damage is a judgment call. Sources describe pews scattered and window glass blown out, but do not describe structural damage, and the cathedral had reportedly been hit by bombs before. Location: coordinates from the Wikipedia article on Jolo Cathedral.",
+    "year_built": null,
+    "church_name": "Cathedral of Our Lady of Mount Carmel (Jolo Cathedral)",
+    "description": "Two improvised explosive devices went off at the Cathedral of Our Lady of Mount Carmel in Jolo on a Sunday morning, one inside the cathedral and one at the entrance. The first blast scattered wooden pews inside and blew out window glass.",
+    "country_iso2": "PH",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-01-27",
+    "incident_type": "explosion",
+    "outcome_as_of": "2019-02-06",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 121.0009,
+    "latitude": 6.0526
+  }
+}

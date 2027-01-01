@@ -1,0 +1,76 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_027",
+    "city": "London",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BBC News",
+      "height": null,
+      "license": null,
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68f9/live/f60309d0-1bb9-11f1-801d-ed3cff6bf876.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bbc.co.uk/news/articles/cqxd10y1egjo"
+    },
+    "region": "Greater London",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_053",
+        "url": "https://www.bbc.co.uk/news/articles/cqxd10y1egjo",
+        "title": "Man who broke stained glass window in Kew fined £11,000",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location",
+          "history"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "https://web.archive.org/web/20260312185611/https://www.bbc.co.uk/news/articles/cqxd10y1egjo",
+        "source_type": "news",
+        "published_at": "2026-03-09"
+      },
+      {
+        "id": "src_054",
+        "url": "https://walthamforestecho.co.uk/2026/03/10/local-man-fined-11k-for-smashing-grade-ii-listed-church-window/",
+        "title": "Local man fined £11k for smashing Grade II-listed church window",
+        "language": "en",
+        "supports": [
+          "description",
+          "outcome",
+          "date"
+        ],
+        "publisher": "Waltham Forest Echo",
+        "archive_url": "https://web.archive.org/web/20260809194331/https://walthamforestecho.co.uk/2026/03/10/local-man-fined-11k-for-smashing-grade-ii-listed-church-window/",
+        "source_type": "news",
+        "published_at": "2026-03-10"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_027",
+    "data_notes": "Cause: confirmed_criminal because the defendant pleaded guilty to criminal damage and removal of human remains from a place of burial. Outcome: convicted and sentenced to a 12-month community order and fined, on March 9, 2026. Type: break_in_theft because the defendant broke in, damaged the window and took candlesticks; the charge was criminal damage rather than burglary. Severity: minor_damage because one stained glass window was broken. Denomination is left blank because the sources do not state it. Location: coordinates from the OpenStreetMap way named Saint Anne's Church, Kew Green.",
+    "year_built": 1714,
+    "church_name": "St Anne's Church, Kew",
+    "description": "A man broke into St Anne's Church in Kew, south-west London, and smashed a stained glass window. Two brass candlesticks were taken and later returned.",
+    "country_iso2": "GB",
+    "denomination": null,
+    "history_note": null,
+    "incident_date": "2026-01-10",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2026-03-09",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -0.287822,
+    "latitude": 51.483854
+  }
+}

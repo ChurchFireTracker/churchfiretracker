@@ -1,0 +1,76 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_023",
+    "city": "Ambala Cantonment",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "The Indian Express",
+      "height": null,
+      "license": null,
+      "image_url": "https://images.indianexpress.com/2021/12/church22.jpg",
+      "license_url": null,
+      "source_page_url": "https://indianexpress.com/article/cities/chandigarh/jesus-christ-statue-holy-redeemer-church-ambala-vandalised-7691516/"
+    },
+    "region": "Haryana",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_048",
+        "url": "https://indianexpress.com/article/cities/chandigarh/jesus-christ-statue-holy-redeemer-church-ambala-vandalised-7691516/",
+        "title": "Jesus Christ statue vandalised at Holy Redeemer Church in Ambala",
+        "language": "en",
+        "supports": [
+          "description",
+          "date",
+          "location",
+          "severity"
+        ],
+        "publisher": "The Indian Express",
+        "archive_url": "https://web.archive.org/web/20220127130147/https://indianexpress.com/article/cities/chandigarh/jesus-christ-statue-holy-redeemer-church-ambala-vandalised-7691516/",
+        "source_type": "news",
+        "published_at": "2021-12-26"
+      },
+      {
+        "id": "src_049",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/vandalism-of-christ-statue-ambala-court-sentences-duo-to-two-year-jail-101774703762552.html",
+        "title": "Vandalism of Christ statue: Ambala court sentences duo to two-year jail",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "history",
+          "severity"
+        ],
+        "publisher": "Hindustan Times",
+        "archive_url": "https://web.archive.org/web/20261222033905/https://www.hindustantimes.com/cities/chandigarh-news/vandalism-of-christ-statue-ambala-court-sentences-duo-to-two-year-jail-101774703762552.html",
+        "source_type": "news",
+        "published_at": "2026-03-28"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_023",
+    "data_notes": "Cause: confirmed_criminal because an Ambala court convicted two men of, among other offences, injuring or defiling a place of worship and mischief. Outcome: convicted on March 7 and sentenced to two years in prison two days later; the Hindustan Times report is dated March 28, 2026. Severity: minor_damage because the damage was to a statue and lights at the entrance. Location: no confirmed building coordinates were found, so the Wikipedia coordinates of Ambala Cantonment are used with city precision.",
+    "year_built": 1848,
+    "church_name": "Holy Redeemer Catholic Church",
+    "description": "In the early hours after Christmas, two people entered the grounds of Holy Redeemer Catholic Church in Ambala Cantonment, broke lights and damaged a statue of Jesus Christ at the church entrance.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2021-12-26",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2026-03-28",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 76.848078,
+    "latitude": 30.361915
+  }
+}

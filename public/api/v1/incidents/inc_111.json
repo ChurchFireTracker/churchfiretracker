@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_111",
+    "city": "Bellis",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Alberta",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_1011",
+        "url": "https://www.cbc.ca/news/canada/edmonton/alberta-church-arson-bellis-9.6936635",
+        "title": "Alberta church welcomes other congregation whose church burned down",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20251013142410/https://www.cbc.ca/news/canada/edmonton/alberta-church-arson-bellis-9.6936635",
+        "source_type": "news",
+        "published_at": "2025-10-13"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_111",
+    "data_notes": "RCMP charged two suspects with arson and believed at least one additional suspect was unidentified as of 2025-10-13; classified as suspected_criminal pending conviction. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "All Saints Ukrainian Orthodox Church",
+    "description": "On September 21, 2025, a fire burned All Saints Ukrainian Orthodox Church in Bellis, Alberta, to the ground. Smoky Lake RCMP reported that fire investigators determined an accelerant was likely used and charged two individuals with arson.",
+    "country_iso2": "CA",
+    "denomination": "Ukrainian Orthodox",
+    "history_note": null,
+    "incident_date": "2025-09-21",
+    "incident_type": "fire",
+    "outcome_as_of": "2025-10-13",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -112.1519,
+    "latitude": 54.15017
+  }
+}

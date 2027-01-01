@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_418",
+    "city": "Dover",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Tasmania",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_3033",
+        "url": "https://www.abc.net.au/news/2018-03-16/suspended-sentence-for-arson-spree-ending-in-dover-church-fire/9555540",
+        "title": "Suspended sentence for man whose arson spree ended in Southern Tasmanian church fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "ABC News (Australia)",
+        "archive_url": "https://web.archive.org/web/20191112084030/https://www.abc.net.au/news/2018-03-16/suspended-sentence-for-arson-spree-ending-in-dover-church-fire/9555540",
+        "source_type": "news",
+        "published_at": "2018-03-16"
+      },
+      {
+        "id": "src_3034",
+        "url": "https://www.abc.net.au/news/2017-07-29/dover-arson-attacks-damage-or-destroy-homes-and-church/8756526",
+        "title": "Man charged after house destroyed, historic church damaged in alleged Dover arson attack",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "ABC News (Australia)",
+        "archive_url": "https://web.archive.org/web/20260324101927/https://www.abc.net.au/news/2017-07-29/dover-arson-attacks-damage-or-destroy-homes-and-church/8756526",
+        "source_type": "news",
+        "published_at": "2017-07-29"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_418",
+    "data_notes": "Date precision: month because the March 2018 sentencing report specifies July 2017. Cause: confirmed_criminal based on guilty plea and conviction in the Supreme Court of Tasmania.",
+    "year_built": null,
+    "church_name": "St Mary Our Hope Catholic Church",
+    "description": "A man set fire to St Mary Our Hope Catholic Church in Dover, southern Tasmania, during a July 2017 arson spree that damaged the historic church. Paul Raymond Doyle pleaded guilty in the Supreme Court in Hobart and received a suspended sentence in March 2018.",
+    "country_iso2": "AU",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2017-07-01",
+    "incident_type": "fire",
+    "outcome_as_of": "2018-03-16",
+    "date_precision": "month",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 147.0165247,
+    "latitude": -43.3140997
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_555",
+    "city": "Fayoum",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Faiyum",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4004",
+        "url": "https://www.cnn.com/2013/08/15/world/meast/egypt-church-attacks",
+        "title": "‘Horrible’: Christian churches across Egypt stormed, torched",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CNN",
+        "archive_url": "http://web.archive.org/web/20260527032503/https://www.cnn.com/2013/08/15/world/meast/egypt-church-attacks/",
+        "source_type": "news",
+        "published_at": "2013-08-15"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_555",
+    "data_notes": "Cause: suspected_criminal per MENA report cited by CNN. Severity: major_damage (borderline, recorded conservatively).",
+    "year_built": null,
+    "church_name": "Prince Tadros Church, Fayoum",
+    "description": "Prince Tadros Church in Fayoum, southwest of Cairo, was stormed and burned on the night of August 15, 2013, according to Egypt's official Middle East News Agency.",
+    "country_iso2": "EG",
+    "denomination": "Coptic Orthodox",
+    "history_note": null,
+    "incident_date": "2013-08-15",
+    "incident_type": "fire",
+    "outcome_as_of": "2013-08-15",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 30.8428,
+    "latitude": 29.3084
+  }
+}

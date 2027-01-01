@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_570",
+    "city": "Sangla Hill",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Punjab",
+    "outcome": "arrested",
+    "sources": [
+      {
+        "id": "src_4029",
+        "url": "https://www.theguardian.com/world/2005/nov/28/pakistan.declanwalsh",
+        "title": "Attacks leave churches gutted and religious minorities living in fear",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Guardian",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2005-11-28"
+      },
+      {
+        "id": "src_4030",
+        "url": "http://www.dawn.com/news/165357",
+        "title": "Mob torches 3 churches near Nankana",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "Dawn",
+        "archive_url": "http://web.archive.org/web/20250506175253/https://www.dawn.com/news/165357",
+        "source_type": "news",
+        "published_at": "2005-11-12"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_570",
+    "data_notes": "Cause: suspected_criminal (mob arson alongside Roman Catholic and Presbyterian churches). Severity: total_loss (The Guardian reported the church was destroyed).",
+    "year_built": null,
+    "church_name": "Salvation Army Church, Sangla Hill",
+    "description": "The Salvation Army church in Sangla Hill was destroyed by a mob during the November 12, 2005 attacks that also targeted the local Roman Catholic and Presbyterian churches.",
+    "country_iso2": "PK",
+    "denomination": "Salvation Army",
+    "history_note": null,
+    "incident_date": "2005-11-12",
+    "incident_type": "fire",
+    "outcome_as_of": "2005-11-28",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 73.3833,
+    "latitude": 31.7167
+  }
+}

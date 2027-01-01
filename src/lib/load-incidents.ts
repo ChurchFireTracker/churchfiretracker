@@ -4,13 +4,20 @@ import type { DataOrigin, IncidentCollection, IncidentSource } from "./types";
 export type LoadedIncidents = {
   collection: IncidentCollection;
   origin: DataOrigin;
+  savedAt: string | null;
 };
+
+const LIVE_TIMEOUT_MS = 8000;
 
 function supabaseConfig(): { url: string; key: string } | null {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   if (!url || !key) return null;
   return { url: url.replace(/\/$/, ""), key };
+}
+
+function timeoutSignal(ms: number): AbortSignal {
+  return AbortSignal.timeout(ms);
 }
 
 async function fetchJson(url: string, init?: RequestInit): Promise<unknown> {
@@ -21,13 +28,31 @@ async function fetchJson(url: string, init?: RequestInit): Promise<unknown> {
   return response.json();
 }
 
-async function loadSnapshot(): Promise<IncidentCollection> {
-  const data = await fetchJson("/data/incidents.geojson");
-  const collection = parseIncidentCollection(data);
+function snapshotSavedAt(raw: unknown, collection: IncidentCollection): string | null {
+  if (raw && typeof raw === "object" && "generated_at" in raw) {
+    const generated = (raw as { generated_at?: unknown }).generated_at;
+    if (typeof generated === "string" && generated.trim()) return generated;
+  }
+  const dates = collection.features
+    .flatMap((feature) => [
+      feature.properties.last_verified_at,
+      feature.properties.outcome_as_of,
+      feature.properties.incident_date,
+    ])
+    .filter((value): value is string => Boolean(value))
+    .sort();
+  return dates.at(-1) ?? null;
+}
+
+async function loadSnapshot(): Promise<LoadedIncidents> {
+  const raw = await fetchJson("/data/incidents.geojson", {
+    signal: timeoutSignal(LIVE_TIMEOUT_MS),
+  });
+  const collection = parseIncidentCollection(raw);
   if (!collection) {
     throw new Error("Snapshot is not a valid incident collection");
   }
-  return collection;
+  return { collection, origin: "snapshot", savedAt: snapshotSavedAt(raw, collection) };
 }
 
 async function attachSources(
@@ -47,7 +72,7 @@ async function attachSources(
 
   const links = (await fetchJson(
     `${url}/rest/v1/incident_sources?select=incident_id,source_id,supports,sources(id,url,archive_url,publisher,title,published_at,source_type,language)`,
-    { headers },
+    { headers, signal: timeoutSignal(LIVE_TIMEOUT_MS) },
   )) as Array<{
     incident_id: string;
     source_id: string;
@@ -87,6 +112,7 @@ async function loadLive(): Promise<IncidentCollection | null> {
       "Content-Type": "application/json",
     },
     body: "{}",
+    signal: timeoutSignal(LIVE_TIMEOUT_MS),
   });
 
   const collection = parseIncidentCollection(data);
@@ -100,11 +126,25 @@ export async function loadIncidents(): Promise<LoadedIncidents> {
   try {
     const live = await loadLive();
     if (live && live.features.length > 0) {
-      return { collection: live, origin: "live" };
+      return { collection: live, origin: "live", savedAt: null };
     }
   } catch {
     // Fall through to the build-time snapshot.
   }
 
-  return { collection: await loadSnapshot(), origin: "snapshot" };
+  return loadSnapshot();
+}
+
+export function formatSavedDataDate(savedAt: string | null): string {
+  if (!savedAt) return "an earlier build";
+  const date = new Date(savedAt);
+  if (Number.isNaN(date.getTime())) {
+    return savedAt.slice(0, 10);
+  }
+  return date.toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
 }

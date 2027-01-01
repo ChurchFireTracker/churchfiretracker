@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_268",
+    "city": "Houilles",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Île-de-France",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2034",
+        "url": "https://www.leparisien.fr/yvelines-78/houilles-profanations-a-l-eglise-saint-nicolas-06-02-2019-8005671.php",
+        "title": "Houilles : profanations à l'église Saint-Nicolas",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Le Parisien",
+        "archive_url": "https://web.archive.org/web/20250813102432/https://www.leparisien.fr/yvelines-78/houilles-profanations-a-l-eglise-saint-nicolas-06-02-2019-8005671.php",
+        "source_type": "news",
+        "published_at": "2019-02-06"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_268",
+    "data_notes": "Date reflects the third incident on Monday 4 February 2019 reported in Le Parisien; two earlier statue-smashing incidents occurred the previous week. Coordinates from Wikidata (Q60389395).",
+    "year_built": null,
+    "church_name": "Église Saint-Nicolas de Houilles",
+    "description": "Église Saint-Nicolas in Houilles suffered three acts of vandalism over ten days in late January and early February 2019, including statues being smashed and thrown to the floor.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-02-04",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2019-02-06",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 2.187827,
+    "latitude": 48.926361
+  }
+}

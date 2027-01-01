@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_409",
+    "city": "La Serena",
+    "cause": "undetermined",
+    "image": null,
+    "region": "Coquimbo",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3019",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-coquimbo/2026/01/12/incendio-destruye-por-completo-historica-capilla-santa-ana-en-la-serena-habria-estado-abandonada.shtml",
+        "title": "Incendio destruye por completo histórica capilla Santa Ana en La Serena: habría estado abandonada",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BioBioChile",
+        "archive_url": "https://web.archive.org/web/20260513143910/https://www.biobiochile.cl/noticias/nacional/region-de-coquimbo/2026/01/12/incendio-destruye-por-completo-historica-capilla-santa-ana-en-la-serena-habria-estado-abandonada.shtml",
+        "source_type": "news",
+        "published_at": "2026-01-12"
+      },
+      {
+        "id": "src_3020",
+        "url": "https://www.aciprensa.com/noticias/121035/incendio-destruye-por-completo-una-iglesia-catolica-en-chile",
+        "title": "Incendio destruye por completo una iglesia católica en Chile",
+        "language": "es",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "ACI Prensa",
+        "archive_url": "https://web.archive.org/web/20260114222000/https://www.aciprensa.com/noticias/121035/incendio-destruye-por-completo-una-iglesia-catolica-en-chile",
+        "source_type": "news",
+        "published_at": "2026-01-14"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_409",
+    "data_notes": "Cause: undetermined; fire investigators were still investigating the origin as of Jan 14, 2026.",
+    "year_built": null,
+    "church_name": "Capilla Santa Ana",
+    "description": "A fire completely destroyed the historic Capilla Santa Ana in the Las Compañías sector of La Serena, collapsing its dome and wooden structure. The unused chapel had been awaiting restoration following an earlier fire in 2019.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2026-01-12",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-01-14",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -71.2442308,
+    "latitude": -29.8803759
+  }
+}

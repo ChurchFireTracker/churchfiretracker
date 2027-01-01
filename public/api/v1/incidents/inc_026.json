@@ -1,0 +1,60 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_026",
+    "city": "Dublin",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Dublin People",
+      "height": null,
+      "license": null,
+      "image_url": "https://dublinpeople.com/wp-content/uploads/2022/07/03-new-court-scaled.jpg",
+      "license_url": null,
+      "source_page_url": "https://dublinpeople.com/news/court/articles/2026/11/16/church-theft/"
+    },
+    "region": "Dublin",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_052",
+        "url": "https://dublinpeople.com/news/court/articles/2026/11/16/church-theft/",
+        "title": "Man jailed for stealing from Dublin church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Dublin People",
+        "archive_url": "https://web.archive.org/web/20261121150915/https://dublinpeople.com/news/court/articles/2026/11/16/church-theft/",
+        "source_type": "news",
+        "published_at": "2026-11-16"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_026",
+    "data_notes": "Cause: confirmed_criminal because the defendant pleaded guilty to burglary. Outcome: convicted and sentenced to three years and three months, with the final year suspended, as reported on November 16, 2026. A female accomplice was not identified. Severity: minor_damage because the damage was cigarette burns to a pew and cushion and forced entry to the sacristy. Denomination is left blank because the source does not state it. Location: coordinates from the OpenStreetMap way named Our Lady Help of Christians, Navan Road.",
+    "year_built": null,
+    "church_name": "Our Lady Help of Christians",
+    "description": "Two people entered Our Lady Help of Christians church on Navan Road in Cabra, Dublin, and damaged a cushion and a pew with cigarette burns. They broke into the sacristy and stole donation envelopes containing about €200.",
+    "country_iso2": "IE",
+    "denomination": null,
+    "history_note": null,
+    "incident_date": "2025-07-14",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2026-11-16",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -6.313322,
+    "latitude": 53.367087
+  }
+}

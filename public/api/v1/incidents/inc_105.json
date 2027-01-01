@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_105",
+    "city": "Plainfield",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Indiana",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1005",
+        "url": "https://www.justice.gov/usao-sdin/pr/indiana-man-who-targeted-local-christian-church-vandalism-sentenced-federal-prison",
+        "title": "Indiana Man Who Targeted a Local Christian Church for Vandalism Sentenced to Federal Prison",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Southern District of Indiana",
+        "archive_url": "https://web.archive.org/web/20260807124521/https://www.justice.gov/usao-sdin/pr/indiana-man-who-targeted-local-christian-church-vandalism-sentenced-federal-prison",
+        "source_type": "official_statement",
+        "published_at": "2026-03-03"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_105",
+    "data_notes": "Pleaded guilty to intentional damage to religious property and sentenced to 10 months in federal prison on 2026-03-03. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Maple Grove Baptist Church",
+    "description": "On November 18, 2024, Steven James Perkinson vandalized the outdoor sign in front of Maple Grove Baptist Church in Plainfield, Indiana, spray-painting symbols and numbers over the display and painting an 'X' over the sign's cross.",
+    "country_iso2": "US",
+    "denomination": "Baptist",
+    "history_note": null,
+    "incident_date": "2024-11-18",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2026-03-03",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -86.39944,
+    "latitude": 39.70421
+  }
+}

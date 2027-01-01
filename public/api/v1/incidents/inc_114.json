@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_114",
+    "city": "Opelousas",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Louisiana",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1014",
+        "url": "https://www.justice.gov/archives/opa/pr/louisiana-man-sentenced-arson-three-african-american-churches",
+        "title": "Louisiana Man Sentenced for Arson of Three African-American Churches",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Department of Justice",
+        "archive_url": "https://web.archive.org/web/20260919151111/https://www.justice.gov/archives/opa/pr/louisiana-man-sentenced-arson-three-african-american-churches",
+        "source_type": "official_statement",
+        "published_at": "2020-11-02"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_114",
+    "data_notes": "Holden Matthews pleaded guilty 2020-02-10 and was sentenced to 300 months in federal prison on 2020-11-02. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Greater Union Baptist Church",
+    "description": "On April 2, 2019, Holden Matthews intentionally set fire to Greater Union Baptist Church in Opelousas, Louisiana, as the second of three St. Landry Parish church arsons over a 10-day period. The fire completely destroyed the church building, with court-ordered restitution of $970,213.30.",
+    "country_iso2": "US",
+    "denomination": "Baptist",
+    "history_note": null,
+    "incident_date": "2019-04-02",
+    "incident_type": "fire",
+    "outcome_as_of": "2020-11-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -92.08151,
+    "latitude": 30.53353
+  }
+}

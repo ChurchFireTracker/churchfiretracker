@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Data",
   description: "Open data API, feeds, and license for ChurchFireTracker.",
+  alternates: { canonical: "/data/" },
 };
 
 export default function DataPage() {

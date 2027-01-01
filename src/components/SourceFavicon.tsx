@@ -23,7 +23,7 @@ export function SourceFavicon({ url, publisher }: { url: string; publisher: stri
     // eslint-disable-next-line @next/next/no-img-element
     <img
       className="source-favicon"
-      src={`https://icons.duckduckgo.com/ip3/${host}.ico`}
+      src={`https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=32`}
       alt=""
       width={18}
       height={18}

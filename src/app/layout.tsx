@@ -44,6 +44,7 @@ export const metadata: Metadata = {
     images: ["/og-default.png"],
   },
   alternates: {
+    canonical: "/",
     types: {
       "application/atom+xml": "/feed.xml",
     },

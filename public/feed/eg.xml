@@ -1,14 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in EG</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <title>ChurchFireTracker incidents in Egypt</title>
+  <link href="https://churchfiretracker.com/feed/eg.xml" rel="self"/>
   <updated>2022-08-18T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>https://churchfiretracker.com/feed/eg.xml</id>
   <entry>
     <title>Abu Sefein Church (2022-08-14)</title>
     <link href="https://churchfiretracker.com/incident/inc_007/"/>
     <id>https://churchfiretracker.com/incident/inc_007/</id>
     <updated>2022-08-18T00:00:00Z</updated>
     <summary>A fire broke out on a Sunday morning at the Abu Sefein church in Imbaba, Giza, during a service. 41 people were killed, and the building was later assigned to the Armed Forces Engineering Authority for restoration.</summary>
+  </entry>
+  <entry>
+    <title>St. George's Coptic Orthodox Church (Mar Girgis) (2017-04-09)</title>
+    <link href="https://churchfiretracker.com/incident/inc_550/"/>
+    <id>https://churchfiretracker.com/incident/inc_550/</id>
+    <updated>2017-04-09T00:00:00Z</updated>
+    <summary>An explosion tore through St. George's Coptic Orthodox Church in Tanta during Palm Sunday services. Officials reported the blast was caused by a suicide bomber, and the Islamic State group claimed responsibility.</summary>
+  </entry>
+  <entry>
+    <title>Saint Mark's Coptic Orthodox Cathedral (2017-04-09)</title>
+    <link href="https://churchfiretracker.com/incident/inc_551/"/>
+    <id>https://churchfiretracker.com/incident/inc_551/</id>
+    <updated>2017-04-09T00:00:00Z</updated>
+    <summary>An explosion struck Saint Mark's Coptic Orthodox Cathedral in Alexandria during Palm Sunday services, hours after a bombing in Tanta. Egypt's Interior Ministry identified the blast as a suicide bombing, and the Islamic State group claimed responsibility.</summary>
+  </entry>
+  <entry>
+    <title>St. Peter and St. Paul Church (Botroseya Church) (2016-12-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_018/"/>
+    <id>https://churchfiretracker.com/incident/inc_018/</id>
+    <updated>2018-10-11T00:00:00Z</updated>
+    <summary>An improvised explosive device detonated inside St. Peter and St. Paul Church in the Abbasiya district of Cairo during Sunday Mass. Stained glass fell from the ceiling, the window frames were left empty, the wooden church door was broken, and murals of the Stations of the Cross were distorted.</summary>
+  </entry>
+  <entry>
+    <title>Prince Tadros Church, Fayoum (2013-08-15)</title>
+    <link href="https://churchfiretracker.com/incident/inc_555/"/>
+    <id>https://churchfiretracker.com/incident/inc_555/</id>
+    <updated>2013-08-15T00:00:00Z</updated>
+    <summary>Prince Tadros Church in Fayoum, southwest of Cairo, was stormed and burned on the night of August 15, 2013, according to Egypt's official Middle East News Agency.</summary>
+  </entry>
+  <entry>
+    <title>Virgin Mary Church, Kafr Hakim (2013-08-14)</title>
+    <link href="https://churchfiretracker.com/incident/inc_553/"/>
+    <id>https://churchfiretracker.com/incident/inc_553/</id>
+    <updated>2013-08-20T00:00:00Z</updated>
+    <summary>A crowd stormed the Virgin Mary Church in the village of Kafr Hakim north of Giza, breaking windows, looting the ceremonial hall and offices, and setting fire to the first two floors of the building. The attack occurred during a wider wave of attacks on Coptic churches across Egypt.</summary>
+  </entry>
+  <entry>
+    <title>St. George Church (Mar Girgis), Sohag (2013-08-14)</title>
+    <link href="https://churchfiretracker.com/incident/inc_554/"/>
+    <id>https://churchfiretracker.com/incident/inc_554/</id>
+    <updated>2013-08-15T00:00:00Z</updated>
+    <summary>St. George Church in Sohag was set ablaze during a wave of attacks on Christian churches across Egypt on August 14, 2013.</summary>
+  </entry>
+  <entry>
+    <title>Al-Qiddissin (Saints) Coptic Orthodox Church (2011-01-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_552/"/>
+    <id>https://churchfiretracker.com/incident/inc_552/</id>
+    <updated>2011-01-01T00:00:00Z</updated>
+    <summary>A powerful explosion detonated outside Al-Qiddissin (Saints) Coptic Orthodox Church in Alexandria's Sidi Bishr district just after midnight following a New Year's Eve service, damaging the church facade and nearby vehicles. Egypt's Interior Ministry said the blast was likely carried out by a suicide bomber.</summary>
   </entry>
 </feed>

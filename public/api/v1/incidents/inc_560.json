@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_560",
+    "city": "Deir ez-Zor",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Deir ez-Zor",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4014",
+        "url": "https://www.independent.co.uk/news/world/middle-east/jabhat-alnusra-blows-up-armenian-church-in-deir-elzour-a-savage-blow-that-echoes-through-armenian-history-9852372.html",
+        "title": "Jabhat al-Nusra blows up Armenian church in Deir el-Zour",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Independent",
+        "archive_url": "http://web.archive.org/web/20260312025442/https://www.independent.co.uk/news/world/middle-east/jabhat-alnusra-blows-up-armenian-church-in-deir-elzour-a-savage-blow-that-echoes-through-armenian-history-9852372.html",
+        "source_type": "news",
+        "published_at": "2014-11-12"
+      },
+      {
+        "id": "src_4015",
+        "url": "https://www.atlanticcouncil.org/blogs/syriasource/the-churches-of-deir-ezzor/",
+        "title": "The Churches of Deir Ezzor",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Atlantic Council",
+        "archive_url": "http://web.archive.org/web/20260305235455/https://www.atlanticcouncil.org/blogs/syriasource/the-churches-of-deir-ezzor/",
+        "source_type": "news",
+        "published_at": "2015-11-30"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_560",
+    "data_notes": "Date: month precision (September 2014). Cause: confirmed_criminal (intentional explosive demolition by armed militants; sources differ between ISIS and Jabhat al-Nusra). Severity: total_loss.",
+    "year_built": 1991,
+    "church_name": "Armenian Genocide Martyrs' Memorial Church",
+    "description": "Militants blew up the Armenian Genocide Martyrs' Memorial Church in Deir ez-Zor in September 2014, reducing the church complex to ruins and destroying its archives and crypt. Sources attributed the demolition to Islamic State militants, though one early report cited Jabhat al-Nusra.",
+    "country_iso2": "SY",
+    "denomination": "Armenian Apostolic",
+    "history_note": null,
+    "incident_date": "2014-09-01",
+    "incident_type": "explosion",
+    "outcome_as_of": "2015-11-30",
+    "date_precision": "month",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": 40.1408,
+    "latitude": 35.3359
+  }
+}

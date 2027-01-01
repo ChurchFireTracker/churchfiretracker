@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_571",
+    "city": "New Delhi",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Delhi",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4031",
+        "url": "https://www.bbc.com/news/world-asia-india-30288169",
+        "title": "India Christians protest over church fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20241009160019/https://www.bbc.com/news/world-asia-india-30288169",
+        "source_type": "news",
+        "published_at": "2014-12-02"
+      },
+      {
+        "id": "src_4032",
+        "url": "https://www.thehindu.com/news/cities/Delhi/Church-gutted-in-Dilshad-Garden-police-don%E2%80%99t-rule-out-foul-play/article60323092.ece",
+        "title": "Church gutted in Dilshad Garden, police don't rule out foul play",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Hindu",
+        "archive_url": "http://web.archive.org/web/20250715090731/https://www.thehindu.com/news/cities/Delhi/Church-gutted-in-Dilshad-Garden-police-don%E2%80%99t-rule-out-foul-play/article60323092.ece",
+        "source_type": "news",
+        "published_at": "2014-12-02"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_571",
+    "data_notes": "Cause: suspected_criminal (Delhi Police found kerosene can and registered FIR for malicious intent, while not ruling out foul play). Severity: major_damage (interior gutted, structure remained).",
+    "year_built": 2004,
+    "church_name": "St. Sebastian's Church, Dilshad Garden",
+    "description": "An early morning fire gutted the interior of St. Sebastian's Church in East Delhi's Dilshad Garden, destroying the prayer hall, altar, and statues. Delhi Police recovered a kerosene can on the second floor and registered a First Information Report for causing fire with malicious intent.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2014-12-01",
+    "incident_type": "fire",
+    "outcome_as_of": "2014-12-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 77.3176,
+    "latitude": 28.6815
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Sri Lanka</title>
+  <link href="https://churchfiretracker.com/feed/lk.xml" rel="self"/>
+  <updated>2026-09-22T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/lk.xml</id>
+  <entry>
+    <title>St. Sebastian's Church, Katuwapitiya (2019-04-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_016/"/>
+    <id>https://churchfiretracker.com/incident/inc_016/</id>
+    <updated>2026-09-22T00:00:00Z</updated>
+    <summary>A suicide bomb exploded at about 8:45 a.m. during Easter services at St. Sebastian's Church in Katuwapitiya, Negombo. The blast destroyed the altar and religious icons and blew off the church roof; the church was repaired and re-consecrated three months later.</summary>
+  </entry>
+  <entry>
+    <title>St. Anthony's Shrine, Kochchikade (2019-04-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_561/"/>
+    <id>https://churchfiretracker.com/incident/inc_561/</id>
+    <updated>2019-05-10T00:00:00Z</updated>
+    <summary>A suicide bomb explosion struck St. Anthony's Shrine in Colombo's Kochchikade district during Easter Sunday services, causing significant structural damage to the historic church entrance and interior. Sri Lanka's Cabinet subsequently approved government reconstruction funds for the shrine.</summary>
+  </entry>
+  <entry>
+    <title>Zion Church (2019-04-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_562/"/>
+    <id>https://churchfiretracker.com/incident/inc_562/</id>
+    <updated>2019-05-10T00:00:00Z</updated>
+    <summary>A suicide bomb explosion struck Zion Church in Batticaloa during Easter Sunday services, causing significant damage to the church building. Sri Lanka's Cabinet later approved reconstruction and rehabilitation funds for the church.</summary>
+  </entry>
+</feed>

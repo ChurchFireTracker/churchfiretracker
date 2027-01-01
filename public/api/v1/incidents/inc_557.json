@@ -1,0 +1,69 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_557",
+    "city": "Jerusalem",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Jerusalem",
+    "outcome": "arrested",
+    "sources": [
+      {
+        "id": "src_4008",
+        "url": "https://apnews.com/article/israel-jerusalem-f94fe8a9f865d7fd830b4b67cb5664d9",
+        "title": "Israeli police: American arrested for vandalizing church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Associated Press",
+        "archive_url": "http://web.archive.org/web/20260726035434/https://apnews.com/article/israel-jerusalem-f94fe8a9f865d7fd830b4b67cb5664d9",
+        "source_type": "news",
+        "published_at": "2023-02-02"
+      },
+      {
+        "id": "src_4009",
+        "url": "https://www.timesofisrael.com/us-tourist-arrested-on-suspicion-of-vandalizing-statue-in-jerusalem-old-city-church/",
+        "title": "US tourist arrested for vandalizing statue in Jerusalem Old City church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "The Times of Israel",
+        "archive_url": "http://web.archive.org/web/20261004123655/https://www.timesofisrael.com/us-tourist-arrested-on-suspicion-of-vandalizing-statue-in-jerusalem-old-city-church/",
+        "source_type": "news",
+        "published_at": "2023-02-02"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_557",
+    "data_notes": "Cause: suspected_criminal per Israeli police arrest on suspicion of vandalism. Severity: minor_damage (statue toppled and damaged).",
+    "year_built": null,
+    "church_name": "Church of the Flagellation",
+    "description": "A wooden statue of Jesus inside the Church of the Flagellation in Jerusalem's Old City was toppled and damaged. Israeli police arrested a visiting tourist on suspicion of vandalizing the statue.",
+    "country_iso2": "IL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2023-02-02",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2023-02-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 35.2344,
+    "latitude": 31.7804
+  }
+}

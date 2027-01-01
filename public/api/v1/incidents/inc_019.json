@@ -1,0 +1,72 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_019",
+    "city": "Damascus",
+    "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BBC News",
+      "height": null,
+      "license": null,
+      "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/c5c3/live/17cf3e10-4f93-11f0-a466-d54f65b60deb.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bbc.com/news/articles/c307n9p43z9o"
+    },
+    "region": "Damascus",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_042",
+        "url": "https://www.bbc.com/news/articles/c307n9p43z9o",
+        "title": "Syria: Suicide bombing at Damascus church kills 25",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "https://web.archive.org/web/20261216202544/https://www.bbc.com/news/articles/c307n9p43z9o",
+        "source_type": "news",
+        "published_at": "2025-06-22"
+      },
+      {
+        "id": "src_043",
+        "url": "https://sana.sy/en/syria/2329876/",
+        "title": "Syrian Interior Ministry details ISIS plot behind 2025 Mar Elias church bombing",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome"
+        ],
+        "publisher": "Syrian Arab News Agency (SANA)",
+        "archive_url": "https://web.archive.org/web/20261202135522/https://sana.sy/en/syria/2329876/",
+        "source_type": "official_statement",
+        "published_at": "2026-07-16"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_019",
+    "data_notes": "Cause: suspected_criminal because Syria's Interior Ministry said the attacker was affiliated with Islamic State and, in July 2026, said ISIS carried out the attack. No court finding was found. Another group, Saraya Ansar al-Sunnah, also claimed the attack according to secondary reporting; this claim is not independently verified here. Outcome: unknown. The ministry said about 1,300 suspected ISIS members had been arrested, but no source reviewed says anyone was arrested, charged or convicted specifically for this attack. Severity: major_damage because the altar was heavily damaged and fittings were destroyed, but the building was not reported destroyed. Location: coordinates from Wikidata for Mar Elias Church, matching an OpenStreetMap node named for the church.",
+    "year_built": null,
+    "church_name": "Mar Elias Church (Greek Orthodox Church of the Prophet Elias), Dweilaa",
+    "description": "During an evening service, an attacker entered Mar Elias Church in the Dweilaa neighbourhood of Damascus and detonated an explosive vest. The altar was heavily damaged, pews were covered in broken glass, and remains of wooden benches were thrown to the entrance.",
+    "country_iso2": "SY",
+    "denomination": "Greek Orthodox",
+    "history_note": null,
+    "incident_date": "2025-06-22",
+    "incident_type": "explosion",
+    "outcome_as_of": "2026-07-16",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 36.319889,
+    "latitude": 33.503194
+  }
+}

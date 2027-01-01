@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_579",
+    "city": "Surabaya",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "East Java",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4042",
+        "url": "https://www.bbc.co.uk/news/world-asia-44097771",
+        "title": "Surabaya attacks: 11 killed in Indonesia church bombings",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20260418140506/https://www.bbc.co.uk/news/world-asia-44097771",
+        "source_type": "news",
+        "published_at": "2018-05-13"
+      },
+      {
+        "id": "src_4043",
+        "url": "https://www.theguardian.com/world/2018/may/13/deaths-bomb-attacks-churches-indonesia-surabaya",
+        "title": "Indonesia church bombings: police say one family and their children behind attacks",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Guardian",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2018-05-13"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_579",
+    "data_notes": "First of three coordinated Surabaya church bombings on May 13, 2018. Cause: confirmed_criminal per Indonesian National Police Chief and ISIS Amaq claim.",
+    "year_built": null,
+    "church_name": "Santa Maria Tak Bercela Catholic Church",
+    "description": "Two suicide bombers on motorcycles detonated explosives near the entrance of Santa Maria Tak Bercela Catholic Church in Surabaya between Sunday morning services, scattering debris and damaging the church entrance area. Indonesian police said the attack was part of coordinated family-led bombings across three Surabaya churches, and the Islamic State group claimed responsibility.",
+    "country_iso2": "ID",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2018-05-13",
+    "incident_type": "explosion",
+    "outcome_as_of": "2018-05-13",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:52.659393+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 112.7536,
+    "latitude": -7.2775
+  }
+}

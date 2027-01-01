@@ -1,0 +1,59 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_264",
+    "city": "Rouen",
+    "cause": "undetermined",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Le Monde",
+      "height": null,
+      "license": null,
+      "image_url": "https://img.lemde.fr/2024/07/11/1/0/7036/4690/1440/960/60/0/8c61564_2024-07-11t134841z-112299518-rc21t8ad31tb-rtrmadp-3-france-fire-cathedral.JPG",
+      "license_url": null,
+      "source_page_url": "https://www.lemonde.fr/societe/article/2024/07/12/la-cathedrale-de-rouen-rouverte-apres-l-incendie-de-sa-fleche_6249290_3224.html"
+    },
+    "region": "Normandy",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2028",
+        "url": "https://www.lemonde.fr/societe/article/2024/07/12/la-cathedrale-de-rouen-rouverte-apres-l-incendie-de-sa-fleche_6249290_3224.html",
+        "title": "La cathédrale de Rouen rouverte après l'incendie de sa flèche",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Le Monde",
+        "archive_url": "https://web.archive.org/web/20240717121557/https://www.lemonde.fr/societe/article/2024/07/12/la-cathedrale-de-rouen-rouverte-apres-l-incendie-de-sa-fleche_6249290_3224.html",
+        "source_type": "news",
+        "published_at": "2024-07-12"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_264",
+    "data_notes": "Severity recorded as minor_damage because the fire was contained to restoration tarpaulins on the spire and the cathedral reopened on 12 July 2024. Cause recorded as undetermined from the linked report. Coordinates from Wikidata (Q476516).",
+    "year_built": null,
+    "church_name": "Cathédrale Notre-Dame de Rouen",
+    "description": "Plastic tarpaulins caught fire around midday on 11 July 2024 on the restoration scaffolding around the spire of Rouen Cathedral. Firefighters brought the fire under control and extinguished it, and the cathedral reopened to the public the following day.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2024-07-11",
+    "incident_type": "fire",
+    "outcome_as_of": "2024-07-12",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 1.095,
+    "latitude": 49.4402
+  }
+}

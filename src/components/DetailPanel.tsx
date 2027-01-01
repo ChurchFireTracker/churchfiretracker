@@ -1,9 +1,11 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import { countryName } from "@/lib/countries";
 import { formatAsOfDate, formatIncidentDate, formatLocation } from "@/lib/format";
 import {
   causeLabel,
+  DATE_PRECISION_LABELS,
   incidentTypeLabel,
   LOCATION_PRECISION_LABELS,
   OUTCOME_LABELS,
@@ -11,6 +13,7 @@ import {
   SOURCE_TYPE_LABELS,
   SUPPORT_LABELS,
 } from "@/lib/labels";
+import { publicDataNotes } from "@/lib/public-notes";
 import { hasHistory } from "@/lib/validate";
 import type { IncidentFeature } from "@/lib/types";
 import { SourceStrength } from "./SourceStrength";
@@ -22,10 +25,12 @@ import { ChurchPhoto } from "./ChurchPhoto";
 
 type Props = {
   incident: IncidentFeature;
+  hasShareablePage: boolean;
   onClose: () => void;
 };
 
-export function DetailPanel({ incident, onClose }: Props) {
+export function DetailPanel({ incident, hasShareablePage, onClose }: Props) {
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
   const props = incident.properties;
   const location = formatLocation({
     city: props.city,
@@ -33,9 +38,34 @@ export function DetailPanel({ incident, onClose }: Props) {
     country: countryName(props.country_iso2),
   });
   const asOf = formatAsOfDate(props.outcome_as_of);
+  const notes = publicDataNotes(props.data_notes);
+  const shareHref = hasShareablePage ? `/incident/${props.id}/` : `/?incident=${props.id}`;
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    if (!dialog.open) dialog.showModal();
+    const closeButton = dialog.querySelector<HTMLButtonElement>(".detail-close");
+    closeButton?.focus();
+
+    function onCancel(event: Event) {
+      event.preventDefault();
+      onClose();
+    }
+    dialog.addEventListener("cancel", onCancel);
+    return () => {
+      dialog.removeEventListener("cancel", onCancel);
+      if (dialog.open) dialog.close();
+    };
+  }, [incident.id, onClose]);
 
   return (
-    <aside className="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <dialog
+      ref={dialogRef}
+      className="detail-panel"
+      aria-labelledby="detail-title"
+      aria-modal="true"
+    >
       <button type="button" className="detail-close" onClick={onClose} aria-label="Close">
         <span aria-hidden="true">×</span>
       </button>
@@ -47,7 +77,9 @@ export function DetailPanel({ incident, onClose }: Props) {
           <img src="/globe/poster.webp" alt="" />
         </div>
       )}
-      <p className="detail-kicker">{formatIncidentDate(props.incident_date, props.date_precision)}</p>
+      <p className="detail-kicker">
+        {formatIncidentDate(props.incident_date, props.date_precision)}
+      </p>
       <h2 id="detail-title">{props.church_name}</h2>
       <p className="detail-place">{location}</p>
       <p>
@@ -56,9 +88,15 @@ export function DetailPanel({ incident, onClose }: Props) {
           {SEVERITY_LABELS[props.severity]}
         </span>
       </p>
-      <p>
-        <a href={`/incident/${props.id}/`}>Open shareable incident page</a>
-      </p>
+      {hasShareablePage ? (
+        <p>
+          <a href={shareHref}>Open shareable incident page</a>
+        </p>
+      ) : (
+        <p className="muted">
+          A shareable incident page will be available after the next site rebuild.
+        </p>
+      )}
       <p className="muted">{LOCATION_PRECISION_LABELS[props.location_precision]}</p>
       {props.location_precision !== "exact" ? (
         <p>
@@ -79,7 +117,11 @@ export function DetailPanel({ incident, onClose }: Props) {
         <CitedFact label="Location" value={location} field="location" sources={props.sources} />
         <CitedFact
           label="Incident date"
-          value={`${formatIncidentDate(props.incident_date, props.date_precision)}${props.date_precision !== "day" ? ` (${props.date_precision} precision)` : ""}`}
+          value={`${formatIncidentDate(props.incident_date, props.date_precision)}${
+            props.date_precision !== "day"
+              ? ` (${DATE_PRECISION_LABELS[props.date_precision]} precision)`
+              : ""
+          }`}
           field="date"
           sources={props.sources}
         />
@@ -113,10 +155,10 @@ export function DetailPanel({ incident, onClose }: Props) {
 
       <SourceStrength sources={props.sources} />
 
-      {props.data_notes ? (
+      {notes ? (
         <section className="notes">
           <h3>Data notes</h3>
-          <p>{props.data_notes}</p>
+          <p>{notes}</p>
         </section>
       ) : null}
 
@@ -139,38 +181,38 @@ export function DetailPanel({ incident, onClose }: Props) {
               <li key={source.id} className="source-card">
                 <SourceFavicon url={source.url} publisher={source.publisher} />
                 <div>
-                <p>
-                  <strong>{source.publisher}</strong>
-                </p>
-                <p>
-                  <a href={source.url} rel="noreferrer" target="_blank">
-                    {source.title}
-                  </a>
-                </p>
-                <p>
-                  {SOURCE_TYPE_LABELS[source.source_type]}
-                  {source.published_at
-                    ? ` · ${formatIncidentDate(source.published_at, "day")}`
-                    : ""}
-                  {source.language ? ` · ${source.language}` : ""}
-                </p>
-                {source.archive_url ? (
                   <p>
-                    <a href={source.archive_url} rel="noreferrer" target="_blank">
-                      Archive copy
+                    <strong>{source.publisher}</strong>
+                  </p>
+                  <p>
+                    <a href={source.url} rel="noreferrer" target="_blank">
+                      {source.title}
                     </a>
                   </p>
-                ) : null}
-                <p>
-                  Supports:{" "}
-                  {source.supports.map((field) => SUPPORT_LABELS[field] ?? field).join(", ")}
-                </p>
+                  <p>
+                    {SOURCE_TYPE_LABELS[source.source_type]}
+                    {source.published_at
+                      ? ` · ${formatIncidentDate(source.published_at, "day")}`
+                      : ""}
+                    {source.language ? ` · ${source.language}` : ""}
+                  </p>
+                  {source.archive_url ? (
+                    <p>
+                      <a href={source.archive_url} rel="noreferrer" target="_blank">
+                        Archive copy
+                      </a>
+                    </p>
+                  ) : null}
+                  <p>
+                    Supports:{" "}
+                    {source.supports.map((field) => SUPPORT_LABELS[field] ?? field).join(", ")}
+                  </p>
                 </div>
               </li>
             ))}
           </ol>
         )}
       </section>
-    </aside>
+    </dialog>
   );
 }

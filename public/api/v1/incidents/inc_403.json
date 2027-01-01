@@ -1,0 +1,90 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_403",
+    "city": "Ancud",
+    "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BioBioChile",
+      "height": null,
+      "license": null,
+      "image_url": "https://media.biobiochile.cl/wp-content/uploads/2020/01/social-whatsapp-image-2020-01-22-at-06-43-55-600x315.jpeg",
+      "license_url": null,
+      "source_page_url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2020/01/22/incendio-destruye-en-su-totalidad-iglesia-san-francisco-de-ancud.shtml"
+    },
+    "region": "Los Lagos",
+    "outcome": "charges_dropped",
+    "sources": [
+      {
+        "id": "src_3005",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2020/01/22/incendio-destruye-en-su-totalidad-iglesia-san-francisco-de-ancud.shtml",
+        "title": "Incendio destruye en su totalidad Iglesia San Francisco de Ancud",
+        "language": "es",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BioBioChile",
+        "archive_url": "https://web.archive.org/web/20250123084625/https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2020/01/22/incendio-destruye-en-su-totalidad-iglesia-san-francisco-de-ancud.shtml",
+        "source_type": "news",
+        "published_at": "2020-01-22"
+      },
+      {
+        "id": "src_3006",
+        "url": "https://www.fiscaliadechile.cl/actualidad/noticias/regionales/ancud-en-prision-preventiva-queda-imputado-por-incendio-de-iglesia",
+        "title": "Ancud: En prisión preventiva queda imputado por incendio de iglesia San Francisco",
+        "language": "es",
+        "supports": [
+          "cause",
+          "outcome",
+          "date"
+        ],
+        "publisher": "Fiscalía de Chile",
+        "archive_url": null,
+        "source_type": "official_statement",
+        "published_at": "2020-04-22"
+      },
+      {
+        "id": "src_3007",
+        "url": "https://www.aciprensa.com/noticias/88524/obispado-lamenta-que-incendio-de-iglesia-haya-quedado-impune",
+        "title": "Obispado lamenta que incendio de iglesia haya quedado impune",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date"
+        ],
+        "publisher": "ACI Prensa",
+        "archive_url": "https://web.archive.org/web/20260125112037/https://www.aciprensa.com/noticias/88524/obispado-lamenta-que-incendio-de-iglesia-haya-quedado-impune",
+        "source_type": "news",
+        "published_at": "2021-07-02"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_403",
+    "data_notes": "Cause: suspected_criminal because prosecutors investigated the fire as arson and sought preventive detention for a charged suspect. Outcome: charges_dropped because prosecutors later requested suspension and closure of the trial in July 2021.",
+    "year_built": null,
+    "church_name": "Iglesia San Francisco de Ancud",
+    "description": "An early-morning fire completely destroyed the century-old Iglesia San Francisco in Ancud, on Chiloé Island. The wooden structure collapsed and the flames also reached the adjacent parish house.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2020-01-22",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-07-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -73.8287225,
+    "latitude": -41.8682162
+  }
+}

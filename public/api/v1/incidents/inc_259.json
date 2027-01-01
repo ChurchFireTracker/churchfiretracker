@@ -1,0 +1,75 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_259",
+    "city": "Amstelveen",
+    "cause": "undetermined",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "NOS",
+      "height": null,
+      "license": null,
+      "image_url": "https://images.cdn.nos.nl/5/7/E/J/D/B/Aa1E25YS1wnnAx6dU7LeQxW8RbTkZLuvtS42qV9/6x3x1584x891-1280x720.webp",
+      "license_url": null,
+      "source_page_url": "https://nos.nl/artikel/2250602-toren-urbanuskerk-amstelveen-gespaard-bij-enorme-brand"
+    },
+    "region": "North Holland",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2019",
+        "url": "https://nos.nl/artikel/2250602-toren-urbanuskerk-amstelveen-gespaard-bij-enorme-brand",
+        "title": "Toren Urbanuskerk Amstelveen gespaard bij enorme brand",
+        "language": "nl",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "NOS",
+        "archive_url": "https://web.archive.org/web/20240604012648/https://nos.nl/artikel/2250602-toren-urbanuskerk-amstelveen-gespaard-bij-enorme-brand",
+        "source_type": "news",
+        "published_at": "2018-09-16"
+      },
+      {
+        "id": "src_2020",
+        "url": "https://nos.nl/artikel/2250643-ik-hoopte-op-een-keukenbrandje-maar-toen-sloegen-de-vlammen-uit-het-dak",
+        "title": "'Ik hoopte op een keukenbrandje, maar toen sloegen de vlammen uit het dak'",
+        "language": "nl",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "NOS",
+        "archive_url": "https://web.archive.org/web/20240603191911/https://nos.nl/artikel/2250643-ik-hoopte-op-een-keukenbrandje-maar-toen-sloegen-de-vlammen-uit-het-dak",
+        "source_type": "news",
+        "published_at": "2018-09-16"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_259",
+    "data_notes": "Cause recorded as undetermined as the linked NOS reports do not state an established cause. Severity recorded as major_damage because the tower survived and the church was later rebuilt. Coordinates from Wikidata (Q2646740).",
+    "year_built": null,
+    "church_name": "Sint-Urbanuskerk",
+    "description": "A large fire broke out on the evening of 15 September 2018 at the Sint-Urbanuskerk in Amstelveen's Bovenkerk district, destroying the church's nave, roof, and newly restored historic organ. Firefighters saved the 65-metre bell tower.",
+    "country_iso2": "NL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2018-09-15",
+    "incident_type": "fire",
+    "outcome_as_of": "2018-09-16",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 4.833972,
+    "latitude": 52.293811
+  }
+}

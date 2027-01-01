@@ -1,0 +1,75 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_255",
+    "city": "Porsgrunn",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "NRK",
+      "height": null,
+      "license": null,
+      "image_url": "https://gfx.nrk.no/XrhpSGrxQ0i2H337bTRjVQmerHFE5lGBIUIjtqWnJR8Q.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.nrk.no/vestfoldogtelemark/ostre-porsgrunn-kirke-i-brann-1.7588826"
+    },
+    "region": "Telemark",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_2011",
+        "url": "https://www.nrk.no/vestfoldogtelemark/ostre-porsgrunn-kirke-i-brann-1.7588826",
+        "title": "Østre Porsgrunn kirke totalskadd i brann i natt",
+        "language": "no",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "NRK",
+        "archive_url": "https://web.archive.org/web/20241127142951/https://www.nrk.no/vestfoldogtelemark/ostre-porsgrunn-kirke-i-brann-1.7588826",
+        "source_type": "news",
+        "published_at": "2011-04-11"
+      },
+      {
+        "id": "src_2012",
+        "url": "https://www.nrk.no/vestfoldogtelemark/fire-og-tre-ar-for-kirkebrann-1.10931384",
+        "title": "Begge må i fengsel for kirkebrannen",
+        "language": "no",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date"
+        ],
+        "publisher": "NRK",
+        "archive_url": "https://web.archive.org/web/20250125010457/https://www.nrk.no/vestfoldogtelemark/fire-og-tre-ar-for-kirkebrann-1.10931384",
+        "source_type": "news",
+        "published_at": "2013-03-01"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_255",
+    "data_notes": "Court also ordered over 34 million NOK in damages. Coordinates from Wikidata (Q3701870).",
+    "year_built": null,
+    "church_name": "Østre Porsgrunn Church (Østre Porsgrunn kirke)",
+    "description": "The historic 250-year-old Østre Porsgrunn Church burned to the ground overnight on 11 April 2011, with its tower collapsing and none of its contents saved. In March 2013, two men aged 19 and 20 were sentenced to four years and three and a half years in prison for setting the fire.",
+    "country_iso2": "NO",
+    "denomination": "Church of Norway",
+    "history_note": null,
+    "incident_date": "2011-04-11",
+    "incident_type": "fire",
+    "outcome_as_of": "2013-03-01",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 9.647917,
+    "latitude": 59.136278
+  }
+}

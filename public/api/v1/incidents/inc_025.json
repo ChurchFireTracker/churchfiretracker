@@ -1,0 +1,60 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_025",
+    "city": "Langtoft",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BBC News",
+      "height": null,
+      "license": null,
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11AF/production/_116372540_leadroof976.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bbc.co.uk/news/uk-england-55561596"
+    },
+    "region": "East Riding of Yorkshire",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_051",
+        "url": "https://www.bbc.co.uk/news/uk-england-55561596",
+        "title": "Gang who stole lead from churches jailed",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "https://web.archive.org/web/20220729195850/https://www.bbc.co.uk/news/uk-england-55561596",
+        "source_type": "news",
+        "published_at": "2021-01-06"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_025",
+    "data_notes": "Cause: confirmed_criminal because four men admitted multiple counts of theft and were jailed at Lincoln Crown Court. Outcome: convicted. Date: September 2019, with no day given, so date_precision is month and the date is stored as the first of the month. Severity: minor_damage because the damage was to the roof covering and rain damage inside, with repairs of about £30,000. The gang targeted more than 20 churches; only this one is included. Denomination is left blank because the sources reviewed do not state it. Location: coordinates from the Wikipedia article on St Peter's Church, Langtoft.",
+    "year_built": null,
+    "church_name": "St Peter's Church, Langtoft",
+    "description": "Thieves stripped lead from the roof of St Peter's Church in Langtoft, East Yorkshire, in September 2019. The theft caused rain damage to the building and its contents, and the church faced about £30,000 in repairs.",
+    "country_iso2": "GB",
+    "denomination": null,
+    "history_note": null,
+    "incident_date": "2019-09-01",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2021-01-06",
+    "date_precision": "month",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -0.45995,
+    "latitude": 54.0892
+  }
+}

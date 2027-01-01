@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_576",
+    "city": "Thakarpura",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Punjab",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4039",
+        "url": "https://www.newindianexpress.com/india/2022/Aug/31/four-masked-men-vandalize-a-church-in-punjab-set-car-on-fire-2493428.html",
+        "title": "Four masked men vandalize a church in Punjab, set car on fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The New Indian Express",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2022-08-31"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_576",
+    "data_notes": "Cause: suspected_criminal per police sources cited by The New Indian Express. Severity: minor_damage to church building/statues (plus a parked car burned).",
+    "year_built": null,
+    "church_name": "Infant Jesus Catholic Church, Thakarpura",
+    "description": "Four masked assailants forcibly entered Infant Jesus Catholic Church in Thakarpura village, Tarn Taran district, Punjab, broke statues of Mother Mary and Jesus Christ on the top floor, and set a vehicle parked on church premises on fire.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2022-08-30",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2022-08-31",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 74.857,
+    "latitude": 31.28
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_404",
+    "city": "Valparaíso",
+    "cause": "accidental",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Ministerio del Interior y Seguridad Pública (Chile)",
+      "height": null,
+      "license": null,
+      "image_url": "https://interior.gob.cl/media/2024/05/WhatsApp-Image-2024-05-22-at-14.15.00-1024x682.jpeg",
+      "license_url": null,
+      "source_page_url": "https://www.interior.gob.cl/noticias/2024/05/22/inauguran-restauracion-de-emblematica-iglesia-san-francisco-de-valparaiso-que-se-incendio-completamente-el-ano-2013/"
+    },
+    "region": "Valparaíso",
+    "outcome": "no_charges",
+    "sources": [
+      {
+        "id": "src_3008",
+        "url": "https://www.fiscaliadechile.cl/actualidad/noticias/regionales/fiscalia-aclaro-que-incendio-en-iglesia-san-francisco-no-fue-un",
+        "title": "Fiscalía aclaró que incendio en Iglesia San Francisco no fue un hecho delictual",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Fiscalía de Chile",
+        "archive_url": null,
+        "source_type": "official_statement",
+        "published_at": "2014-06-26"
+      },
+      {
+        "id": "src_3009",
+        "url": "https://www.interior.gob.cl/noticias/2024/05/22/inauguran-restauracion-de-emblematica-iglesia-san-francisco-de-valparaiso-que-se-incendio-completamente-el-ano-2013/",
+        "title": "Inauguran restauración de emblemática Iglesia San Francisco de Valparaíso, que se incendió completamente el año 2013",
+        "language": "es",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Ministerio del Interior y Seguridad Pública (Chile)",
+        "archive_url": "https://web.archive.org/web/20260615113047/https://www.interior.gob.cl/noticias/2024/05/22/inauguran-restauracion-de-emblematica-iglesia-san-francisco-de-valparaiso-que-se-incendio-completamente-el-ano-2013/",
+        "source_type": "official_statement",
+        "published_at": "2024-05-22"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_404",
+    "data_notes": "Cause: accidental per Valparaíso Local Prosecutor's Office (Fiscalía de Chile) citing Labocar's forensic report; court dismissed the case with no criminal liability. Rebuilt and reopened in May 2024.",
+    "year_built": 1846,
+    "church_name": "Iglesia San Francisco del Cerro Barón",
+    "description": "A fire completely destroyed the historic Iglesia San Francisco del Cerro Barón in Valparaíso. An investigation by Carabineros' Labocar unit determined the blaze originated from an overheated grill at adjacent university premises.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2013-08-02",
+    "incident_type": "fire",
+    "outcome_as_of": "2014-06-26",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -71.6007336,
+    "latitude": -33.039438
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_402",
+    "city": "Santiago",
+    "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Consejo de Defensa del Estado (Chile)",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.cde.cl/wp-content/uploads/2025/02/hojas.png",
+      "license_url": null,
+      "source_page_url": "https://www.cde.cl/cde-valora-sentencias-que-rechazan-demandas-contra-el-estado-por-incendios-en-las-iglesias-la-veracruz-y-de-la-asuncion-durante-el-estallido-social/"
+    },
+    "region": "Región Metropolitana",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3001",
+        "url": "https://www.cde.cl/cde-valora-sentencias-que-rechazan-demandas-contra-el-estado-por-incendios-en-las-iglesias-la-veracruz-y-de-la-asuncion-durante-el-estallido-social/",
+        "title": "CDE valora sentencias que rechazan demandas contra el Estado por incendios en las iglesias la Veracruz y La Asunción durante el Estallido Social",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "date"
+        ],
+        "publisher": "Consejo de Defensa del Estado (Chile)",
+        "archive_url": "https://web.archive.org/web/20260816034557/https://www.cde.cl/cde-valora-sentencias-que-rechazan-demandas-contra-el-estado-por-incendios-en-las-iglesias-la-veracruz-y-de-la-asuncion-durante-el-estallido-social/",
+        "source_type": "official_statement",
+        "published_at": "2026-05-05"
+      },
+      {
+        "id": "src_3004",
+        "url": "https://www.latercera.com/la-tercera-pm/noticia/las-perdidas-destrozos-iglesia-la-veracruz-monumento-historico-incendiado-ayer/899321/",
+        "title": "Las pérdidas y destrozos en Iglesia de la Veracruz, el monumento histórico incendiado ayer",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "La Tercera",
+        "archive_url": "https://web.archive.org/web/20241006081333/https://www.latercera.com/la-tercera-pm/noticia/las-perdidas-destrozos-iglesia-la-veracruz-monumento-historico-incendiado-ayer/899321/",
+        "source_type": "news",
+        "published_at": "2019-11-13"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_402",
+    "data_notes": "Cause: suspected_criminal per La Tercera and CDE reports describing an arson attack during protests; no criminal conviction reported. Severity: major_damage as the historic interior was heavily damaged and later rehabilitated.",
+    "year_built": null,
+    "church_name": "Iglesia de la Veracruz",
+    "description": "A fire damaged the interior of Iglesia de la Veracruz, a 19th-century national historic monument in Santiago's Barrio Lastarria, during protests in November 2019. Heritage and municipal authorities inspected the damage the following day.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-11-12",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-05-05",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -70.6413506,
+    "latitude": -33.4387452
+  }
+}

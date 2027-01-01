@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_119",
+    "city": "Penticton",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "British Columbia",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1020",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/catholic-churches-burned-osoyoos-penticton-1.6073976",
+        "title": "Overnight fires destroy 2 Catholic churches in Okanagan",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20260830134642/https://www.cbc.ca/news/canada/british-columbia/catholic-churches-burned-osoyoos-penticton-1.6073976",
+        "source_type": "news",
+        "published_at": "2021-06-21"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_119",
+    "data_notes": "RCMP stated the fire was being treated as suspicious. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Sacred Heart Church (Penticton Indian Band)",
+    "description": "Around 1 a.m. on June 21, 2021, an overnight fire destroyed Sacred Heart Church on Penticton Indian Band lands in British Columbia, reducing the building to rubble. RCMP treated the blaze as suspicious, and fire officials reported early indications that a liquid accelerant was used.",
+    "country_iso2": "CA",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2021-06-21",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-06-21",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:06:23.603034+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -119.58584,
+    "latitude": 49.48062
+  }
+}

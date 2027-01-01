@@ -3,6 +3,9 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Methodology",
+  description:
+    "Inclusion, classification, evidence, and publication rules for ChurchFireTracker incident records.",
+  alternates: { canonical: "/methodology/" },
 };
 
 export default function MethodologyPage() {

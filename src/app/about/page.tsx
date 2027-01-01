@@ -3,6 +3,9 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "About",
+  description:
+    "About ChurchFireTracker: an open-source, source-backed record of church damage, with open data and correction links.",
+  alternates: { canonical: "/about/" },
 };
 
 export default function AboutPage() {

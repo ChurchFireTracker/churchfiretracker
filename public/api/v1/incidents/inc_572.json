@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_572",
+    "city": "New Delhi",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Delhi",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4033",
+        "url": "https://www.thehindu.com/news/cities/Delhi/South-Delhi-church-vandalised/article60329418.ece",
+        "title": "Another Delhi church vandalised",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Hindu",
+        "archive_url": "http://web.archive.org/web/20230723103748/https://www.thehindu.com/news/cities/Delhi/South-Delhi-church-vandalised/article60329418.ece",
+        "source_type": "news",
+        "published_at": "2015-02-02"
+      },
+      {
+        "id": "src_4034",
+        "url": "https://indianexpress.com/article/cities/delhi/church-allegedly-vandalised-in-south-delhis-vasant-kunj/",
+        "title": "Church vandalised again, this time in Vasant Kunj",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "The Indian Express",
+        "archive_url": "http://web.archive.org/web/20240722084510/https://indianexpress.com/article/cities/delhi/church-allegedly-vandalised-in-south-delhis-vasant-kunj/",
+        "source_type": "news",
+        "published_at": "2015-02-02"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_572",
+    "data_notes": "Cause: suspected_criminal (police registered a theft case following break-in and interior vandalism). Severity: minor_damage.",
+    "year_built": null,
+    "church_name": "St. Alphonsa's Church, Vasant Kunj",
+    "description": "Intruders broke into St. Alphonsa's Church in South Delhi's Vasant Kunj during the early hours of February 2, 2015, ransacking and vandalizing the church interior. Delhi Police registered a case of theft and opened an investigation.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2015-02-02",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2015-02-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 77.151,
+    "latitude": 28.5292
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_261",
+    "city": "Paris",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Île-de-France",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2023",
+        "url": "https://www.leparisien.fr/paris-75/paris-l-incendie-a-l-eglise-saint-sulpice-n-etait-pas-accidentel-18-03-2019-8034678.php",
+        "title": "Paris : l'incendie à l'église Saint-Sulpice n'était pas accidentel",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Le Parisien",
+        "archive_url": "https://web.archive.org/web/20251114162613/https://www.leparisien.fr/paris-75/paris-l-incendie-a-l-eglise-saint-sulpice-n-etait-pas-accidentel-18-03-2019-8034678.php",
+        "source_type": "news",
+        "published_at": "2019-03-18"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_261",
+    "data_notes": "Cause recorded as confirmed_criminal based on initial findings of the Laboratoire central de la préfecture de police reported by Le Parisien that the fire's origin was human and deliberate. Severity recorded as minor_damage (borderline with major_damage) because damage was confined to the entrance/doors. Coordinates from Wikidata (Q295844).",
+    "year_built": null,
+    "church_name": "Église Saint-Sulpice",
+    "description": "A fire broke out on Sunday afternoon, 17 March 2019, at the entrance of Église Saint-Sulpice in Paris's 6th arrondissement, damaging the church doors and entrance area. Police investigators and the Prefecture of Police central laboratory concluded the fire was started deliberately in a pile of stored clothing.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-03-17",
+    "incident_type": "fire",
+    "outcome_as_of": "2019-03-18",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 2.334923,
+    "latitude": 48.851002
+  }
+}

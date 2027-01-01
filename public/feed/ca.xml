@@ -1,14 +1,147 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in CA</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
-  <updated>2022-04-08T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <title>ChurchFireTracker incidents in Canada</title>
+  <link href="https://churchfiretracker.com/feed/ca.xml" rel="self"/>
+  <updated>2025-11-24T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/ca.xml</id>
+  <entry>
+    <title>All Saints Ukrainian Orthodox Church (2025-09-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_111/"/>
+    <id>https://churchfiretracker.com/incident/inc_111/</id>
+    <updated>2025-10-13T00:00:00Z</updated>
+    <summary>On September 21, 2025, a fire burned All Saints Ukrainian Orthodox Church in Bellis, Alberta, to the ground. Smoky Lake RCMP reported that fire investigators determined an accelerant was likely used and charged two individuals with arson.</summary>
+  </entry>
+  <entry>
+    <title>Église de l'Immaculée-Conception (2025-07-17)</title>
+    <link href="https://churchfiretracker.com/incident/inc_113/"/>
+    <id>https://churchfiretracker.com/incident/inc_113/</id>
+    <updated>2025-07-18T00:00:00Z</updated>
+    <summary>Just before 6 p.m. on July 17, 2025, lightning struck Église de l'Immaculée-Conception in Saint-Ours, Quebec, during a thunderstorm, sparking a fire that engulfed the roof and spire. Firefighters from 11 municipalities battled the blaze for 10 hours, leaving only the four stone walls standing and destroying the interior paintings and Casavant organ.</summary>
+  </entry>
+  <entry>
+    <title>St. George Anglican Church (2024-09-28)</title>
+    <link href="https://churchfiretracker.com/incident/inc_112/"/>
+    <id>https://churchfiretracker.com/incident/inc_112/</id>
+    <updated>2024-12-10T00:00:00Z</updated>
+    <summary>On September 28, 2024, a fire destroyed St. George Anglican Church in Loon Lake, Saskatchewan, which was fully engulfed when RCMP arrived. Investigators determined the blaze was suspicious, and RCMP arrested and charged a 25-year-old man with arson in December 2024.</summary>
+  </entry>
+  <entry>
+    <title>St. Anne's Anglican Church (2024-06-09)</title>
+    <link href="https://churchfiretracker.com/incident/inc_110/"/>
+    <id>https://churchfiretracker.com/incident/inc_110/</id>
+    <updated>2025-11-24T00:00:00Z</updated>
+    <summary>On June 9, 2024, a four-alarm fire gutted the historic St. Anne's Anglican Church on Gladstone Avenue in Toronto's Little Portugal neighborhood, destroying the building and most of its interior murals. In November 2025, Toronto police confirmed the Office of the Fire Marshal concluded its investigation and deemed the fire a suspected arson.</summary>
+  </entry>
   <entry>
     <title>St. George Coptic Orthodox Church (2021-07-19)</title>
     <link href="https://churchfiretracker.com/incident/inc_013/"/>
     <id>https://churchfiretracker.com/incident/inc_013/</id>
     <updated>2022-04-08T00:00:00Z</updated>
     <summary>An early-morning fire destroyed the St. George Coptic Orthodox Church in Surrey's Whalley neighbourhood, leaving charred pieces of walls. Five days earlier, the church door had been damaged in an attempted arson.</summary>
+  </entry>
+  <entry>
+    <title>St. Columba Anglican Church (2021-07-02)</title>
+    <link href="https://churchfiretracker.com/incident/inc_138/"/>
+    <id>https://churchfiretracker.com/incident/inc_138/</id>
+    <updated>2021-07-02T00:00:00Z</updated>
+    <summary>Around 4 a.m. on July 2, 2021, an Anglican church in Tofino, British Columbia, was set ablaze, destroying part of a wall before firefighters extinguished the flames with minimal overall damage. RCMP deemed the fire suspicious.</summary>
+  </entry>
+  <entry>
+    <title>St. Jude's Parish (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_021/"/>
+    <id>https://churchfiretracker.com/incident/inc_021/</id>
+    <updated>2022-04-04T00:00:00Z</updated>
+    <summary>Orange paint was splashed on the wall of St. Jude's Parish in East Vancouver. Witnesses recorded the vandalism.</summary>
+  </entry>
+  <entry>
+    <title>St. Mary's Cathedral (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_126/"/>
+    <id>https://churchfiretracker.com/incident/inc_126/</id>
+    <updated>2023-05-04T00:00:00Z</updated>
+    <summary>Around 2:30 a.m. on July 1, 2021, Sebastian Rodriguez-Huerta sprayed red paint on the entrance of St. Mary's Cathedral in Calgary, Alberta, painting '182' above the front doors as the first of four Calgary churches vandalized that morning.</summary>
+  </entry>
+  <entry>
+    <title>St. Elizabeth of Hungary Catholic Church (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_127/"/>
+    <id>https://churchfiretracker.com/incident/inc_127/</id>
+    <updated>2023-05-04T00:00:00Z</updated>
+    <summary>In the early morning of July 1, 2021, Sebastian Rodriguez-Huerta vandalized St. Elizabeth of Hungary Church in Calgary, Alberta, spraying red paint on the church as part of a four-church vandalism spree in the Beltline area.</summary>
+  </entry>
+  <entry>
+    <title>Grace Presbyterian Church (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_128/"/>
+    <id>https://churchfiretracker.com/incident/inc_128/</id>
+    <updated>2023-05-04T00:00:00Z</updated>
+    <summary>In the early morning of July 1, 2021, Sebastian Rodriguez-Huerta vandalized Grace Presbyterian Church in Calgary, Alberta, spraying red paint on the building as part of a four-church vandalism spree.</summary>
+  </entry>
+  <entry>
+    <title>Sacred Heart Roman Catholic Church (Calgary) (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_129/"/>
+    <id>https://churchfiretracker.com/incident/inc_129/</id>
+    <updated>2023-05-04T00:00:00Z</updated>
+    <summary>In the early morning of July 1, 2021, Sebastian Rodriguez-Huerta vandalized Sacred Heart Roman Catholic Church in Calgary's Sunalta neighborhood, spraying red paint on the entrance and covering an outdoor statue of Jesus in red paint.</summary>
+  </entry>
+  <entry>
+    <title>St. Paul's Anglican Church (Gitwangak) (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_137/"/>
+    <id>https://churchfiretracker.com/incident/inc_137/</id>
+    <updated>2021-07-02T00:00:00Z</updated>
+    <summary>Late on July 1, 2021, a fire completely destroyed the 108-year-old St. Paul's Anglican Church on Gitwangak First Nation land near New Hazelton, British Columbia, days after a smaller suspicious fire damaged the building. RCMP deemed the fire suspicious.</summary>
+  </entry>
+  <entry>
+    <title>St. Patrick Co-Cathedral (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_139/"/>
+    <id>https://churchfiretracker.com/incident/inc_139/</id>
+    <updated>2021-07-01T00:00:00Z</updated>
+    <summary>Shortly after midnight on July 1, 2021, a fire broke out at St. Patrick Co-Cathedral in Yellowknife, Northwest Territories, shattering a window and causing minor damage to the building. RCMP deemed the fire suspicious and launched a criminal investigation.</summary>
+  </entry>
+  <entry>
+    <title>St. Jean Baptiste Catholic Church (2021-06-30)</title>
+    <link href="https://churchfiretracker.com/incident/inc_123/"/>
+    <id>https://churchfiretracker.com/incident/inc_123/</id>
+    <updated>2021-06-30T00:00:00Z</updated>
+    <summary>Early on June 30, 2021, a fire destroyed the century-old St. Jean Baptiste Catholic Church in Morinville, Alberta, collapsing its steeple and leaving charred remains to be levelled. Police and fire investigators treated the blaze as suspicious and investigated it as arson.</summary>
+  </entry>
+  <entry>
+    <title>St. Kateri Tekakwitha Church (2021-06-30)</title>
+    <link href="https://churchfiretracker.com/incident/inc_124/"/>
+    <id>https://churchfiretracker.com/incident/inc_124/</id>
+    <updated>2021-06-30T00:00:00Z</updated>
+    <summary>Around 4:20 a.m. on June 30, 2021, a fire broke out at St. Kateri Tekakwitha Church on Sipekne'katik First Nation in Nova Scotia, damaging the attached Katilin Healing and Cultural Centre. RCMP and the deputy fire marshal deemed the blaze suspicious.</summary>
+  </entry>
+  <entry>
+    <title>Our Lady of Lourdes Catholic Church (Chopaka) (2021-06-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_121/"/>
+    <id>https://churchfiretracker.com/incident/inc_121/</id>
+    <updated>2021-06-26T00:00:00Z</updated>
+    <summary>In the early hours of June 26, 2021, a fire burned the Chopaka Catholic church on the Lower Similkameen Indian Band reserve in British Columbia to the ground and spread briefly into nearby brush. RCMP treated the fire as suspicious.</summary>
+  </entry>
+  <entry>
+    <title>St. Ann's Church (Upper Similkameen Indian Band) (2021-06-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_122/"/>
+    <id>https://churchfiretracker.com/incident/inc_122/</id>
+    <updated>2021-06-26T00:00:00Z</updated>
+    <summary>In the early hours of June 26, 2021, an overnight fire destroyed St. Ann's Church on the Upper Similkameen Indian Band reserve near Hedley, British Columbia, within an hour of a separate church fire at Chopaka. RCMP treated both fires as suspicious.</summary>
+  </entry>
+  <entry>
+    <title>Sacred Heart Church (Penticton Indian Band) (2021-06-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_119/"/>
+    <id>https://churchfiretracker.com/incident/inc_119/</id>
+    <updated>2021-06-21T00:00:00Z</updated>
+    <summary>Around 1 a.m. on June 21, 2021, an overnight fire destroyed Sacred Heart Church on Penticton Indian Band lands in British Columbia, reducing the building to rubble. RCMP treated the blaze as suspicious, and fire officials reported early indications that a liquid accelerant was used.</summary>
+  </entry>
+  <entry>
+    <title>St. Gregory's Church (Osoyoos Indian Band) (2021-06-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_120/"/>
+    <id>https://churchfiretracker.com/incident/inc_120/</id>
+    <updated>2021-06-21T00:00:00Z</updated>
+    <summary>Around 3:10 a.m. on June 21, 2021, an overnight fire burned St. Gregory's Church on Osoyoos Indian Band lands near Oliver, British Columbia, to the ground. RCMP treated the fire as suspicious, and the local volunteer fire chief said early indications pointed to a liquid accelerant.</summary>
+  </entry>
+  <entry>
+    <title>Saint Anne's Catholic Church (2021-04-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_125/"/>
+    <id>https://churchfiretracker.com/incident/inc_125/</id>
+    <updated>2021-04-27T00:00:00Z</updated>
+    <summary>Starting around 10:30 p.m. on April 26, 2021, a fire ripped through the century-old Saint Anne's Catholic Church in Listuguj First Nation, Quebec, collapsing its bell tower and destroying everything except the stone walls along with archival documents.</summary>
   </entry>
 </feed>

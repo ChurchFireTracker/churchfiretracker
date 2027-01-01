@@ -1,0 +1,74 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_265",
+    "city": "Grenoble",
+    "cause": "undetermined",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "franceinfo",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.franceinfo.fr/pictures/TCp-OPxiBgWBeF_i2-zi2GOZLik/40x0:999x539/1500x843/2019/01/17/phpUmcoq6.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.franceinfo.fr/faits-divers/incendie/une-eglise-de-grenoble-ravagee-par-un-violent-incendie_3148893.html"
+    },
+    "region": "Auvergne-Rhône-Alpes",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2029",
+        "url": "https://www.franceinfo.fr/faits-divers/incendie/une-eglise-de-grenoble-ravagee-par-un-violent-incendie_3148893.html",
+        "title": "Une église de Grenoble ravagée par un violent incendie",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "franceinfo",
+        "archive_url": "https://web.archive.org/web/20250724003858/https://www.franceinfo.fr/faits-divers/incendie/une-eglise-de-grenoble-ravagee-par-un-violent-incendie_3148893.html",
+        "source_type": "news",
+        "published_at": "2019-01-17"
+      },
+      {
+        "id": "src_2030",
+        "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/non-france-3-n-censure-aucune-information-incendie-eglise-saint-jacques-grenoble-1657832.html",
+        "title": "Non, France 3 n'a censuré aucune information sur l'incendie de l'église Saint-Jacques à Grenoble",
+        "language": "fr",
+        "supports": [
+          "description",
+          "severity",
+          "date"
+        ],
+        "publisher": "France 3 Auvergne-Rhône-Alpes",
+        "archive_url": "https://web.archive.org/web/20260304130342/https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/non-france-3-n-censure-aucune-information-incendie-eglise-saint-jacques-grenoble-1657832.html",
+        "source_type": "news",
+        "published_at": "2019-10-10"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_265",
+    "data_notes": "Cause conservatively recorded as undetermined until official confirmation from the linked France 3 article is verified; severity is total_loss as Franceinfo reported the building was completely destroyed. Coordinates from Wikidata (Q38622236).",
+    "year_built": null,
+    "church_name": "Église Saint-Jacques de Grenoble",
+    "description": "A fierce fire broke out overnight on 16–17 January 2019 at Église Saint-Jacques in Grenoble, completely destroying the church building and prompting the evacuation of around 100 nearby residents.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-01-17",
+    "incident_type": "fire",
+    "outcome_as_of": "2019-10-10",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 5.72522,
+    "latitude": 45.17973
+  }
+}

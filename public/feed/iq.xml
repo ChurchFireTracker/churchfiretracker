@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Iraq</title>
+  <link href="https://churchfiretracker.com/feed/iq.xml" rel="self"/>
+  <updated>2024-01-11T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/iq.xml</id>
+  <entry>
+    <title>Dominican Church of Our Lady of the Hour (Al-Saa'a) (2014-06-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_559/"/>
+    <id>https://churchfiretracker.com/incident/inc_559/</id>
+    <updated>2024-01-11T00:00:00Z</updated>
+    <summary>During the Islamic State occupation of Mosul beginning in 2014, the Dominican Church of Our Lady of the Hour (Al-Saa'a) suffered severe structural damage and its convent was looted and ransacked. UNESCO and the Dominican Order later led a multi-year restoration of the complex.</summary>
+  </entry>
+  <entry>
+    <title>Our Lady of Salvation Syriac Catholic Cathedral (Sayidat al-Nejat) (2010-10-31)</title>
+    <link href="https://churchfiretracker.com/incident/inc_558/"/>
+    <id>https://churchfiretracker.com/incident/inc_558/</id>
+    <updated>2010-11-27T00:00:00Z</updated>
+    <summary>An explosion outside Our Lady of Salvation Syriac Catholic Cathedral in Baghdad's Karrada district was followed by an armed siege inside the church during evening Mass, leaving the church interior heavily damaged. The Islamic State of Iraq claimed responsibility, and Iraqi authorities later reported arresting 12 suspects.</summary>
+  </entry>
+</feed>

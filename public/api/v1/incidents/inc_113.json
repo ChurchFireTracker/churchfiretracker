@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_113",
+    "city": "Saint-Ours",
+    "cause": "accidental",
+    "image": null,
+    "region": "Quebec",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1013",
+        "url": "https://www.cbc.ca/news/canada/montreal/church-fire-saint-ours-1.7588167",
+        "title": "Lightning-induced fire destroys historic church in Saint-Ours, Que., shakes community",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20261118105452/https://www.cbc.ca/news/canada/montreal/church-fire-saint-ours-1.7588167",
+        "source_type": "news",
+        "published_at": "2025-07-18"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_113",
+    "data_notes": "Fire officials attributed the blaze to a lightning strike during a thunderstorm. Built 1880-1882. City-level coordinates via Open-Meteo.",
+    "year_built": 1882,
+    "church_name": "Église de l'Immaculée-Conception",
+    "description": "Just before 6 p.m. on July 17, 2025, lightning struck Église de l'Immaculée-Conception in Saint-Ours, Quebec, during a thunderstorm, sparking a fire that engulfed the roof and spire. Firefighters from 11 municipalities battled the blaze for 10 hours, leaving only the four stone walls standing and destroying the interior paintings and Casavant organ.",
+    "country_iso2": "CA",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2025-07-17",
+    "incident_type": "fire",
+    "outcome_as_of": "2025-07-18",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -73.14915,
+    "latitude": 45.88337
+  }
+}

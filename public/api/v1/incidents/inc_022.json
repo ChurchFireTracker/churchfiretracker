@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_022",
+    "city": "Wichita",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Kansas",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_047",
+        "url": "https://www.sedgwickcounty.org/district-attorney/criminal-division/criminal-division-media-releases/sedgwick-county-district-attorneys-office-announces-sentencing-in-st-patricks-church-vandalism-case/",
+        "title": "Sedgwick County District Attorney's Office Announces Sentencing in St. Patrick's Church Vandalism Case",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Sedgwick County District Attorney's Office",
+        "archive_url": null,
+        "source_type": "official_statement",
+        "published_at": "2025-10-10"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_022",
+    "data_notes": "Cause: confirmed_criminal because the defendant pleaded guilty as charged to burglary, criminal desecration, theft and criminal damage to property. Outcome: convicted and sentenced on October 10, 2025 to 34 months in prison. Severity: minor_damage is a judgment call. The district attorney described significant vandalism and substantial damage to church property, including destroyed statues and artifacts, but did not describe structural damage to the building. The incident also involved burglary and theft; it is classified as vandalism because the reported harm is the destruction of the statue and artifacts. Location: coordinates from the OpenStreetMap way named Saint Patrick Roman Catholic Church, Wichita.",
+    "year_built": null,
+    "church_name": "St. Patrick's Catholic Church",
+    "description": "St. Patrick's Catholic Church in Wichita was vandalized, and a statue of St. Patrick and other religious artifacts were destroyed.",
+    "country_iso2": "US",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2025-03-15",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2025-10-10",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -97.345285,
+    "latitude": 37.719438
+  }
+}

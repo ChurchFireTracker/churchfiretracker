@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_121",
+    "city": "Keremeos",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "British Columbia",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1022",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/2-more-catholic-churches-burned-down-in-b-c-s-interior-1.6081796",
+        "title": "2 more Catholic churches burned down in B.C.'s Interior",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20260919172153/https://www.cbc.ca/news/canada/british-columbia/2-more-catholic-churches-burned-down-in-b-c-s-interior-1.6081796",
+        "source_type": "news",
+        "published_at": "2021-06-26"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_121",
+    "data_notes": "RCMP stated no arrests or charges had been made as of 2021-06-26 and treated the fire as suspicious. City-level coordinates for nearby Keremeos via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Our Lady of Lourdes Catholic Church (Chopaka)",
+    "description": "In the early hours of June 26, 2021, a fire burned the Chopaka Catholic church on the Lower Similkameen Indian Band reserve in British Columbia to the ground and spread briefly into nearby brush. RCMP treated the fire as suspicious.",
+    "country_iso2": "CA",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2021-06-26",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-06-26",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:06:23.603034+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -119.8357,
+    "latitude": 49.19975
+  }
+}

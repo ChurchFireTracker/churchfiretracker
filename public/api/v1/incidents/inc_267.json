@@ -1,0 +1,65 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_267",
+    "city": "Saint-Denis",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Île-de-France",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_2032",
+        "url": "https://www.leparisien.fr/seine-saint-denis-93/saint-denis-l-orgue-de-la-basilique-degrade-apres-une-intrusion-05-03-2019-8025483.php",
+        "title": "Saint-Denis : l'orgue de la basilique dégradé après une intrusion",
+        "language": "fr",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Le Parisien",
+        "archive_url": "https://web.archive.org/web/20241209080419/https://www.leparisien.fr/seine-saint-denis-93/saint-denis-l-orgue-de-la-basilique-degrade-apres-une-intrusion-05-03-2019-8025483.php",
+        "source_type": "news",
+        "published_at": "2019-03-05"
+      },
+      {
+        "id": "src_2033",
+        "url": "https://www.leparisien.fr/seine-saint-denis-93/saint-denis-sept-mois-de-prison-pour-l-intrus-de-la-basilique-10-05-2019-8069616.php",
+        "title": "Saint-Denis : sept mois de prison pour l'intrus de la basilique",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome"
+        ],
+        "publisher": "Le Parisien",
+        "archive_url": "https://web.archive.org/web/20250123170630/https://www.leparisien.fr/seine-saint-denis-93/saint-denis-sept-mois-de-prison-pour-l-intrus-de-la-basilique-10-05-2019-8069616.php",
+        "source_type": "news",
+        "published_at": "2019-05-10"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_267",
+    "data_notes": "Court retained diminished mental capacity in sentencing the 41-year-old defendant to seven months in prison. Coordinates from Wikidata (Q184407).",
+    "year_built": null,
+    "church_name": "Basilique cathédrale de Saint-Denis",
+    "description": "An intruder broke stained-glass windows of the south rose window to enter the Basilica of Saint-Denis and damaged its historic organ, which was discovered by the organist on Sunday morning. In May 2019, the Bobigny court sentenced a 41-year-old man to seven months in prison for the break-in and damage.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-03-03",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2019-05-10",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 2.359722222,
+    "latitude": 48.935555556
+  }
+}

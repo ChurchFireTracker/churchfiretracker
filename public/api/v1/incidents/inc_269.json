@@ -1,0 +1,73 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_269",
+    "city": "Nîmes",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "France 3 Occitanie",
+      "height": null,
+      "license": null,
+      "image_url": "https://france3-regions.franceinfo.fr/image/MhZn1SytEs9pyv9ArQ0OqQnvDQ0/930x620/regions/2020/06/09/5edf7c4cc84cd_eglise_gard_profanee-4079483.jpg",
+      "license_url": null,
+      "source_page_url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/nimes-eglise-notre-dame-enfants-vandalisee-1620461.html"
+    },
+    "region": "Occitanie",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_2035",
+        "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/nimes-eglise-notre-dame-enfants-vandalisee-1620461.html",
+        "title": "Nîmes : l'église Notre-Dame-des-Enfants vandalisée",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "France 3 Occitanie",
+        "archive_url": "https://web.archive.org/web/20260527003831/https://france3-regions.franceinfo.fr/occitanie/gard/nimes/nimes-eglise-notre-dame-enfants-vandalisee-1620461.html",
+        "source_type": "news",
+        "published_at": "2019-02-06"
+      },
+      {
+        "id": "src_2036",
+        "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/eglise-profanee-nimes-suspect-sera-juge-comparution-immediate-1665855.html",
+        "title": "Eglise profanée à Nîmes : un suspect sera jugé le 8 octobre 2019",
+        "language": "fr",
+        "supports": [
+          "cause",
+          "outcome"
+        ],
+        "publisher": "France 3 Occitanie",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2019-05-09"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_269",
+    "data_notes": "Exact trial outcome not in the linked May 2019 France 3 report; recorded as charged. Coordinates from Wikidata (Q60385444).",
+    "year_built": null,
+    "church_name": "Église Notre-Dame-des-Enfants",
+    "description": "Église Notre-Dame-des-Enfants in Nîmes was vandalised in early February 2019, with the interior defaced and religious objects damaged. A suspect was arrested and scheduled to stand trial in October 2019.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-02-05",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2019-05-09",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 4.375021,
+    "latitude": 43.830588
+  }
+}

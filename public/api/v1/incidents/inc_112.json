@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_112",
+    "city": "Loon Lake",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Saskatchewan",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_1012",
+        "url": "https://www.cbc.ca/news/canada/saskatchewan/loon-lake-church-fire-arrest-1.7406876",
+        "title": "Sask. RCMP arrest suspect in Loon Lake church fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20261011161112/https://www.cbc.ca/news/canada/saskatchewan/loon-lake-church-fire-arrest-1.7406876",
+        "source_type": "news",
+        "published_at": "2024-12-10"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_112",
+    "data_notes": "Suspect arrested 2024-12-07 and charged with one count of arson; classified as suspected_criminal pending conviction. City-level coordinates via Open-Meteo.",
+    "year_built": 1939,
+    "church_name": "St. George Anglican Church",
+    "description": "On September 28, 2024, a fire destroyed St. George Anglican Church in Loon Lake, Saskatchewan, which was fully engulfed when RCMP arrived. Investigators determined the blaze was suspicious, and RCMP arrested and charged a 25-year-old man with arson in December 2024.",
+    "country_iso2": "CA",
+    "denomination": "Anglican",
+    "history_note": null,
+    "incident_date": "2024-09-28",
+    "incident_type": "fire",
+    "outcome_as_of": "2024-12-10",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -109.161,
+    "latitude": 54.025
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_577",
+    "city": "Periyapatna",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Karnataka",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4040",
+        "url": "https://www.freepressjournal.in/india/karnataka-church-vandalised-in-mysuru",
+        "title": "Karnataka: Church vandalised in Mysuru",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Free Press Journal",
+        "archive_url": "http://web.archive.org/web/20230609041806/https://www.freepressjournal.in/india/karnataka-church-vandalised-in-mysuru",
+        "source_type": "news",
+        "published_at": "2022-12-28"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_577",
+    "data_notes": "Cause: suspected_criminal per Mysuru Superintendent of Police (prima facie theft and vandalism). Severity: minor_damage.",
+    "year_built": null,
+    "church_name": "St. Mary's Church, Periyapatna",
+    "description": "Unidentified assailants broke open the back door of St. Mary's Church in Periyapatna, Mysuru district, damaged a Baby Jesus statue, ransacked the altar, and stole the church's offerings box. Mysuru police said the incident appeared prima facie to be a theft.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2022-12-27",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2022-12-28",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 76.0981,
+    "latitude": 12.3372
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_122",
+    "city": "Hedley",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "British Columbia",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1023",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/2-more-catholic-churches-burned-down-in-b-c-s-interior-1.6081796",
+        "title": "2 more Catholic churches burned down in B.C.'s Interior",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20260919172153/https://www.cbc.ca/news/canada/british-columbia/2-more-catholic-churches-burned-down-in-b-c-s-interior-1.6081796",
+        "source_type": "news",
+        "published_at": "2021-06-26"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_122",
+    "data_notes": "RCMP stated no arrests or charges had been made as of 2021-06-26 and treated the fire as suspicious. City-level coordinates for Hedley via Open-Meteo.",
+    "year_built": null,
+    "church_name": "St. Ann's Church (Upper Similkameen Indian Band)",
+    "description": "In the early hours of June 26, 2021, an overnight fire destroyed St. Ann's Church on the Upper Similkameen Indian Band reserve near Hedley, British Columbia, within an hour of a separate church fire at Chopaka. RCMP treated both fires as suspicious.",
+    "country_iso2": "CA",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2021-06-26",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-06-26",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:06:23.603034+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -120.06914,
+    "latitude": 49.34975
+  }
+}

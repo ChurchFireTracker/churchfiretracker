@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Tanzania</title>
+  <link href="https://churchfiretracker.com/feed/tz.xml" rel="self"/>
+  <updated>2024-01-17T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/tz.xml</id>
+  <entry>
+    <title>Mary Queen of Peace Cathedral (2023-02-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_024/"/>
+    <id>https://churchfiretracker.com/incident/inc_024/</id>
+    <updated>2024-01-17T00:00:00Z</updated>
+    <summary>Mary Queen of Peace Cathedral in Geita was broken into during the night and church property was destroyed. The court found the defendant had destroyed church property worth about TZS 48.2 million.</summary>
+  </entry>
+</feed>

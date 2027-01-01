@@ -25,7 +25,7 @@ export function ChurchPhoto({
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={image.image_url}
-        alt={churchName}
+        alt={compact ? "" : churchName}
         width={image.width ?? 800}
         height={image.height ?? 450}
         loading="lazy"
