@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in FR</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
-  <updated>2023-03-30T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <title>ChurchFireTracker incidents in France</title>
+  <link href="https://churchfiretracker.com/feed/fr.xml" rel="self"/>
+  <updated>2024-11-09T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/fr.xml</id>
   <entry>
     <title>Cathédrale Saint-Pierre-et-Saint-Paul de Nantes (Nantes Cathedral) (2020-07-18)</title>
     <link href="https://churchfiretracker.com/incident/inc_002/"/>

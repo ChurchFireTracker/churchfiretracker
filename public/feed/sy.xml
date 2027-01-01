@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Syria</title>
+  <link href="https://churchfiretracker.com/feed/sy.xml" rel="self"/>
+  <updated>2026-07-16T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/sy.xml</id>
+  <entry>
+    <title>Mar Elias Church (Greek Orthodox Church of the Prophet Elias), Dweilaa (2025-06-22)</title>
+    <link href="https://churchfiretracker.com/incident/inc_019/"/>
+    <id>https://churchfiretracker.com/incident/inc_019/</id>
+    <updated>2026-07-16T00:00:00Z</updated>
+    <summary>During an evening service, an attacker entered Mar Elias Church in the Dweilaa neighbourhood of Damascus and detonated an explosive vest. The altar was heavily damaged, pews were covered in broken glass, and remains of wooden benches were thrown to the entrance.</summary>
+  </entry>
+</feed>

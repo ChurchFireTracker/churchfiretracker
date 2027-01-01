@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Philippines</title>
+  <link href="https://churchfiretracker.com/feed/ph.xml" rel="self"/>
+  <updated>2019-02-06T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/ph.xml</id>
+  <entry>
+    <title>Cathedral of Our Lady of Mount Carmel (Jolo Cathedral) (2019-01-27)</title>
+    <link href="https://churchfiretracker.com/incident/inc_017/"/>
+    <id>https://churchfiretracker.com/incident/inc_017/</id>
+    <updated>2019-02-06T00:00:00Z</updated>
+    <summary>Two improvised explosive devices went off at the Cathedral of Our Lady of Mount Carmel in Jolo on a Sunday morning, one inside the cathedral and one at the entrance. The first blast scattered wooden pews inside and blew out window glass.</summary>
+  </entry>
+</feed>

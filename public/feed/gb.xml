@@ -1,14 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in GB</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
-  <updated>2025-10-04T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <title>ChurchFireTracker incidents in United Kingdom</title>
+  <link href="https://churchfiretracker.com/feed/gb.xml" rel="self"/>
+  <updated>2026-03-09T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/gb.xml</id>
+  <entry>
+    <title>St Anne's Church, Kew (2026-01-10)</title>
+    <link href="https://churchfiretracker.com/incident/inc_027/"/>
+    <id>https://churchfiretracker.com/incident/inc_027/</id>
+    <updated>2026-03-09T00:00:00Z</updated>
+    <summary>A man broke into St Anne's Church in Kew, south-west London, and smashed a stained glass window. Two brass candlesticks were taken and later returned.</summary>
+  </entry>
   <entry>
     <title>St John the Baptist Church (2025-10-01)</title>
     <link href="https://churchfiretracker.com/incident/inc_011/"/>
     <id>https://churchfiretracker.com/incident/inc_011/</id>
     <updated>2025-10-04T00:00:00Z</updated>
     <summary>A fire engulfed St John the Baptist Church in Harleston. Firefighters saved much of the structure and the roof remained intact, but the building suffered significant internal damage.</summary>
+  </entry>
+  <entry>
+    <title>St Peter's Church, Langtoft (2019-09-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_025/"/>
+    <id>https://churchfiretracker.com/incident/inc_025/</id>
+    <updated>2021-01-06T00:00:00Z</updated>
+    <summary>Thieves stripped lead from the roof of St Peter's Church in Langtoft, East Yorkshire, in September 2019. The theft caused rain damage to the building and its contents, and the church faced about £30,000 in repairs.</summary>
   </entry>
 </feed>

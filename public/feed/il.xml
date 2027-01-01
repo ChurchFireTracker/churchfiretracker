@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in IL</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <title>ChurchFireTracker incidents in Israel</title>
+  <link href="https://churchfiretracker.com/feed/il.xml" rel="self"/>
   <updated>2017-12-12T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>https://churchfiretracker.com/feed/il.xml</id>
   <entry>
     <title>Church of the Multiplication of the Loaves and Fishes (2015-06-18)</title>
     <link href="https://churchfiretracker.com/incident/inc_014/"/>

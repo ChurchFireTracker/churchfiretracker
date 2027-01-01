@@ -1,10 +1,23 @@
-import { cpSync, existsSync, mkdirSync, rmSync, statSync, readdirSync } from "node:fs";
+import {
+  cpSync,
+  existsSync,
+  mkdirSync,
+  rmSync,
+  statSync,
+  readdirSync,
+  readFileSync,
+} from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const source = join(root, "node_modules", "cesium", "Build", "Cesium");
-const dest = join(root, "public", "cesium");
+const cesiumPackage = JSON.parse(
+  readFileSync(join(root, "node_modules", "cesium", "package.json"), "utf8"),
+);
+const version = cesiumPackage.version;
+const destRoot = join(root, "public", "cesium");
+const dest = join(destRoot, version);
 const dirs = ["Workers", "Assets", "Widgets", "ThirdParty"];
 const MAX_BYTES = 25 * 1024 * 1024;
 
@@ -12,7 +25,7 @@ if (!existsSync(source)) {
   throw new Error("Cesium build output not found. Run npm install first.");
 }
 
-rmSync(dest, { recursive: true, force: true });
+rmSync(destRoot, { recursive: true, force: true });
 mkdirSync(dest, { recursive: true });
 
 for (const dir of dirs) {
@@ -34,4 +47,6 @@ function walk(dir) {
 }
 
 walk(dest);
-console.log("Copied Cesium Workers, Assets, Widgets, and ThirdParty into public/cesium");
+console.log(
+  `Copied Cesium ${version} Workers, Assets, Widgets, and ThirdParty into public/cesium/${version}`,
+);

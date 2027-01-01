@@ -1,0 +1,77 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_016",
+    "city": "Negombo",
+    "cause": "confirmed_criminal",
+    "region": "Western Province",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_034",
+        "url": "https://www.nzherald.co.nz/world/inside-sri-lankas-day-of-terror-began-with-a-bomb-that-blew-off-a-church-roof/MCEDSPXTKZHHL6KPW463N4F43M/",
+        "title": "Inside: Sri Lanka's day of terror began with a bomb that blew off a church roof",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "NZ Herald",
+        "archive_url": "https://web.archive.org/web/20250824212805/https://www.nzherald.co.nz/world/inside-sri-lankas-day-of-terror-began-with-a-bomb-that-blew-off-a-church-roof/MCEDSPXTKZHHL6KPW463N4F43M/",
+        "source_type": "news",
+        "published_at": "2019-04-21"
+      },
+      {
+        "id": "src_035",
+        "url": "https://www.vaticannews.va/en/church/news/2019-07/sri-lanka-easter-attacks-church-rededicated-sebastian-negombo.html",
+        "title": "Sri Lanka's damaged St Sebastian's Church re-consecrated",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "location"
+        ],
+        "publisher": "Vatican News",
+        "archive_url": "https://web.archive.org/web/20250910175130/https://www.vaticannews.va/en/church/news/2019-07/sri-lanka-easter-attacks-church-rededicated-sebastian-negombo.html",
+        "source_type": "news",
+        "published_at": "2019-07-23"
+      },
+      {
+        "id": "src_036",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7z275yx65o",
+        "title": "Sri Lanka Easter attacks: Court finds 15 guilty over deadly bombings",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "https://web.archive.org/web/20261008093452/https://www.bbc.co.uk/news/articles/cqy7z275yx65o",
+        "source_type": "news",
+        "published_at": "2026-09-22"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_016",
+    "data_notes": "Cause: confirmed_criminal because the Colombo High Court convicted 15 men over the coordinated 2019 Easter Sunday bombings of three churches and hotels (BBC, September 22, 2026). The bombers themselves died in the blasts. Severity: major_damage because the roof was blown off and the altar destroyed, but the church was rebuilt and re-consecrated on July 21, 2019. Outcome: convicted, based on the September 22, 2026 verdict; nine other defendants were acquitted. Location: coordinates from the Wikipedia article on St. Sebastian's Church, Katuwapitiya. The other two churches bombed the same day, St. Anthony's Shrine in Colombo and Zion Church in Batticaloa, are not included in this batch.",
+    "year_built": null,
+    "church_name": "St. Sebastian's Church, Katuwapitiya",
+    "description": "A suicide bomb exploded at about 8:45 a.m. during Easter services at St. Sebastian's Church in Katuwapitiya, Negombo. The blast destroyed the altar and religious icons and blew off the church roof; the church was repaired and re-consecrated three months later.",
+    "country_iso2": "LK",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-04-21",
+    "incident_type": "explosion",
+    "outcome_as_of": "2026-09-22",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 79.859167,
+    "latitude": 7.211056
+  }
+}

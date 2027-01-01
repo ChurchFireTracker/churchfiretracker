@@ -1,15 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in US</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
-  <updated>2024-11-13T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <title>ChurchFireTracker incidents in United States</title>
+  <link href="https://churchfiretracker.com/feed/us.xml" rel="self"/>
+  <updated>2026-02-13T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/us.xml</id>
+  <entry>
+    <title>St. Patrick's Catholic Church (2025-03-15)</title>
+    <link href="https://churchfiretracker.com/incident/inc_022/"/>
+    <id>https://churchfiretracker.com/incident/inc_022/</id>
+    <updated>2025-10-10T00:00:00Z</updated>
+    <summary>St. Patrick's Catholic Church in Wichita was vandalized, and a statue of St. Patrick and other religious artifacts were destroyed.</summary>
+  </entry>
+  <entry>
+    <title>Saints Peter and Paul Catholic Church (2025-01-28)</title>
+    <link href="https://churchfiretracker.com/incident/inc_020/"/>
+    <id>https://churchfiretracker.com/incident/inc_020/</id>
+    <updated>2025-11-04T00:00:00Z</updated>
+    <summary>An outdoor marble statue of Mary holding the baby Jesus outside Saints Peter and Paul Catholic Church in Hopkinsville was attacked with an axe, and the heads of both figures were chopped off. The church estimated the damage at $20,000.</summary>
+  </entry>
   <entry>
     <title>First Baptist Church of Dallas (historic sanctuary) (2024-07-19)</title>
     <link href="https://churchfiretracker.com/incident/inc_006/"/>
     <id>https://churchfiretracker.com/incident/inc_006/</id>
     <updated>2024-11-13T00:00:00Z</updated>
     <summary>A four-alarm fire broke out on a Friday evening in the historic sanctuary of First Baptist Dallas. The interior was gutted, while the church worked to save the exterior walls.</summary>
+  </entry>
+  <entry>
+    <title>St. Robert's Catholic Church (St. Robert Bellarmine) (2023-09-04)</title>
+    <link href="https://churchfiretracker.com/incident/inc_028/"/>
+    <id>https://churchfiretracker.com/incident/inc_028/</id>
+    <updated>2025-03-31T00:00:00Z</updated>
+    <summary>A man entered St. Robert's Catholic Church in El Campo, Texas, unbolted the 130-pound tabernacle and took it away in a vehicle. The tabernacle was later recovered in a field near El Campo.</summary>
   </entry>
   <entry>
     <title>Middle Collegiate Church (2020-12-05)</title>

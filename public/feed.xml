@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ChurchFireTracker incidents</title>
   <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
-  <updated>2026-11-03T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed.xml</id>
   <entry>
     <title>St Paul's Presbyterian Church (2026-10-26)</title>
     <link href="https://churchfiretracker.com/incident/inc_012/"/>
@@ -26,11 +26,46 @@
     <summary>A fire broke out just before 6 a.m. at the rear of St Kilian's Church in Bendigo. Firefighters held the fire to the back of the church; the sacristy was destroyed, while the main body of the church, the altar, tabernacle and organ were not damaged.</summary>
   </entry>
   <entry>
+    <title>St Anne's Church, Kew (2026-01-10)</title>
+    <link href="https://churchfiretracker.com/incident/inc_027/"/>
+    <id>https://churchfiretracker.com/incident/inc_027/</id>
+    <updated>2026-03-09T00:00:00Z</updated>
+    <summary>A man broke into St Anne's Church in Kew, south-west London, and smashed a stained glass window. Two brass candlesticks were taken and later returned.</summary>
+  </entry>
+  <entry>
     <title>St John the Baptist Church (2025-10-01)</title>
     <link href="https://churchfiretracker.com/incident/inc_011/"/>
     <id>https://churchfiretracker.com/incident/inc_011/</id>
     <updated>2025-10-04T00:00:00Z</updated>
     <summary>A fire engulfed St John the Baptist Church in Harleston. Firefighters saved much of the structure and the roof remained intact, but the building suffered significant internal damage.</summary>
+  </entry>
+  <entry>
+    <title>Our Lady Help of Christians (2025-07-14)</title>
+    <link href="https://churchfiretracker.com/incident/inc_026/"/>
+    <id>https://churchfiretracker.com/incident/inc_026/</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <summary>Two people entered Our Lady Help of Christians church on Navan Road in Cabra, Dublin, and damaged a cushion and a pew with cigarette burns. They broke into the sacristy and stole donation envelopes containing about €200.</summary>
+  </entry>
+  <entry>
+    <title>Mar Elias Church (Greek Orthodox Church of the Prophet Elias), Dweilaa (2025-06-22)</title>
+    <link href="https://churchfiretracker.com/incident/inc_019/"/>
+    <id>https://churchfiretracker.com/incident/inc_019/</id>
+    <updated>2026-07-16T00:00:00Z</updated>
+    <summary>During an evening service, an attacker entered Mar Elias Church in the Dweilaa neighbourhood of Damascus and detonated an explosive vest. The altar was heavily damaged, pews were covered in broken glass, and remains of wooden benches were thrown to the entrance.</summary>
+  </entry>
+  <entry>
+    <title>St. Patrick's Catholic Church (2025-03-15)</title>
+    <link href="https://churchfiretracker.com/incident/inc_022/"/>
+    <id>https://churchfiretracker.com/incident/inc_022/</id>
+    <updated>2025-10-10T00:00:00Z</updated>
+    <summary>St. Patrick's Catholic Church in Wichita was vandalized, and a statue of St. Patrick and other religious artifacts were destroyed.</summary>
+  </entry>
+  <entry>
+    <title>Saints Peter and Paul Catholic Church (2025-01-28)</title>
+    <link href="https://churchfiretracker.com/incident/inc_020/"/>
+    <id>https://churchfiretracker.com/incident/inc_020/</id>
+    <updated>2025-11-04T00:00:00Z</updated>
+    <summary>An outdoor marble statue of Mary holding the baby Jesus outside Saints Peter and Paul Catholic Church in Hopkinsville was attacked with an axe, and the heads of both figures were chopped off. The church estimated the damage at $20,000.</summary>
   </entry>
   <entry>
     <title>Iglesia San Antonio de Padua (2024-10-11)</title>
@@ -47,11 +82,25 @@
     <summary>A four-alarm fire broke out on a Friday evening in the historic sanctuary of First Baptist Dallas. The interior was gutted, while the church worked to save the exterior walls.</summary>
   </entry>
   <entry>
+    <title>St. Robert's Catholic Church (St. Robert Bellarmine) (2023-09-04)</title>
+    <link href="https://churchfiretracker.com/incident/inc_028/"/>
+    <id>https://churchfiretracker.com/incident/inc_028/</id>
+    <updated>2025-03-31T00:00:00Z</updated>
+    <summary>A man entered St. Robert's Catholic Church in El Campo, Texas, unbolted the 130-pound tabernacle and took it away in a vehicle. The tabernacle was later recovered in a field near El Campo.</summary>
+  </entry>
+  <entry>
     <title>Stadtkirche Großröhrsdorf (Evangelische Kirche Großröhrsdorf) (2023-08-04)</title>
     <link href="https://churchfiretracker.com/incident/inc_010/"/>
     <id>https://churchfiretracker.com/incident/inc_010/</id>
     <updated>2024-10-17T00:00:00Z</updated>
     <summary>In the early morning, a side room of the Stadtkirche in Großröhrsdorf was set on fire. The fire spread to the roof structure and the interior, which burned out down to the walls, and the top of the church tower collapsed.</summary>
+  </entry>
+  <entry>
+    <title>Mary Queen of Peace Cathedral (2023-02-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_024/"/>
+    <id>https://churchfiretracker.com/incident/inc_024/</id>
+    <updated>2024-01-17T00:00:00Z</updated>
+    <summary>Mary Queen of Peace Cathedral in Geita was broken into during the night and church property was destroyed. The court found the defendant had destroyed church property worth about TZS 48.2 million.</summary>
   </entry>
   <entry>
     <title>Abu Sefein Church (2022-08-14)</title>
@@ -61,11 +110,25 @@
     <summary>A fire broke out on a Sunday morning at the Abu Sefein church in Imbaba, Giza, during a service. 41 people were killed, and the building was later assigned to the Armed Forces Engineering Authority for restoration.</summary>
   </entry>
   <entry>
+    <title>Holy Redeemer Catholic Church (2021-12-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_023/"/>
+    <id>https://churchfiretracker.com/incident/inc_023/</id>
+    <updated>2026-03-28T00:00:00Z</updated>
+    <summary>In the early hours after Christmas, two people entered the grounds of Holy Redeemer Catholic Church in Ambala Cantonment, broke lights and damaged a statue of Jesus Christ at the church entrance.</summary>
+  </entry>
+  <entry>
     <title>St. George Coptic Orthodox Church (2021-07-19)</title>
     <link href="https://churchfiretracker.com/incident/inc_013/"/>
     <id>https://churchfiretracker.com/incident/inc_013/</id>
     <updated>2022-04-08T00:00:00Z</updated>
     <summary>An early-morning fire destroyed the St. George Coptic Orthodox Church in Surrey's Whalley neighbourhood, leaving charred pieces of walls. Five days earlier, the church door had been damaged in an attempted arson.</summary>
+  </entry>
+  <entry>
+    <title>St. Jude's Parish (2021-07-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_021/"/>
+    <id>https://churchfiretracker.com/incident/inc_021/</id>
+    <updated>2022-04-04T00:00:00Z</updated>
+    <summary>Orange paint was splashed on the wall of St. Jude's Parish in East Vancouver. Witnesses recorded the vandalism.</summary>
   </entry>
   <entry>
     <title>Middle Collegiate Church (2020-12-05)</title>
@@ -89,6 +152,20 @@
     <summary>A four-alarm fire reported at 4:24 a.m. caused extensive damage to the historic San Gabriel Mission church, spreading to the roof and along the building. Crews stopped the fire before it reached the altar, museum and rectory.</summary>
   </entry>
   <entry>
+    <title>St Peter's Church, Langtoft (2019-09-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_025/"/>
+    <id>https://churchfiretracker.com/incident/inc_025/</id>
+    <updated>2021-01-06T00:00:00Z</updated>
+    <summary>Thieves stripped lead from the roof of St Peter's Church in Langtoft, East Yorkshire, in September 2019. The theft caused rain damage to the building and its contents, and the church faced about £30,000 in repairs.</summary>
+  </entry>
+  <entry>
+    <title>St. Sebastian's Church, Katuwapitiya (2019-04-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_016/"/>
+    <id>https://churchfiretracker.com/incident/inc_016/</id>
+    <updated>2026-09-22T00:00:00Z</updated>
+    <summary>A suicide bomb exploded at about 8:45 a.m. during Easter services at St. Sebastian's Church in Katuwapitiya, Negombo. The blast destroyed the altar and religious icons and blew off the church roof; the church was repaired and re-consecrated three months later.</summary>
+  </entry>
+  <entry>
     <title>Notre-Dame de Paris (2019-04-15)</title>
     <link href="https://churchfiretracker.com/incident/inc_001/"/>
     <id>https://churchfiretracker.com/incident/inc_001/</id>
@@ -101,6 +178,20 @@
     <id>https://churchfiretracker.com/incident/inc_003/</id>
     <updated>2020-11-02T00:00:00Z</updated>
     <summary>St. Mary Baptist Church in Port Barre was set on fire, the first of three Baptist churches in St. Landry Parish burned over a 10-day period. The church building was completely destroyed.</summary>
+  </entry>
+  <entry>
+    <title>Cathedral of Our Lady of Mount Carmel (Jolo Cathedral) (2019-01-27)</title>
+    <link href="https://churchfiretracker.com/incident/inc_017/"/>
+    <id>https://churchfiretracker.com/incident/inc_017/</id>
+    <updated>2019-02-06T00:00:00Z</updated>
+    <summary>Two improvised explosive devices went off at the Cathedral of Our Lady of Mount Carmel in Jolo on a Sunday morning, one inside the cathedral and one at the entrance. The first blast scattered wooden pews inside and blew out window glass.</summary>
+  </entry>
+  <entry>
+    <title>St. Peter and St. Paul Church (Botroseya Church) (2016-12-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_018/"/>
+    <id>https://churchfiretracker.com/incident/inc_018/</id>
+    <updated>2018-10-11T00:00:00Z</updated>
+    <summary>An improvised explosive device detonated inside St. Peter and St. Paul Church in the Abbasiya district of Cairo during Sunday Mass. Stained glass fell from the ceiling, the window frames were left empty, the wooden church door was broken, and murals of the Stations of the Cross were distorted.</summary>
   </entry>
   <entry>
     <title>Church of the Multiplication of the Loaves and Fishes (2015-06-18)</title>

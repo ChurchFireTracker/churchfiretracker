@@ -74,8 +74,12 @@ function escapeXml(value) {
     .replaceAll('"', "&quot;");
 }
 
-function atomFeed(title, entries) {
-  const updated = entries[0]?.updated ?? "2027-01-01T00:00:00Z";
+function atomFeed(title, entries, selfUrl, feedId) {
+  const updated =
+    entries
+      .map((entry) => entry.updated)
+      .sort()
+      .at(-1) ?? "2027-01-01T00:00:00Z";
   const items = entries
     .map(
       (entry) => `  <entry>
@@ -90,12 +94,21 @@ function atomFeed(title, entries) {
   return `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>${escapeXml(title)}</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <link href="${selfUrl}" rel="self"/>
   <updated>${updated}</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>${feedId}</id>
 ${items}
 </feed>
 `;
+}
+
+function countryFeedTitle(iso) {
+  try {
+    const name = new Intl.DisplayNames(["en"], { type: "region" }).of(iso.toUpperCase());
+    return `ChurchFireTracker incidents in ${name ?? iso.toUpperCase()}`;
+  } catch {
+    return `ChurchFireTracker incidents in ${iso.toUpperCase()}`;
+  }
 }
 
 const newest = [...incidents].sort((a, b) => b.incident_date.localeCompare(a.incident_date));
@@ -110,7 +123,12 @@ function entryFor(incident) {
 
 writeFileSync(
   join(root, "public", "feed.xml"),
-  atomFeed("ChurchFireTracker incidents", newest.map(entryFor)),
+  atomFeed(
+    "ChurchFireTracker incidents",
+    newest.map(entryFor),
+    "https://churchfiretracker.com/feed.xml",
+    "https://churchfiretracker.com/feed.xml",
+  ),
 );
 
 const countries = [...new Set(incidents.map((incident) => incident.country_iso2.toLowerCase()))];
@@ -118,7 +136,12 @@ for (const iso of countries) {
   const subset = newest.filter((incident) => incident.country_iso2.toLowerCase() === iso);
   writeFileSync(
     join(feedDir, `${iso}.xml`),
-    atomFeed(`ChurchFireTracker incidents in ${iso.toUpperCase()}`, subset.map(entryFor)),
+    atomFeed(
+      countryFeedTitle(iso),
+      subset.map(entryFor),
+      `https://churchfiretracker.com/feed/${iso}.xml`,
+      `https://churchfiretracker.com/feed/${iso}.xml`,
+    ),
   );
 }
 

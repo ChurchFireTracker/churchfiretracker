@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in EG</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <title>ChurchFireTracker incidents in Egypt</title>
+  <link href="https://churchfiretracker.com/feed/eg.xml" rel="self"/>
   <updated>2022-08-18T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>https://churchfiretracker.com/feed/eg.xml</id>
   <entry>
     <title>Abu Sefein Church (2022-08-14)</title>
     <link href="https://churchfiretracker.com/incident/inc_007/"/>
     <id>https://churchfiretracker.com/incident/inc_007/</id>
     <updated>2022-08-18T00:00:00Z</updated>
     <summary>A fire broke out on a Sunday morning at the Abu Sefein church in Imbaba, Giza, during a service. 41 people were killed, and the building was later assigned to the Armed Forces Engineering Authority for restoration.</summary>
+  </entry>
+  <entry>
+    <title>St. Peter and St. Paul Church (Botroseya Church) (2016-12-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_018/"/>
+    <id>https://churchfiretracker.com/incident/inc_018/</id>
+    <updated>2018-10-11T00:00:00Z</updated>
+    <summary>An improvised explosive device detonated inside St. Peter and St. Paul Church in the Abbasiya district of Cairo during Sunday Mass. Stained glass fell from the ceiling, the window frames were left empty, the wooden church door was broken, and murals of the Stations of the Cross were distorted.</summary>
   </entry>
 </feed>

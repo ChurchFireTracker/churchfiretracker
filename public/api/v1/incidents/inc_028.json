@@ -1,0 +1,64 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_028",
+    "city": "El Campo",
+    "cause": "confirmed_criminal",
+    "region": "Texas",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_055",
+        "url": "https://www.crossroadstoday.com/news/crime/el-campo-man-sentenced-for-stealing-church-tabernacle/article_c1f5641b-51de-45ac-9f3e-e04995bf960f.html",
+        "title": "El Campo man sentenced for stealing church tabernacle",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date"
+        ],
+        "publisher": "Crossroads Today (KAVU)",
+        "archive_url": "https://web.archive.org/web/20250403150814/https://www.crossroadstoday.com/news/crime/el-campo-man-sentenced-for-stealing-church-tabernacle/article_c1f5641b-51de-45ac-9f3e-e04995bf960f.html",
+        "source_type": "news",
+        "published_at": "2025-03-31"
+      },
+      {
+        "id": "src_056",
+        "url": "https://www.crossroadstoday.com/news/suspect-in-el-campo-catholic-church-theft-arrested/article_a905d208-50e0-11ee-8c91-1724c100e980.html",
+        "title": "Suspect in El Campo Catholic church theft arrested",
+        "language": "en",
+        "supports": [
+          "description",
+          "location",
+          "date"
+        ],
+        "publisher": "Crossroads Today (KAVU)",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2023-09-11"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_028",
+    "data_notes": "Cause: confirmed_criminal because one defendant pleaded guilty to criminal mischief, damage or destruction in a place of worship, and theft, and a co-defendant pleaded guilty to theft. Outcome: convicted; the first defendant was serving a two-year prison sentence and the co-defendant received five years' probation, as reported March 31, 2025. Severity: minor_damage because the tabernacle was unbolted and removed; the sources do not describe other damage. Name: an earlier report names the first suspect Jose Manuel Jaramillo, while the 2025 report names him Jesus Manuel Jaramillo. Location: MapQuest gives coordinates for Saint Robert's Church at 512 Tegner Street, El Campo, so precision is approximate.",
+    "year_built": null,
+    "church_name": "St. Robert's Catholic Church (St. Robert Bellarmine)",
+    "description": "A man entered St. Robert's Catholic Church in El Campo, Texas, unbolted the 130-pound tabernacle and took it away in a vehicle. The tabernacle was later recovered in a field near El Campo.",
+    "country_iso2": "US",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2023-09-04",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2025-03-31",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": -96.26922,
+    "latitude": 29.18901
+  }
+}

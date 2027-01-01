@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in AU</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <title>ChurchFireTracker incidents in Australia</title>
+  <link href="https://churchfiretracker.com/feed/au.xml" rel="self"/>
   <updated>2026-08-19T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>https://churchfiretracker.com/feed/au.xml</id>
   <entry>
     <title>St Kilian's Church (2026-07-31)</title>
     <link href="https://churchfiretracker.com/incident/inc_015/"/>

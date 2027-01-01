@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Ireland</title>
+  <link href="https://churchfiretracker.com/feed/ie.xml" rel="self"/>
+  <updated>2026-11-16T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/ie.xml</id>
+  <entry>
+    <title>Our Lady Help of Christians (2025-07-14)</title>
+    <link href="https://churchfiretracker.com/incident/inc_026/"/>
+    <id>https://churchfiretracker.com/incident/inc_026/</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <summary>Two people entered Our Lady Help of Christians church on Navan Road in Cabra, Dublin, and damaged a cushion and a pew with cigarette burns. They broke into the sacristy and stole donation envelopes containing about €200.</summary>
+  </entry>
+</feed>

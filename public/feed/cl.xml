@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in CL</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <title>ChurchFireTracker incidents in Chile</title>
+  <link href="https://churchfiretracker.com/feed/cl.xml" rel="self"/>
   <updated>2024-11-08T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>https://churchfiretracker.com/feed/cl.xml</id>
   <entry>
     <title>Iglesia San Antonio de Padua (2024-10-11)</title>
     <link href="https://churchfiretracker.com/incident/inc_008/"/>

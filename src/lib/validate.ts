@@ -20,6 +20,7 @@ import {
   SOURCE_TYPES,
 } from "./types";
 import { accidentalAllowed } from "./labels";
+import { publicDataNotes } from "./public-notes";
 
 function isOneOf<T extends string>(value: unknown, allowed: readonly T[]): value is T {
   return typeof value === "string" && (allowed as readonly string[]).includes(value);
@@ -121,7 +122,7 @@ export function parseIncidentFeature(value: unknown): IncidentFeature | null {
       severity: props.severity as Severity,
       outcome: props.outcome as Outcome,
       outcome_as_of: asNullableString(props.outcome_as_of),
-      data_notes: asNullableString(props.data_notes),
+      data_notes: publicDataNotes(asNullableString(props.data_notes)),
       last_verified_at: asNullableString(props.last_verified_at),
       year_built: typeof props.year_built === "number" ? props.year_built : null,
       year_built_note: asNullableString(props.year_built_note),

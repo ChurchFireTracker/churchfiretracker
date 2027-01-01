@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in DE</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <title>ChurchFireTracker incidents in Germany</title>
+  <link href="https://churchfiretracker.com/feed/de.xml" rel="self"/>
   <updated>2024-10-17T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>https://churchfiretracker.com/feed/de.xml</id>
   <entry>
     <title>Stadtkirche Großröhrsdorf (Evangelische Kirche Großröhrsdorf) (2023-08-04)</title>
     <link href="https://churchfiretracker.com/incident/inc_010/"/>

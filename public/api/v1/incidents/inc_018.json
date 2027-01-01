@@ -1,0 +1,62 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_018",
+    "city": "Cairo",
+    "cause": "confirmed_criminal",
+    "region": "Cairo",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_040",
+        "url": "https://www.madamasr.com/en/2016/12/11/feature/politics/from-the-flood-of-fury-and-tears-what-happened-at-st-peter-and-st-paul-church/",
+        "title": "From the flood of fury and tears: What happened at St. Peter and St. Paul Church?",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Mada Masr",
+        "archive_url": "https://web.archive.org/web/20261101154120/https://www.madamasr.com/en/2016/12/11/feature/politics/from-the-flood-of-fury-and-tears-what-happened-at-st-peter-and-st-paul-church/",
+        "source_type": "news",
+        "published_at": "2016-12-11"
+      },
+      {
+        "id": "src_041",
+        "url": "https://www.cnn.com/2018/10/11/middleeast/egypt-death-sentence-coptic-church-bombings-intl",
+        "title": "Egyptian military court sentences 17 people to death over church bombings",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome"
+        ],
+        "publisher": "CNN",
+        "archive_url": "https://web.archive.org/web/20181012022735/https://www.cnn.com/2018/10/11/middleeast/egypt-death-sentence-coptic-church-bombings-intl/",
+        "source_type": "news",
+        "published_at": "2018-10-11"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_018",
+    "data_notes": "Cause: confirmed_criminal because an Egyptian military court sentenced 17 people to death and 19 to life in prison over the 2016 and 2017 bombings of three churches, including this one, and a police checkpoint (CNN, October 11, 2018). Amnesty International criticized the military trial as unfair; the convictions are recorded as reported. Severity: major_damage because the interior, windows and door were badly damaged, but the building survived. No later appeal outcome was checked. Location: coordinates from the Wikipedia article on St. Peter and St. Paul's Church, Cairo.",
+    "year_built": null,
+    "church_name": "St. Peter and St. Paul Church (Botroseya Church)",
+    "description": "An improvised explosive device detonated inside St. Peter and St. Paul Church in the Abbasiya district of Cairo during Sunday Mass. Stained glass fell from the ceiling, the window frames were left empty, the wooden church door was broken, and murals of the Stations of the Cross were distorted.",
+    "country_iso2": "EG",
+    "denomination": "Coptic Orthodox",
+    "history_note": null,
+    "incident_date": "2016-12-11",
+    "incident_type": "explosion",
+    "outcome_as_of": "2018-10-11",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 31.2756,
+    "latitude": 30.0722
+  }
+}

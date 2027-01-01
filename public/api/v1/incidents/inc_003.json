@@ -3,36 +3,15 @@
   "attribution": "ChurchFireTracker, https://churchfiretracker.com",
   "incident": {
     "id": "inc_003",
-    "church_id": "ch_003",
-    "church_name": "St. Mary Baptist Church",
-    "denomination": "Baptist",
-    "country_iso2": "US",
-    "region": "Louisiana",
     "city": "Port Barre",
-    "location_precision": "city",
-    "incident_date": "2019-03-26",
-    "date_precision": "day",
-    "incident_type": "fire",
-    "description": "St. Mary Baptist Church in Port Barre was set on fire, the first of three Baptist churches in St. Landry Parish burned over a 10-day period. The church building was completely destroyed.",
     "cause": "confirmed_criminal",
-    "severity": "total_loss",
+    "region": "Louisiana",
     "outcome": "convicted",
-    "outcome_as_of": "2020-11-02",
-    "data_notes": "Cause: confirmed_criminal based on a guilty plea in federal court. Holden Matthews pleaded guilty on February 10, 2020 to intentionally setting fire to this church and two others, and was sentenced on November 2, 2020 to 25 years in prison. The other two churches, Greater Union Baptist Church (April 2, 2019) and Mount Pleasant Baptist Church (April 4, 2019), are not included in this seed set. Location: no confirmed coordinates for the church building were found, so the Wikidata coordinates of Port Barre are used with city precision.",
-    "last_verified_at": null,
-    "year_built": null,
-    "year_built_note": null,
-    "history_note": null,
-    "history_source_id": null,
     "sources": [
       {
         "id": "src_004",
         "url": "https://www.justice.gov/archives/opa/pr/louisiana-man-pleads-guilty-burning-three-baptist-churches-st-landry-parish",
-        "archive_url": "https://web.archive.org/web/20260818110549/https://www.justice.gov/archives/opa/pr/louisiana-man-pleads-guilty-burning-three-baptist-churches-st-landry-parish",
-        "publisher": "U.S. Department of Justice",
         "title": "Louisiana Man Pleads Guilty to Burning Three Baptist Churches in St. Landry Parish",
-        "published_at": "2020-02-10",
-        "source_type": "official_statement",
         "language": "en",
         "supports": [
           "description",
@@ -41,23 +20,44 @@
           "date",
           "location",
           "history"
-        ]
+        ],
+        "publisher": "U.S. Department of Justice",
+        "archive_url": "https://web.archive.org/web/20260818110549/https://www.justice.gov/archives/opa/pr/louisiana-man-pleads-guilty-burning-three-baptist-churches-st-landry-parish",
+        "source_type": "official_statement",
+        "published_at": "2020-02-10"
       },
       {
         "id": "src_005",
         "url": "https://apnews.com/article/holden-matthews-25-years-sentence-4c25b60217cdeacb289290c7fe626089",
-        "archive_url": "https://web.archive.org/web/20241119065747/https://apnews.com/article/holden-matthews-25-years-sentence-4c25b60217cdeacb289290c7fe626089",
-        "publisher": "Associated Press",
         "title": "Louisiana man gets 25 years for torching 3 Black churches",
-        "published_at": "2020-11-02",
-        "source_type": "news",
         "language": "en",
         "supports": [
           "outcome",
           "cause"
-        ]
+        ],
+        "publisher": "Associated Press",
+        "archive_url": "https://web.archive.org/web/20241119065747/https://apnews.com/article/holden-matthews-25-years-sentence-4c25b60217cdeacb289290c7fe626089",
+        "source_type": "news",
+        "published_at": "2020-11-02"
       }
     ],
+    "severity": "total_loss",
+    "church_id": "ch_003",
+    "data_notes": "Cause: confirmed_criminal based on a guilty plea in federal court. Holden Matthews pleaded guilty on February 10, 2020 to intentionally setting fire to this church and two others, and was sentenced on November 2, 2020 to 25 years in prison. The other two churches, Greater Union Baptist Church (April 2, 2019) and Mount Pleasant Baptist Church (April 4, 2019), are not included in this seed set. Location: no confirmed coordinates for the church building were found, so the Wikidata coordinates of Port Barre are used with city precision.",
+    "year_built": null,
+    "church_name": "St. Mary Baptist Church",
+    "description": "St. Mary Baptist Church in Port Barre was set on fire, the first of three Baptist churches in St. Landry Parish burned over a 10-day period. The church building was completely destroyed.",
+    "country_iso2": "US",
+    "denomination": "Baptist",
+    "history_note": null,
+    "incident_date": "2019-03-26",
+    "incident_type": "fire",
+    "outcome_as_of": "2020-11-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "city",
     "longitude": -91.95401,
     "latitude": 30.5602
   }

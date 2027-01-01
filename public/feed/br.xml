@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ChurchFireTracker incidents in BR</title>
-  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <title>ChurchFireTracker incidents in Brazil</title>
+  <link href="https://churchfiretracker.com/feed/br.xml" rel="self"/>
   <updated>2026-11-12T00:00:00Z</updated>
-  <id>https://churchfiretracker.com/</id>
+  <id>https://churchfiretracker.com/feed/br.xml</id>
   <entry>
     <title>Igreja Matriz São José (2026-10-11)</title>
     <link href="https://churchfiretracker.com/incident/inc_009/"/>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in India</title>
+  <link href="https://churchfiretracker.com/feed/in.xml" rel="self"/>
+  <updated>2026-03-28T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/in.xml</id>
+  <entry>
+    <title>Holy Redeemer Catholic Church (2021-12-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_023/"/>
+    <id>https://churchfiretracker.com/incident/inc_023/</id>
+    <updated>2026-03-28T00:00:00Z</updated>
+    <summary>In the early hours after Christmas, two people entered the grounds of Holy Redeemer Catholic Church in Ambala Cantonment, broke lights and damaged a statue of Jesus Christ at the church entrance.</summary>
+  </entry>
+</feed>

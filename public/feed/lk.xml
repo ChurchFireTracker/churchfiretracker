@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Sri Lanka</title>
+  <link href="https://churchfiretracker.com/feed/lk.xml" rel="self"/>
+  <updated>2026-09-22T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/lk.xml</id>
+  <entry>
+    <title>St. Sebastian's Church, Katuwapitiya (2019-04-21)</title>
+    <link href="https://churchfiretracker.com/incident/inc_016/"/>
+    <id>https://churchfiretracker.com/incident/inc_016/</id>
+    <updated>2026-09-22T00:00:00Z</updated>
+    <summary>A suicide bomb exploded at about 8:45 a.m. during Easter services at St. Sebastian's Church in Katuwapitiya, Negombo. The blast destroyed the altar and religious icons and blew off the church roof; the church was repaired and re-consecrated three months later.</summary>
+  </entry>
+</feed>

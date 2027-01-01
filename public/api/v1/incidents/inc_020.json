@@ -1,0 +1,65 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_020",
+    "city": "Hopkinsville",
+    "cause": "confirmed_criminal",
+    "region": "Kentucky",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_044",
+        "url": "https://www.justice.gov/usao-wdky/pr/hopkinsville-man-pleads-guilty-federal-charge-damaging-church-statue",
+        "title": "Hopkinsville Man Pleads Guilty to Federal Charge for Damaging Church Statue",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "severity"
+        ],
+        "publisher": "U.S. Department of Justice, Western District of Kentucky",
+        "archive_url": "https://web.archive.org/web/20260610162645/https://www.justice.gov/usao-wdky/pr/hopkinsville-man-pleads-guilty-federal-charge-damaging-church-statue",
+        "source_type": "official_statement",
+        "published_at": "2025-11-04"
+      },
+      {
+        "id": "src_045",
+        "url": "https://christiancountynow.com/news/267762-vandal-arrested-after-inflicting-20000-worth-of-damage-to-hopkinsville-church/",
+        "title": "Vandal arrested after inflicting $20,000 worth of damage to Hopkinsville church",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Christian County Now",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2025-02-05"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_020",
+    "data_notes": "Cause: confirmed_criminal because the defendant pleaded guilty to damage to religious property in federal court. Outcome: convicted by guilty plea, reported November 4, 2025. Sentencing was scheduled for March 10, 2026, but no report of the sentencing was found. Date: the Justice Department says the damage occurred on January 28 and 29, 2025; the church reported it on January 29, and January 28 is used. Severity: minor_damage because the damage was to an outdoor statue and the church building was not reported damaged. The statue stood outside the church, on church property. Location: coordinates from the OpenStreetMap way named Saints Peter and Paul Catholic Church, Hopkinsville.",
+    "year_built": null,
+    "church_name": "Saints Peter and Paul Catholic Church",
+    "description": "An outdoor marble statue of Mary holding the baby Jesus outside Saints Peter and Paul Catholic Church in Hopkinsville was attacked with an axe, and the heads of both figures were chopped off. The church estimated the damage at $20,000.",
+    "country_iso2": "US",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2025-01-28",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2025-11-04",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -87.481585,
+    "latitude": 36.86286
+  }
+}

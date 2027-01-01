@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_021",
+    "city": "Vancouver",
+    "cause": "confirmed_criminal",
+    "region": "British Columbia",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_046",
+        "url": "https://tnc.news/2022/04/04/no-criminal-record-for-woman-who-vandalized-vancouver-church/",
+        "title": "No criminal record for woman who vandalized Vancouver church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "True North",
+        "archive_url": "https://web.archive.org/web/20260721132121/https://tnc.news/2022/04/04/no-criminal-record-for-woman-who-vandalized-vancouver-church/",
+        "source_type": "news",
+        "published_at": "2022-04-04"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_021",
+    "data_notes": "Cause: confirmed_criminal because the defendant pleaded guilty to mischief for damage to the church. Outcome: recorded as convicted because of the guilty plea, but the court granted a conditional discharge with a $1,250 fine, community service and an apology letter, which means no criminal record. Date: July 1, 2021, as reported. Severity: minor_damage because the damage was paint on a wall. Location: coordinates from the OpenStreetMap way named Saint Jude's Parish, Vancouver.",
+    "year_built": null,
+    "church_name": "St. Jude's Parish",
+    "description": "Orange paint was splashed on the wall of St. Jude's Parish in East Vancouver. Witnesses recorded the vandalism.",
+    "country_iso2": "CA",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2021-07-01",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2022-04-04",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": null,
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -123.043815,
+    "latitude": 49.256695
+  }
+}

@@ -12,9 +12,15 @@ type Props = {
   incidents: IncidentFeature[];
   onSelect: (id: string) => void;
   headingId?: string;
+  heading?: string;
 };
 
-export function IncidentTable({ incidents, onSelect, headingId = "list-heading" }: Props) {
+export function IncidentTable({
+  incidents,
+  onSelect,
+  headingId = "list-heading",
+  heading = "Incident list",
+}: Props) {
   const [sortKey, setSortKey] = useState<SortKey>("date");
   const [direction, setDirection] = useState<"ascending" | "descending">("descending");
 
@@ -39,10 +45,10 @@ export function IncidentTable({ incidents, onSelect, headingId = "list-heading" 
 
   return (
     <section className="list-view" aria-labelledby={headingId}>
-      <h2 id={headingId}>Incident list</h2>
+      <h2 id={headingId}>{heading}</h2>
       {incidents.length === 0 ? <p>No published incidents match these filters.</p> : null}
       <table>
-        <caption>Filtered published incidents</caption>
+        <caption className="list-caption">Matching published incidents</caption>
         <thead>
           <tr>
             {(

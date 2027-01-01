@@ -18,7 +18,7 @@ import {
 } from "@/lib/filters";
 import { formatIncidentDate, formatLocation } from "@/lib/format";
 import { causeLabel, incidentTypeLabel, SEVERITY_LABELS, OUTCOME_LABELS } from "@/lib/labels";
-import { loadIncidents } from "@/lib/load-incidents";
+import { formatSavedDataDate, loadIncidents } from "@/lib/load-incidents";
 import type { Filters, IncidentFeature } from "@/lib/types";
 
 const CesiumGlobe = dynamic(() => import("./CesiumGlobe").then((mod) => mod.CesiumGlobe), {
@@ -27,10 +27,12 @@ const CesiumGlobe = dynamic(() => import("./CesiumGlobe").then((mod) => mod.Cesi
 
 type Props = {
   initialIncidents: IncidentFeature[];
+  prebuiltIds: string[];
 };
 
-export function GlobeExperience({ initialIncidents }: Props) {
+export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
   const searchRef = useRef<HTMLInputElement | null>(null);
+  const lastFocusRef = useRef<HTMLElement | null>(null);
   const [incidents, setIncidents] = useState<IncidentFeature[]>(initialIncidents);
   const [filters, setFilters] = useState<Filters>(defaultFilters);
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -38,7 +40,11 @@ export function GlobeExperience({ initialIncidents }: Props) {
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [mountGlobe, setMountGlobe] = useState(false);
   const [globeReady, setGlobeReady] = useState(false);
+  const [globeError, setGlobeError] = useState<string | null>(null);
+  const [globeAttempt, setGlobeAttempt] = useState(0);
   const [hover, setHover] = useState<{ label: string; x: number; y: number } | null>(null);
+  const [savedNotice, setSavedNotice] = useState<string | null>(null);
+  const shareableIds = useMemo(() => new Set(prebuiltIds), [prebuiltIds]);
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -51,7 +57,10 @@ export function GlobeExperience({ initialIncidents }: Props) {
   }, []);
 
   const requestGlobe = useCallback(() => {
+    setGlobeError(null);
+    setGlobeReady(false);
     setMountGlobe(true);
+    setGlobeAttempt((value) => value + 1);
   }, []);
 
   useEffect(() => {
@@ -59,10 +68,19 @@ export function GlobeExperience({ initialIncidents }: Props) {
     const refresh = () => {
       loadIncidents()
         .then((result) => {
-          if (cancelled || result.origin !== "live") return;
+          if (cancelled) return;
           setIncidents(result.collection.features);
+          if (result.origin === "snapshot") {
+            setSavedNotice(`Showing saved data from ${formatSavedDataDate(result.savedAt)}.`);
+          } else {
+            setSavedNotice(null);
+          }
         })
-        .catch(() => undefined);
+        .catch(() => {
+          if (!cancelled) {
+            setSavedNotice("Showing saved data from an earlier build.");
+          }
+        });
     };
     const idle = window.requestIdleCallback?.(refresh, { timeout: 2500 });
     const timer = idle === undefined ? window.setTimeout(refresh, 400) : undefined;
@@ -75,22 +93,29 @@ export function GlobeExperience({ initialIncidents }: Props) {
 
   const visible = useMemo(() => filterIncidents(incidents, filters), [incidents, filters]);
   const selected = incidents.find((item) => item.id === selectedId) ?? null;
-  const countries = useMemo(() => uniqueCountries(incidents), [incidents]);
+  const countries = useMemo(() => uniqueCountries(visible), [visible]);
   const latest = useMemo(
     () =>
-      [...incidents].sort((a, b) =>
+      [...visible].sort((a, b) =>
         b.properties.incident_date.localeCompare(a.properties.incident_date),
       )[0] ?? null,
-    [incidents],
+    [visible],
   );
-  const confirmed = incidents.filter((item) => item.properties.cause === "confirmed_criminal").length;
+  const confirmed = visible.filter((item) => item.properties.cause === "confirmed_criminal").length;
   const dots = useMemo(
     () =>
       visible.flatMap((incident) => {
         const [lon, lat] = incident.geometry.coordinates;
         const point = projectIncident(lon, lat);
         if (!point) return [];
-        return [{ id: incident.id, x: point.x, y: point.y, incidentType: incident.properties.incident_type }];
+        return [
+          {
+            id: incident.id,
+            x: point.x,
+            y: point.y,
+            incidentType: incident.properties.incident_type,
+          },
+        ];
       }),
     [visible],
   );
@@ -109,10 +134,24 @@ export function GlobeExperience({ initialIncidents }: Props) {
     [view],
   );
 
+  const closeDetail = useCallback(() => {
+    writeUrl(filters, null, view);
+    queueMicrotask(() => lastFocusRef.current?.focus());
+  }, [filters, view, writeUrl]);
+
+  const openDetail = useCallback(
+    (id: string, nextView = view) => {
+      lastFocusRef.current =
+        document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      writeUrl(filters, id, nextView);
+    },
+    [filters, view, writeUrl],
+  );
+
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        if (selectedId) writeUrl(filters, null);
+        if (selectedId) closeDetail();
         else if (filtersOpen) setFiltersOpen(false);
       }
       if (event.key === "/" && !(event.target instanceof HTMLInputElement)) {
@@ -122,7 +161,7 @@ export function GlobeExperience({ initialIncidents }: Props) {
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [filters, filtersOpen, selectedId, writeUrl]);
+  }, [closeDetail, filtersOpen, selectedId]);
 
   const chips = activeChips(filters);
 
@@ -136,15 +175,20 @@ export function GlobeExperience({ initialIncidents }: Props) {
           {view === "globe" ? (
             <>
               <GlobePoster dots={dots} faded={globeReady}>
-                {mountGlobe ? (
+                {mountGlobe && !globeError ? (
                   <CesiumGlobe
+                    key={globeAttempt}
                     incidents={visible}
                     selectedId={selected?.id ?? null}
-                    onSelect={(id) => writeUrl(filters, id)}
+                    onSelect={(id) => (id ? openDetail(id) : closeDetail())}
                     onHover={(label, point) =>
                       setHover(label && point ? { label, x: point.x, y: point.y } : null)
                     }
                     onReady={() => setGlobeReady(true)}
+                    onError={(message) => {
+                      setGlobeError(message);
+                      setGlobeReady(false);
+                    }}
                   />
                 ) : null}
               </GlobePoster>
@@ -158,7 +202,8 @@ export function GlobeExperience({ initialIncidents }: Props) {
             <IncidentTable
               incidents={visible}
               headingId="stage-list-heading"
-              onSelect={(id) => writeUrl(filters, id, "list")}
+              heading="Incident list"
+              onSelect={(id) => openDetail(id, "list")}
             />
           )}
         </div>
@@ -196,7 +241,10 @@ export function GlobeExperience({ initialIncidents }: Props) {
                   })}
                 </span>
                 <small>
-                  {formatIncidentDate(latest.properties.incident_date, latest.properties.date_precision)}
+                  {formatIncidentDate(
+                    latest.properties.incident_date,
+                    latest.properties.date_precision,
+                  )}
                 </small>
               </a>
             ) : (
@@ -211,6 +259,15 @@ export function GlobeExperience({ initialIncidents }: Props) {
           </button>
         ) : null}
 
+        {globeError ? (
+          <div className="globe-error" role="alert">
+            <p>{globeError} The poster map and incident list remain available.</p>
+            <button type="button" className="load-globe" onClick={requestGlobe}>
+              Retry 3D globe
+            </button>
+          </div>
+        ) : null}
+
         <div className="control-dock">
           <div className="dock-row">
             <div className="field search-field">
@@ -220,7 +277,9 @@ export function GlobeExperience({ initialIncidents }: Props) {
                 id="search"
                 type="search"
                 value={filters.query}
-                onChange={(event) => writeUrl({ ...filters, query: event.target.value }, selectedId)}
+                onChange={(event) =>
+                  writeUrl({ ...filters, query: event.target.value }, selectedId)
+                }
                 autoComplete="off"
                 placeholder="Search church or location"
               />
@@ -271,7 +330,7 @@ export function GlobeExperience({ initialIncidents }: Props) {
         <ControlPanel
           open={filtersOpen}
           filters={filters}
-          countries={countries}
+          countries={uniqueCountries(incidents)}
           onClose={() => setFiltersOpen(false)}
           onChange={(next) => {
             const stillVisible =
@@ -283,16 +342,29 @@ export function GlobeExperience({ initialIncidents }: Props) {
         {selected ? (
           <DetailPanel
             incident={selected}
-            onClose={() => writeUrl(filters, null, view)}
+            hasShareablePage={shareableIds.has(selected.id)}
+            onClose={closeDetail}
           />
+        ) : null}
+        {selectedId && !selected ? (
+          <p className="missing-incident" role="status">
+            No published incident matches that link.
+          </p>
         ) : null}
         {visible.length === 0 ? (
           <p className="empty-state">No published incidents match these filters.</p>
         ) : null}
       </section>
 
-      <section className="home-list" aria-labelledby="list-heading">
-        <IncidentTable incidents={visible} onSelect={(id) => writeUrl(filters, id, "globe")} />
+      {savedNotice ? <p className="snapshot-note">{savedNotice}</p> : null}
+
+      <section className="home-list">
+        <IncidentTable
+          incidents={visible}
+          headingId="home-list-heading"
+          heading="Matching incidents"
+          onSelect={(id) => openDetail(id, "globe")}
+        />
       </section>
     </main>
   );
@@ -302,7 +374,8 @@ function activeChips(
   filters: Filters,
 ): Array<{ key: keyof Filters; label: string; clear: string | number }> {
   const chips: Array<{ key: keyof Filters; label: string; clear: string | number }> = [];
-  if (filters.country) chips.push({ key: "country", label: countryName(filters.country), clear: "" });
+  if (filters.country)
+    chips.push({ key: "country", label: countryName(filters.country), clear: "" });
   if (filters.incidentType) {
     chips.push({ key: "incidentType", label: incidentTypeLabel(filters.incidentType), clear: "" });
   }
