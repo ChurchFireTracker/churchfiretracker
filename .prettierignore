@@ -1,0 +1,8 @@
+.next
+out
+node_modules
+public/cesium
+public/data/incidents.geojson
+package-lock.json
+data/seed
+supabase/migrations

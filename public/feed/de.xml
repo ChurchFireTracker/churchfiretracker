@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in DE</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2024-10-17T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>Stadtkirche Großröhrsdorf (Evangelische Kirche Großröhrsdorf) (2023-08-04)</title>
+    <link href="https://churchfiretracker.com/incident/inc_010/"/>
+    <id>https://churchfiretracker.com/incident/inc_010/</id>
+    <updated>2024-10-17T00:00:00Z</updated>
+    <summary>In the early morning, a side room of the Stadtkirche in Großröhrsdorf was set on fire. The fire spread to the roof structure and the interior, which burned out down to the walls, and the top of the church tower collapsed.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in US</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2024-11-13T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>First Baptist Church of Dallas (historic sanctuary) (2024-07-19)</title>
+    <link href="https://churchfiretracker.com/incident/inc_006/"/>
+    <id>https://churchfiretracker.com/incident/inc_006/</id>
+    <updated>2024-11-13T00:00:00Z</updated>
+    <summary>A four-alarm fire broke out on a Friday evening in the historic sanctuary of First Baptist Dallas. The interior was gutted, while the church worked to save the exterior walls.</summary>
+  </entry>
+  <entry>
+    <title>Middle Collegiate Church (2020-12-05)</title>
+    <link href="https://churchfiretracker.com/incident/inc_004/"/>
+    <id>https://churchfiretracker.com/incident/inc_004/</id>
+    <updated>2023-11-20T00:00:00Z</updated>
+    <summary>A six-alarm fire that began before 5 a.m. in a vacant building on East 7th Street spread to Middle Collegiate Church. The church was gutted, leaving its stone exterior and bell.</summary>
+  </entry>
+  <entry>
+    <title>Mission San Gabriel Arcángel (2020-07-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_005/"/>
+    <id>https://churchfiretracker.com/incident/inc_005/</id>
+    <updated>2026-02-13T00:00:00Z</updated>
+    <summary>A four-alarm fire reported at 4:24 a.m. caused extensive damage to the historic San Gabriel Mission church, spreading to the roof and along the building. Crews stopped the fire before it reached the altar, museum and rectory.</summary>
+  </entry>
+  <entry>
+    <title>St. Mary Baptist Church (2019-03-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_003/"/>
+    <id>https://churchfiretracker.com/incident/inc_003/</id>
+    <updated>2020-11-02T00:00:00Z</updated>
+    <summary>St. Mary Baptist Church in Port Barre was set on fire, the first of three Baptist churches in St. Landry Parish burned over a 10-day period. The church building was completely destroyed.</summary>
+  </entry>
+</feed>

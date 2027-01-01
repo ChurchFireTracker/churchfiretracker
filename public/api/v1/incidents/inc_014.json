@@ -1,0 +1,64 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_014",
+    "church_id": "ch_014",
+    "church_name": "Church of the Multiplication of the Loaves and Fishes",
+    "denomination": "Roman Catholic",
+    "country_iso2": "IL",
+    "region": "Northern District",
+    "city": "Tabgha",
+    "location_precision": "exact",
+    "incident_date": "2015-06-18",
+    "date_precision": "day",
+    "incident_type": "fire",
+    "description": "Fires were set early in the morning in the monastery section of the Church of the Multiplication at Tabgha. Much of the monastery's interior was consumed and its roof destroyed, while the part of the church housing the stone associated with the loaves and fishes was not damaged.",
+    "cause": "confirmed_criminal",
+    "severity": "major_damage",
+    "outcome": "convicted",
+    "outcome_as_of": "2017-12-12",
+    "data_notes": "Cause: confirmed_criminal because a court convicted a man of setting fire to the church. Yinon Reuveni was found guilty and sentenced on December 12, 2017 to four years in prison. Police initially said the fire was arson. A report says another person was acquitted in the case; that could not be re-checked against a loading source here. Severity: major_damage because the damage was concentrated in the monastery section and the main church area was not damaged. Outcome date is the sentencing report.",
+    "last_verified_at": null,
+    "year_built": null,
+    "year_built_note": null,
+    "history_note": null,
+    "history_source_id": null,
+    "sources": [
+      {
+        "id": "src_029",
+        "url": "https://www.cnn.com/2015/06/18/middleeast/israel-galilee-christian-church-fire",
+        "archive_url": "https://web.archive.org/web/20261130101741/https://www.cnn.com/2015/06/18/middleeast/israel-galilee-christian-church-fire/",
+        "publisher": "CNN",
+        "title": "Fire at 'Loaves and Fishes' church was arson, Israeli police say",
+        "published_at": "2015-06-18",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location",
+          "history"
+        ]
+      },
+      {
+        "id": "src_030",
+        "url": "https://www.timesofisrael.com/galilee-loaves-church-arsonist-sentenced-to-4-years/",
+        "archive_url": "https://web.archive.org/web/20250124043740/https://www.timesofisrael.com/galilee-loaves-church-arsonist-sentenced-to-4-years/",
+        "publisher": "The Times of Israel",
+        "title": "Galilee 'Loaves' church arsonist sentenced to 4 years",
+        "published_at": "2017-12-12",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome",
+          "severity"
+        ]
+      }
+    ],
+    "longitude": 35.548611,
+    "latitude": 32.873333
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_007",
+    "church_id": "ch_007",
+    "church_name": "Abu Sefein Church",
+    "denomination": "Coptic Orthodox",
+    "country_iso2": "EG",
+    "region": "Giza",
+    "city": "Imbaba",
+    "location_precision": "approximate",
+    "incident_date": "2022-08-14",
+    "date_precision": "day",
+    "incident_type": "fire",
+    "description": "A fire broke out on a Sunday morning at the Abu Sefein church in Imbaba, Giza, during a service. 41 people were killed, and the building was later assigned to the Armed Forces Engineering Authority for restoration.",
+    "cause": "accidental",
+    "severity": "major_damage",
+    "outcome": "unknown",
+    "outcome_as_of": "2022-08-18",
+    "data_notes": "Cause: accidental. The Public Prosecution concluded the fire was not intentional and was caused by a short circuit linked to the generator used during a power outage. The Interior Ministry's initial report attributed it to an air-conditioning unit on the second floor that short-circuited; a later report described a short circuit to the air-conditioning unit linked to the generator. These accounts differ in detail but agree the fire was electrical and not deliberate. Severity: major_damage is a judgment call. Sources describe a charred chapel and burnt furnishings and a restoration project, but do not clearly state how much of the structure was lost. Location: coordinates are those given on the Wikipedia article about the fire, so precision is approximate. Outcome: no criminal charges reported; recorded as unknown.",
+    "last_verified_at": null,
+    "year_built": null,
+    "year_built_note": null,
+    "history_note": null,
+    "history_source_id": null,
+    "sources": [
+      {
+        "id": "src_013",
+        "url": "https://www.egyptindependent.com/abu-seifein-church-fire-caused-by-short-circuit-investigations/",
+        "archive_url": "https://web.archive.org/web/20260520012059/https://www.egyptindependent.com/abu-seifein-church-fire-caused-by-short-circuit-investigations/",
+        "publisher": "Egypt Independent",
+        "title": "Abu Seifein Church fire caused by short circuit: investigations",
+        "published_at": "2022-08-18",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "cause"
+        ]
+      },
+      {
+        "id": "src_014",
+        "url": "https://egyptian-gazette.com/egypt/no-evidence-of-criminal-act-behind-abo-sefein-church-fire/",
+        "archive_url": "https://web.archive.org/web/20260308160800/https://egyptian-gazette.com/egypt/no-evidence-of-criminal-act-behind-abo-sefein-church-fire/",
+        "publisher": "Egyptian Gazette",
+        "title": "No evidence of criminal act behind Abo Sefein Church fire",
+        "published_at": "2022-08-18",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "cause"
+        ]
+      },
+      {
+        "id": "src_015",
+        "url": "https://www.theguardian.com/world/2022/aug/14/egypt-church-fire-giza",
+        "archive_url": null,
+        "publisher": "The Guardian",
+        "title": "At least 41 people killed in Egypt church fire, say officials",
+        "published_at": "2022-08-14",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "description",
+          "date",
+          "location",
+          "history"
+        ]
+      },
+      {
+        "id": "src_016",
+        "url": "https://www.arabnews.com/node/2143166/middle-east",
+        "archive_url": "https://web.archive.org/web/20260515171347/https://www.arabnews.com/node/2143166/middle-east",
+        "publisher": "Arab News",
+        "title": "Fire-ravaged Abu Sefein Church to undergo repairs",
+        "published_at": "2022-08-15",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "severity",
+          "description"
+        ]
+      },
+      {
+        "id": "src_017",
+        "url": "https://www.christianitytoday.com/2022/08/egypt-church-fire-coptic-christian-building-law-abu-seifein/",
+        "archive_url": "https://web.archive.org/web/20260417162255/https://www.christianitytoday.com/2022/08/egypt-church-fire-coptic-christian-building-law-abu-seifein/",
+        "publisher": "Christianity Today",
+        "title": "Egypt Church Fire Kills 41, Sparks Blame of Building Law's Legacy",
+        "published_at": "2022-08-18",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "severity",
+          "history",
+          "cause"
+        ]
+      }
+    ],
+    "longitude": 31.186944,
+    "latitude": 30.075
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_006",
+    "church_id": "ch_006",
+    "church_name": "First Baptist Church of Dallas (historic sanctuary)",
+    "denomination": "Southern Baptist",
+    "country_iso2": "US",
+    "region": "Texas",
+    "city": "Dallas",
+    "location_precision": "exact",
+    "incident_date": "2024-07-19",
+    "date_precision": "day",
+    "incident_type": "fire",
+    "description": "A four-alarm fire broke out on a Friday evening in the historic sanctuary of First Baptist Dallas. The interior was gutted, while the church worked to save the exterior walls.",
+    "cause": "undetermined",
+    "severity": "major_damage",
+    "outcome": "unknown",
+    "outcome_as_of": "2024-11-13",
+    "data_notes": "Cause: undetermined. Dallas Fire-Rescue said in September 2024 that the cause would remain undetermined; in November 2024 the church said investigators had ruled out arson but had not determined a specific cause. Severity: major_damage because the sanctuary interior was gutted but exterior walls were kept for rebuilding; borderline with total_loss. Date: one September 2024 report gives July 20, but reports from the day of the fire say Friday, July 19, 2024, which is used here. Outcome: no charges reported; recorded as unknown.",
+    "last_verified_at": null,
+    "year_built": 1890,
+    "year_built_note": null,
+    "history_note": null,
+    "history_source_id": null,
+    "sources": [
+      {
+        "id": "src_010",
+        "url": "https://www.fox4news.com/news/first-baptist-dallas-fire-cause-undetermined",
+        "archive_url": "https://web.archive.org/web/20260804050801/https://www.fox4news.com/news/first-baptist-dallas-fire-cause-undetermined",
+        "publisher": "FOX 4 Dallas-Fort Worth",
+        "title": "Cause of First Baptist Dallas fire 'to remain undetermined', Dallas Fire-Rescue says",
+        "published_at": "2024-09-27",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "cause",
+          "severity",
+          "date",
+          "history"
+        ]
+      },
+      {
+        "id": "src_011",
+        "url": "https://baptistnews.com/article/first-baptist-dallas-fire-was-not-arson/",
+        "archive_url": "https://web.archive.org/web/20250120101754/https://baptistnews.com/article/first-baptist-dallas-fire-was-not-arson/",
+        "publisher": "Baptist News Global",
+        "title": "First Baptist Dallas fire was not arson",
+        "published_at": "2024-11-13",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "cause",
+          "severity"
+        ]
+      },
+      {
+        "id": "src_012",
+        "url": "https://www.christianitytoday.com/2024/07/first-baptist-dallas-fire-church-robert-jeffress-sanctuary/",
+        "archive_url": "https://web.archive.org/web/20260106030516/https://www.christianitytoday.com/2024/07/first-baptist-dallas-fire-church-robert-jeffress-sanctuary/",
+        "publisher": "Christianity Today (Baptist Press)",
+        "title": "Historic First Baptist Dallas Sanctuary Burns in Four-Alarm Fire",
+        "published_at": "2024-07-19",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "description",
+          "date",
+          "history",
+          "location"
+        ]
+      }
+    ],
+    "longitude": -96.799444,
+    "latitude": 32.784722
+  }
+}

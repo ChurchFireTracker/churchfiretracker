@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in EG</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2022-08-18T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>Abu Sefein Church (2022-08-14)</title>
+    <link href="https://churchfiretracker.com/incident/inc_007/"/>
+    <id>https://churchfiretracker.com/incident/inc_007/</id>
+    <updated>2022-08-18T00:00:00Z</updated>
+    <summary>A fire broke out on a Sunday morning at the Abu Sefein church in Imbaba, Giza, during a service. 41 people were killed, and the building was later assigned to the Armed Forces Engineering Authority for restoration.</summary>
+  </entry>
+</feed>

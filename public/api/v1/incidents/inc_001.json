@@ -1,0 +1,49 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_001",
+    "church_id": "ch_001",
+    "church_name": "Notre-Dame de Paris",
+    "denomination": "Roman Catholic",
+    "country_iso2": "FR",
+    "region": "Île-de-France",
+    "city": "Paris",
+    "location_precision": "exact",
+    "incident_date": "2019-04-15",
+    "date_precision": "day",
+    "incident_type": "fire",
+    "description": "A fire broke out at Notre-Dame de Paris while the cathedral was undergoing restoration. The cathedral lost its spire and roof, along with its clock and part of its stone vault.",
+    "cause": "undetermined",
+    "severity": "major_damage",
+    "outcome": "unknown",
+    "outcome_as_of": "2024-11-09",
+    "data_notes": "Cause: as of November 2024 the judicial investigation had not established a precise cause. Prosecutors said the evidence increasingly pointed to an accident, with an electrical fault or a cigarette among the hypotheses considered, but no definitive cause had been identified, so the cause is recorded as undetermined. Severity: major_damage rather than total_loss because the main structure survived and the cathedral was later restored and reopened. Outcome: prosecutors confirmed in November 2024 that no charges had been filed; because no charges were reported rather than a formal decision not to charge, the outcome is recorded as unknown. Coordinates from Wikipedia/Wikidata.",
+    "last_verified_at": null,
+    "year_built": 1163,
+    "year_built_note": null,
+    "history_note": null,
+    "history_source_id": null,
+    "sources": [
+      {
+        "id": "src_001",
+        "url": "https://www.thelocal.fr/20241109/no-culprit-found-five-years-on-from-notre-dame-fire",
+        "archive_url": "https://web.archive.org/web/20241111082657/https://www.thelocal.fr/20241109/no-culprit-found-five-years-on-from-notre-dame-fire",
+        "publisher": "The Local France",
+        "title": "No culprit found five years on from Notre Dame fire",
+        "published_at": "2024-11-09",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date"
+        ]
+      }
+    ],
+    "longitude": 2.35,
+    "latitude": 48.853056
+  }
+}

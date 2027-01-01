@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in FR</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2023-03-30T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>Cathédrale Saint-Pierre-et-Saint-Paul de Nantes (Nantes Cathedral) (2020-07-18)</title>
+    <link href="https://churchfiretracker.com/incident/inc_002/"/>
+    <id>https://churchfiretracker.com/incident/inc_002/</id>
+    <updated>2023-03-30T00:00:00Z</updated>
+    <summary>An early-morning fire broke out in three places inside Nantes Cathedral. Firefighters saved the main structure, but the main organ, dating from 1621, was destroyed, along with paintings and stained glass.</summary>
+  </entry>
+  <entry>
+    <title>Notre-Dame de Paris (2019-04-15)</title>
+    <link href="https://churchfiretracker.com/incident/inc_001/"/>
+    <id>https://churchfiretracker.com/incident/inc_001/</id>
+    <updated>2024-11-09T00:00:00Z</updated>
+    <summary>A fire broke out at Notre-Dame de Paris while the cathedral was undergoing restoration. The cathedral lost its spire and roof, along with its clock and part of its stone vault.</summary>
+  </entry>
+</feed>

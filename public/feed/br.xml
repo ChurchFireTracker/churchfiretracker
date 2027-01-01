@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in BR</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2026-11-12T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>Igreja Matriz São José (2026-10-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_009/"/>
+    <id>https://churchfiretracker.com/incident/inc_009/</id>
+    <updated>2026-11-12T00:00:00Z</updated>
+    <summary>A fire started at about 10:22 a.m. at the Igreja Matriz São José in Treze de Maio, minutes after a Mass. The church was completely destroyed.</summary>
+  </entry>
+</feed>
