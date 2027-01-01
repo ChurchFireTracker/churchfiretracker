@@ -1,9 +1,12 @@
 import { describe, expect, it } from "vitest";
 import {
+  decodeHtmlEntities,
   extractPreviewImage,
   isFreeLicense,
+  isGenericPreviewUrl,
   looksLikeImageResponse,
 } from "../../supabase/functions/_shared/images.ts";
+import { parsePoint } from "../../supabase/functions/_shared/geo.ts";
 import { BudgetExhaustedError, isBudgetExhausted } from "../../supabase/functions/_shared/http.ts";
 
 describe("church image helpers", () => {
@@ -36,5 +39,27 @@ describe("church image helpers", () => {
   it("treats budget exhaustion as a distinct error", () => {
     expect(isBudgetExhausted(new BudgetExhaustedError())).toBe(true);
     expect(isBudgetExhausted(new Error("nope"))).toBe(false);
+  });
+
+  it("parses PostGIS EWKB hex points from PostgREST", () => {
+    const point = parsePoint("0101000020E6100000CDCCCCCCCCCC02400BD462F0306D4840");
+    expect(point?.lon).toBeCloseTo(2.35, 5);
+    expect(point?.lat).toBeCloseTo(48.853056, 5);
+    expect(parsePoint("POINT(2.35 48.853056)")).toEqual({ lon: 2.35, lat: 48.853056 });
+  });
+
+  it("decodes HTML entities in preview URLs and rejects generic site images", () => {
+    expect(decodeHtmlEntities("https://cdn.example/photo.jpg?a=1&amp;b=2")).toBe(
+      "https://cdn.example/photo.jpg?a=1&b=2",
+    );
+    expect(isGenericPreviewUrl("https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png")).toBe(true);
+    expect(extractPreviewImage(
+      '<meta property="og:image" content="https://cdn.example/logo.png">',
+      "https://news.example/story",
+    )).toBeNull();
+    expect(extractPreviewImage(
+      '<meta property="og:image" content="https://cdn.example/photo.jpg?x=1&amp;y=2">',
+      "https://news.example/story",
+    )).toBe("https://cdn.example/photo.jpg?x=1&y=2");
   });
 });
