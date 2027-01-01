@@ -13,7 +13,10 @@ export function Legend() {
           </li>
         ))}
         <li>
-          <span>Marker size follows severity. A dashed ring marks an approximate or city-level location.</span>
+          <span>
+            Each published incident has its own marker. Size follows severity. A dashed ring marks
+            an approximate or city-level location.
+          </span>
         </li>
       </ul>
     </aside>

@@ -1,10 +1,22 @@
 "use client";
 
 import { Component, useEffect, useRef, useState, type ErrorInfo, type ReactNode } from "react";
-import { clusterDataUrl, markerDataUrl } from "@/lib/markers";
+import { fanSpacingPx, groupByOverlap, nearestMarkerId, spiralOffset } from "@/lib/marker-layout";
+import { markerDataUrl } from "@/lib/markers";
 import type { IncidentFeature } from "@/lib/types";
 
 type CesiumModule = typeof import("cesium");
+
+type MarkerRecord = {
+  id: string;
+  name: string;
+  lon: number;
+  lat: number;
+  incident: IncidentFeature;
+  truePosition: InstanceType<CesiumModule["Cartesian3"]>;
+  displayPosition: InstanceType<CesiumModule["Cartesian3"]>;
+  billboard: InstanceType<CesiumModule["Billboard"]>;
+};
 
 type Props = {
   incidents: IncidentFeature[];
@@ -15,14 +27,10 @@ type Props = {
   onError?: (message: string) => void;
 };
 
+const HIT_RADIUS_PX = 24;
+
 function prefersReducedMotion(): boolean {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-}
-
-function isRecent(date: string): boolean {
-  const then = Date.parse(`${date}T00:00:00Z`);
-  if (Number.isNaN(then)) return false;
-  return Date.now() - then < 1000 * 60 * 60 * 24 * 180;
 }
 
 function cesiumBaseUrl(): string {
@@ -64,7 +72,10 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
   const containerRef = useRef<HTMLDivElement | null>(null);
   const viewerRef = useRef<InstanceType<CesiumModule["Viewer"]> | null>(null);
   const cesiumRef = useRef<CesiumModule | null>(null);
-  const sourceRef = useRef<InstanceType<CesiumModule["CustomDataSource"]> | null>(null);
+  const collectionRef = useRef<InstanceType<CesiumModule["BillboardCollection"]> | null>(null);
+  const markersRef = useRef<MarkerRecord[]>([]);
+  const incidentsRef = useRef(incidents);
+  const selectedIdRef = useRef(selectedId);
   const onSelectRef = useRef(onSelect);
   const onHoverRef = useRef(onHover);
   const onReadyRef = useRef(onReady);
@@ -72,11 +83,13 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
+    incidentsRef.current = incidents;
+    selectedIdRef.current = selectedId;
     onSelectRef.current = onSelect;
     onHoverRef.current = onHover;
     onReadyRef.current = onReady;
     onErrorRef.current = onError;
-  }, [onSelect, onHover, onReady, onError]);
+  }, [incidents, selectedId, onSelect, onHover, onReady, onError]);
 
   useEffect(() => {
     let cancelled = false;
@@ -140,70 +153,142 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
         });
         viewer.scene.screenSpaceCameraController.enableCollisionDetection = false;
         viewer.canvas.style.touchAction = "none";
+        viewer.camera.percentageChanged = 0.01;
 
-        const dataSource = new Cesium.CustomDataSource("incidents");
-        dataSource.clustering.enabled = true;
-        dataSource.clustering.pixelRange = 48;
-        dataSource.clustering.minimumClusterSize = 2;
-        dataSource.clustering.clusterEvent.addEventListener((clusteredEntities, cluster) => {
-          cluster.label.show = false;
-          cluster.billboard.show = true;
-          cluster.billboard.id = cluster.label.id;
-          cluster.billboard.image = clusterDataUrl(clusteredEntities.length);
-          cluster.billboard.verticalOrigin = Cesium.VerticalOrigin.CENTER;
-          cluster.billboard.disableDepthTestDistance = Number.POSITIVE_INFINITY;
-        });
+        const collection = viewer.scene.primitives.add(new Cesium.BillboardCollection());
 
-        await viewer.dataSources.add(dataSource);
-        if (cancelled) {
-          viewer.destroy();
-          return;
-        }
+        const layoutMarkers = () => {
+          if (viewer.isDestroyed()) return;
+          const cameraHeight = viewer.camera.positionCartographic.height;
+          const spacing = fanSpacingPx(cameraHeight);
+          const occluder = new Cesium.EllipsoidalOccluder(
+            Cesium.Ellipsoid.WGS84,
+            viewer.camera.positionWC,
+          );
+          const groups = groupByOverlap(
+            markersRef.current.map((marker) => ({
+              id: marker.id,
+              lon: marker.lon,
+              lat: marker.lat,
+              marker,
+            })),
+          );
+
+          for (const group of groups) {
+            group.forEach((item, index) => {
+              const marker = item.marker;
+              const visible = occluder.isPointVisible(marker.truePosition);
+              marker.billboard.show = visible;
+              if (!visible) {
+                marker.displayPosition = marker.truePosition;
+                marker.billboard.position = marker.truePosition;
+                return;
+              }
+
+              const offset = spiralOffset(index, group.length, spacing);
+              if (offset.x === 0 && offset.y === 0) {
+                marker.displayPosition = marker.truePosition;
+                marker.billboard.position = marker.truePosition;
+                return;
+              }
+
+              const windowPosition = Cesium.SceneTransforms.worldToWindowCoordinates(
+                viewer.scene,
+                marker.truePosition,
+              );
+              if (!windowPosition) {
+                marker.displayPosition = marker.truePosition;
+                marker.billboard.position = marker.truePosition;
+                return;
+              }
+
+              const ray = viewer.camera.getPickRay(
+                new Cesium.Cartesian2(windowPosition.x + offset.x, windowPosition.y + offset.y),
+              );
+              const picked = ray ? viewer.scene.globe.pick(ray, viewer.scene) : undefined;
+              marker.displayPosition = picked ?? marker.truePosition;
+              marker.billboard.position = marker.displayPosition;
+            });
+          }
+
+          for (const marker of markersRef.current) {
+            marker.billboard.scale = marker.id === selectedIdRef.current ? 1.22 : 1;
+          }
+          viewer.scene.requestRender();
+        };
+
+        const rebuildMarkers = () => {
+          collection.removeAll();
+          markersRef.current = incidentsRef.current.map((incident) => {
+            const [lon, lat] = incident.geometry.coordinates;
+            const truePosition = Cesium.Cartesian3.fromDegrees(lon, lat);
+            const billboard = collection.add({
+              id: incident.id,
+              position: truePosition,
+              image: markerDataUrl(
+                incident.properties.incident_type,
+                incident.properties.location_precision,
+                incident.properties.severity,
+              ),
+              width: 28,
+              height: 28,
+              verticalOrigin: Cesium.VerticalOrigin.CENTER,
+              disableDepthTestDistance: 0,
+              scaleByDistance: new Cesium.NearFarScalar(8.0e5, 1.12, 1.8e7, 0.78),
+              translucencyByDistance: new Cesium.NearFarScalar(8.0e5, 1, 2.2e7, 0.92),
+              scale: incident.id === selectedIdRef.current ? 1.22 : 1,
+            });
+            return {
+              id: incident.id,
+              name: incident.properties.church_name,
+              lon,
+              lat,
+              incident,
+              truePosition,
+              displayPosition: truePosition,
+              billboard,
+            };
+          });
+          layoutMarkers();
+        };
+
+        const screenMarkers = () =>
+          markersRef.current.flatMap((marker) => {
+            if (!marker.billboard.show) return [];
+            const point = Cesium.SceneTransforms.worldToWindowCoordinates(
+              viewer.scene,
+              marker.displayPosition,
+            );
+            if (!point) return [];
+            return [{ id: marker.id, x: point.x, y: point.y, visible: true }];
+          });
 
         const handler = new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas);
         handler.setInputAction(
           (movement: { position: InstanceType<CesiumModule["Cartesian2"]> }) => {
-            const picked = viewer.scene.pick(movement.position);
-            if (!Cesium.defined(picked)) {
-              onSelectRef.current(null);
-              return;
-            }
-            const id = picked.id;
-            if (Array.isArray(id)) {
-              const entities = id.filter(
-                (item: unknown): item is InstanceType<CesiumModule["Entity"]> =>
-                  item instanceof Cesium.Entity,
-              );
-              if (entities.length > 1) {
-                const positions = entities
-                  .map((entity) => entity.position?.getValue(viewer.clock.currentTime))
-                  .filter((value): value is NonNullable<typeof value> => Boolean(value));
-                if (positions.length > 0) {
-                  const sphere = Cesium.BoundingSphere.fromPoints(positions);
-                  viewer.camera.flyToBoundingSphere(sphere, {
-                    duration: prefersReducedMotion() ? 0 : 0.8,
-                  });
-                }
-                return;
-              }
-            }
-            if (
-              id instanceof Cesium.Entity &&
-              typeof id.id === "string" &&
-              id.id.startsWith("inc_")
-            ) {
-              onSelectRef.current(id.id);
-            }
+            const id = nearestMarkerId(
+              { x: movement.position.x, y: movement.position.y },
+              screenMarkers(),
+              HIT_RADIUS_PX,
+            );
+            onSelectRef.current(id);
           },
           Cesium.ScreenSpaceEventType.LEFT_CLICK,
         );
 
         handler.setInputAction(
           (movement: { endPosition: InstanceType<CesiumModule["Cartesian2"]> }) => {
-            const picked = viewer.scene.pick(movement.endPosition);
-            const id = picked?.id;
-            if (id instanceof Cesium.Entity && typeof id.name === "string") {
-              onHoverRef.current(id.name, { x: movement.endPosition.x, y: movement.endPosition.y });
+            const id = nearestMarkerId(
+              { x: movement.endPosition.x, y: movement.endPosition.y },
+              screenMarkers(),
+              HIT_RADIUS_PX,
+            );
+            const marker = markersRef.current.find((item) => item.id === id);
+            if (marker) {
+              onHoverRef.current(marker.name, {
+                x: movement.endPosition.x,
+                y: movement.endPosition.y,
+              });
               return;
             }
             onHoverRef.current(null);
@@ -211,9 +296,19 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
           Cesium.ScreenSpaceEventType.MOUSE_MOVE,
         );
 
+        viewer.camera.changed.addEventListener(layoutMarkers);
+        viewer.camera.moveEnd.addEventListener(layoutMarkers);
+
         viewerRef.current = viewer;
         cesiumRef.current = Cesium;
-        sourceRef.current = dataSource;
+        collectionRef.current = collection;
+        (
+          viewer as InstanceType<CesiumModule["Viewer"]> & { __rebuildMarkers?: () => void }
+        ).__rebuildMarkers = rebuildMarkers;
+        (
+          viewer as InstanceType<CesiumModule["Viewer"]> & { __layoutMarkers?: () => void }
+        ).__layoutMarkers = layoutMarkers;
+        rebuildMarkers();
         setReady(true);
         onReadyRef.current();
         viewer.resize();
@@ -234,38 +329,25 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
       cancelled = true;
       viewerRef.current?.destroy();
       viewerRef.current = null;
-      sourceRef.current = null;
+      collectionRef.current = null;
+      markersRef.current = [];
       setReady(false);
     };
   }, []);
 
   useEffect(() => {
-    const Cesium = cesiumRef.current;
-    const viewer = viewerRef.current;
-    const dataSource = sourceRef.current;
-    if (!Cesium || !viewer || !dataSource) return;
+    const viewer = viewerRef.current as
+      (InstanceType<CesiumModule["Viewer"]> & { __rebuildMarkers?: () => void }) | null;
+    if (!ready || !viewer || viewer.isDestroyed()) return;
+    viewer.__rebuildMarkers?.();
+  }, [incidents, ready]);
 
-    dataSource.entities.removeAll();
-    for (const incident of incidents) {
-      const [lon, lat] = incident.geometry.coordinates;
-      dataSource.entities.add({
-        id: incident.id,
-        name: incident.properties.church_name,
-        position: Cesium.Cartesian3.fromDegrees(lon, lat),
-        billboard: {
-          image: markerDataUrl(
-            incident.properties.incident_type,
-            incident.properties.location_precision,
-            incident.properties.severity,
-          ),
-          verticalOrigin: Cesium.VerticalOrigin.CENTER,
-          disableDepthTestDistance: Number.POSITIVE_INFINITY,
-          scale: incident.id === selectedId ? 1.18 : 1,
-        },
-      });
-    }
-    viewer.scene.requestRender();
-  }, [incidents, selectedId, ready]);
+  useEffect(() => {
+    const viewer = viewerRef.current as
+      (InstanceType<CesiumModule["Viewer"]> & { __layoutMarkers?: () => void }) | null;
+    if (!ready || !viewer || viewer.isDestroyed()) return;
+    viewer.__layoutMarkers?.();
+  }, [selectedId, ready]);
 
   useEffect(() => {
     const viewer = viewerRef.current;
@@ -295,35 +377,6 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
       if (!viewer.isDestroyed()) viewer.clock.onTick.removeEventListener(onTick);
     };
   }, [ready, selectedId]);
-
-  useEffect(() => {
-    if (!ready || prefersReducedMotion()) return;
-    const recent = incidents.filter((incident) => isRecent(incident.properties.incident_date));
-    if (recent.length === 0) return;
-    let frame = 0;
-    let pulse = 0;
-    const tick = () => {
-      pulse = (pulse + 0.04) % 1;
-      const dataSource = sourceRef.current;
-      const viewer = viewerRef.current;
-      if (dataSource && viewer) {
-        for (const incident of recent) {
-          const entity = dataSource.entities.getById(incident.id);
-          if (!entity?.billboard) continue;
-          entity.billboard.image = markerDataUrl(
-            incident.properties.incident_type,
-            incident.properties.location_precision,
-            incident.properties.severity,
-            pulse,
-          ) as never;
-        }
-        viewer.scene.requestRender();
-      }
-      frame = window.setTimeout(tick, 180);
-    };
-    frame = window.setTimeout(tick, 180);
-    return () => window.clearTimeout(frame);
-  }, [incidents, ready]);
 
   useEffect(() => {
     const Cesium = cesiumRef.current;
