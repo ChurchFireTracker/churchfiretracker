@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_101",
+    "city": "Columbia",
+    "cause": "confirmed_criminal",
+    "region": "Louisiana",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1001",
+        "url": "https://www.justice.gov/usao-wdla/pr/columbia-man-pleads-guilty-federal-arson-burning-st-johns-chapel-caldwell-parish",
+        "title": "Columbia Man Pleads Guilty to Federal Arson for Burning St. John's Chapel in Caldwell Parish",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Western District of Louisiana",
+        "archive_url": null,
+        "source_type": "official_statement",
+        "published_at": "2026-09-01"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_101",
+    "data_notes": "Anthony Dillon Jr. pleaded guilty to federal arson on 2026-08-31. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "St. John Chapel",
+    "description": "In the early morning of March 27, 2026, two individuals broke into St. John Chapel in Caldwell Parish, Louisiana, stole electronic equipment, and ignited a fire using an accelerant in the administrative area. The blaze caused extensive damage to the church's sanctuary, forcing parishioners to hold weekly Masses elsewhere.",
+    "country_iso2": "US",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2026-03-27",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-09-01",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -92.07791,
+    "latitude": 32.10516
+  }
+}

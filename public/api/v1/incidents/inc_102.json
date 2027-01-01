@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_102",
+    "city": "Byron",
+    "cause": "confirmed_criminal",
+    "region": "Georgia",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1002",
+        "url": "https://www.justice.gov/usao-mdga/pr/south-carolina-man-sentenced-setting-fire-central-georgia-church",
+        "title": "South Carolina Man Sentenced for Setting Fire to Central Georgia Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Middle District of Georgia",
+        "archive_url": "https://web.archive.org/web/20260815011241/https://www.justice.gov/usao-mdga/pr/south-carolina-man-sentenced-setting-fire-central-georgia-church",
+        "source_type": "official_statement",
+        "published_at": "2026-07-09"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_102",
+    "data_notes": "Severity conservatively recorded as minor_damage because the DOJ release describes fires in the sanctuary, office, and van without stating total structural loss or a dollar figure. Pleaded guilty 2026-04-06 and sentenced to 60 months on 2026-07-09. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Byron United Methodist Church (Byron Heritage Church)",
+    "description": "On the night of August 20, 2024, Luke Andrew Westefeld broke into Byron United Methodist Church in Byron, Georgia, burned flags in the sanctuary, stole cash from the church office, set the office on fire, and set fire to the church van parked behind the building.",
+    "country_iso2": "US",
+    "denomination": "Methodist",
+    "history_note": null,
+    "incident_date": "2024-08-20",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-07-09",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -83.75963,
+    "latitude": 32.65376
+  }
+}

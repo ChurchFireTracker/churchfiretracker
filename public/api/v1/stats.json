@@ -1,24 +1,24 @@
 {
   "license": "CC BY 4.0",
   "attribution": "ChurchFireTracker, https://churchfiretracker.com",
-  "incident_count": 28,
+  "incident_count": 38,
   "by_year": {
     "2015": 1,
     "2016": 1,
     "2019": 5,
     "2020": 3,
     "2021": 3,
-    "2022": 1,
-    "2023": 3,
-    "2024": 2,
+    "2022": 3,
+    "2023": 6,
+    "2024": 6,
     "2025": 5,
-    "2026": 4
+    "2026": 5
   },
   "by_country": {
     "IL": 1,
     "EG": 2,
     "PH": 1,
-    "US": 7,
+    "US": 17,
     "FR": 2,
     "LK": 1,
     "GB": 3,
@@ -34,13 +34,13 @@
     "NZ": 1
   },
   "by_type": {
-    "fire": 15,
+    "fire": 24,
     "explosion": 4,
     "break_in_theft": 4,
-    "vandalism": 5
+    "vandalism": 6
   },
   "by_cause": {
-    "confirmed_criminal": 17,
+    "confirmed_criminal": 27,
     "suspected_criminal": 4,
     "undetermined": 2,
     "accidental": 5

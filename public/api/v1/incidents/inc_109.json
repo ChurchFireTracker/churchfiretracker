@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_109",
+    "city": "Douglas",
+    "cause": "confirmed_criminal",
+    "region": "Arizona",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1009",
+        "url": "https://www.justice.gov/usao-az/pr/douglas-man-previously-convicted-hate-crimes-and-arson-sentenced-more-36-years",
+        "title": "Douglas Man Previously Convicted of Hate Crimes and Arson Sentenced to More than 36 Years",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, District of Arizona",
+        "archive_url": "https://web.archive.org/web/20260524074540/https://www.justice.gov/usao-az/pr/douglas-man-previously-convicted-hate-crimes-and-arson-sentenced-more-36-years",
+        "source_type": "official_statement",
+        "published_at": "2025-01-08"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_109",
+    "data_notes": "Convicted at trial on 2024-07-11 of federal arson and hate crime counts for burning two Douglas churches; sentenced to 438 months on 2025-01-07. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "First Presbyterian Church of Douglas",
+    "description": "On May 22, 2023, Eric Duane Ridenour intentionally set fire to First Presbyterian Church on historic Church Square in Douglas, Arizona, the same day he burned nearby Saint Stephen's Episcopal Church. The fire burned down the church building.",
+    "country_iso2": "US",
+    "denomination": "Presbyterian",
+    "history_note": null,
+    "incident_date": "2023-05-22",
+    "incident_type": "fire",
+    "outcome_as_of": "2025-01-08",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -109.54534,
+    "latitude": 31.34455
+  }
+}

@@ -554,8 +554,7 @@ button,
 
 .detail-panel {
   position: fixed;
-  top: var(--header-h);
-  right: 0;
+  inset: var(--header-h) 0 auto auto;
   width: min(28rem, 100%);
   height: calc(100dvh - var(--header-h));
   max-width: none;
@@ -1050,8 +1049,7 @@ th button {
   }
 
   .detail-panel {
-    top: auto;
-    bottom: 0;
+    inset: auto 0 0 0;
     width: 100%;
     height: min(72dvh, 38rem);
     border-radius: 1.2rem 1.2rem 0 0;

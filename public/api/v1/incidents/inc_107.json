@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_107",
+    "city": "North Providence",
+    "cause": "confirmed_criminal",
+    "region": "Rhode Island",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1007",
+        "url": "https://www.justice.gov/opa/pr/rhode-island-man-sentenced-setting-fires-around-exterior-church-and-assaulting-federal",
+        "title": "Rhode Island Man Sentenced for Setting Fires Around the Exterior of a Church and Assaulting Federal Officers",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Department of Justice",
+        "archive_url": "https://web.archive.org/web/20260525022253/https://www.justice.gov/opa/pr/rhode-island-man-sentenced-setting-fires-around-exterior-church-and-assaulting-federal",
+        "source_type": "official_statement",
+        "published_at": "2025-06-06"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_107",
+    "data_notes": "Pleaded guilty in February 2025 to malicious damage by means of fire and obstruction of free exercise of religious beliefs; sentenced to more than six years on 2025-06-05. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Shiloh Gospel Temple Ministries",
+    "description": "On February 11, 2024, Kevin Colantonio used gasoline and a lighter to ignite five fires around the exterior of Shiloh Gospel Temple Ministries in North Providence, Rhode Island. Police quickly extinguished the flames, limiting the building to exterior damage.",
+    "country_iso2": "US",
+    "denomination": null,
+    "history_note": null,
+    "incident_date": "2024-02-11",
+    "incident_type": "fire",
+    "outcome_as_of": "2025-06-06",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -71.46617,
+    "latitude": 41.8501
+  }
+}

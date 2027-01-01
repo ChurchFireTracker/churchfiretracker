@@ -1005,6 +1005,116 @@
       }
     },
     {
+      "id": "inc_103",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.06182987,
+          42.266944213
+        ]
+      },
+      "properties": {
+        "id": "inc_103",
+        "city": "Rockford",
+        "cause": "confirmed_criminal",
+        "region": "Illinois",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1003",
+            "url": "https://www.justice.gov/usao-ndil/pr/man-sentenced-five-years-prison-setting-fire-two-rockford-churches",
+            "title": "Man Sentenced to Five Years in Prison for Setting Fire to Two Rockford Churches",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, Northern District of Illinois",
+            "archive_url": "https://web.archive.org/web/20260715175428/https://www.justice.gov/usao-ndil/pr/man-sentenced-five-years-prison-setting-fire-two-rockford-churches",
+            "source_type": "official_statement",
+            "published_at": "2026-04-07"
+          }
+        ],
+        "severity": "minor_damage",
+        "church_id": "ch_103",
+        "data_notes": "Severity recorded as minor_damage as the DOJ release reports combined damage over $35,000 across two churches without reporting structural loss. Sentenced to five years on 2026-04-07. Exact address geocoded via US Census Geocoder.",
+        "year_built": null,
+        "church_name": "Bethesda Covenant Church",
+        "description": "On October 19, 2022, Marzavious Thomas poured gasoline on the entrance doors and ground at Bethesda Covenant Church in Rockford, Illinois, and ignited a fire. Combined damage across Bethesda Covenant Church and a second Rockford church targeted the same day exceeded $35,000.",
+        "country_iso2": "US",
+        "denomination": "Evangelical Covenant",
+        "history_note": null,
+        "incident_date": "2022-10-19",
+        "incident_type": "fire",
+        "outcome_as_of": "2026-04-07",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "exact"
+      }
+    },
+    {
+      "id": "inc_104",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.046228685,
+          42.266589671
+        ]
+      },
+      "properties": {
+        "id": "inc_104",
+        "city": "Rockford",
+        "cause": "confirmed_criminal",
+        "region": "Illinois",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1004",
+            "url": "https://www.justice.gov/usao-ndil/pr/man-sentenced-five-years-prison-setting-fire-two-rockford-churches",
+            "title": "Man Sentenced to Five Years in Prison for Setting Fire to Two Rockford Churches",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, Northern District of Illinois",
+            "archive_url": "https://web.archive.org/web/20260715175428/https://www.justice.gov/usao-ndil/pr/man-sentenced-five-years-prison-setting-fire-two-rockford-churches",
+            "source_type": "official_statement",
+            "published_at": "2026-04-07"
+          }
+        ],
+        "severity": "minor_damage",
+        "church_id": "ch_104",
+        "data_notes": "Severity recorded as minor_damage as the DOJ release reports combined damage over $35,000 across two churches without reporting structural loss. Sentenced to five years on 2026-04-07. Exact address geocoded via US Census Geocoder.",
+        "year_built": null,
+        "church_name": "Crosspoint Church",
+        "description": "On October 19, 2022, Marzavious Thomas shattered the glass entry doors of Crosspoint Church in Rockford, Illinois, with concrete and dropped a burning object into the entryway, starting a rapidly developing fire. Combined damage across Crosspoint Church and Bethesda Covenant Church exceeded $35,000.",
+        "country_iso2": "US",
+        "denomination": null,
+        "history_note": null,
+        "incident_date": "2022-10-19",
+        "incident_type": "fire",
+        "outcome_as_of": "2026-04-07",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "exact"
+      }
+    },
+    {
       "id": "inc_024",
       "type": "Feature",
       "geometry": {
@@ -1057,6 +1167,116 @@
         "last_verified_at": null,
         "history_source_id": null,
         "location_precision": "approximate"
+      }
+    },
+    {
+      "id": "inc_108",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.54534,
+          31.34455
+        ]
+      },
+      "properties": {
+        "id": "inc_108",
+        "city": "Douglas",
+        "cause": "confirmed_criminal",
+        "region": "Arizona",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1008",
+            "url": "https://www.justice.gov/usao-az/pr/douglas-man-previously-convicted-hate-crimes-and-arson-sentenced-more-36-years",
+            "title": "Douglas Man Previously Convicted of Hate Crimes and Arson Sentenced to More than 36 Years",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, District of Arizona",
+            "archive_url": "https://web.archive.org/web/20260524074540/https://www.justice.gov/usao-az/pr/douglas-man-previously-convicted-hate-crimes-and-arson-sentenced-more-36-years",
+            "source_type": "official_statement",
+            "published_at": "2025-01-08"
+          }
+        ],
+        "severity": "total_loss",
+        "church_id": "ch_108",
+        "data_notes": "Convicted at trial on 2024-07-11 of federal arson and hate crime counts for burning two Douglas churches; sentenced to 438 months on 2025-01-07. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "Saint Stephen's Episcopal Church",
+        "description": "On May 22, 2023, Eric Duane Ridenour intentionally set fire to Saint Stephen's Episcopal Church on historic Church Square in Douglas, Arizona. The fire burned down the church building.",
+        "country_iso2": "US",
+        "denomination": "Episcopal",
+        "history_note": null,
+        "incident_date": "2023-05-22",
+        "incident_type": "fire",
+        "outcome_as_of": "2025-01-08",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
+      }
+    },
+    {
+      "id": "inc_109",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.54534,
+          31.34455
+        ]
+      },
+      "properties": {
+        "id": "inc_109",
+        "city": "Douglas",
+        "cause": "confirmed_criminal",
+        "region": "Arizona",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1009",
+            "url": "https://www.justice.gov/usao-az/pr/douglas-man-previously-convicted-hate-crimes-and-arson-sentenced-more-36-years",
+            "title": "Douglas Man Previously Convicted of Hate Crimes and Arson Sentenced to More than 36 Years",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, District of Arizona",
+            "archive_url": "https://web.archive.org/web/20260524074540/https://www.justice.gov/usao-az/pr/douglas-man-previously-convicted-hate-crimes-and-arson-sentenced-more-36-years",
+            "source_type": "official_statement",
+            "published_at": "2025-01-08"
+          }
+        ],
+        "severity": "total_loss",
+        "church_id": "ch_109",
+        "data_notes": "Convicted at trial on 2024-07-11 of federal arson and hate crime counts for burning two Douglas churches; sentenced to 438 months on 2025-01-07. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "First Presbyterian Church of Douglas",
+        "description": "On May 22, 2023, Eric Duane Ridenour intentionally set fire to First Presbyterian Church on historic Church Square in Douglas, Arizona, the same day he burned nearby Saint Stephen's Episcopal Church. The fire burned down the church building.",
+        "country_iso2": "US",
+        "denomination": "Presbyterian",
+        "history_note": null,
+        "incident_date": "2023-05-22",
+        "incident_type": "fire",
+        "outcome_as_of": "2025-01-08",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
       }
     },
     {
@@ -1113,6 +1333,61 @@
         "last_verified_at": null,
         "history_source_id": null,
         "location_precision": "exact"
+      }
+    },
+    {
+      "id": "inc_106",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.11318,
+          47.8051
+        ]
+      },
+      "properties": {
+        "id": "inc_106",
+        "city": "Maltby",
+        "cause": "confirmed_criminal",
+        "region": "Washington",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1006",
+            "url": "https://www.justice.gov/usao-wdwa/pr/texas-woman-sentenced-six-years-prison-arson-snohomish-county-church",
+            "title": "Texas woman sentenced to six years in prison for arson of Snohomish County church",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, Western District of Washington",
+            "archive_url": "https://web.archive.org/web/20260609024521/https://www.justice.gov/usao-wdwa/pr/texas-woman-sentenced-six-years-prison-arson-snohomish-county-church",
+            "source_type": "official_statement",
+            "published_at": "2025-09-04"
+          }
+        ],
+        "severity": "total_loss",
+        "church_id": "ch_106",
+        "data_notes": "Pleaded guilty in April 2025 to arson and damage to religious property; sentenced to six years in federal prison on 2025-09-04. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "Seattle Laestadian Lutheran Church",
+        "description": "On August 25, 2023, Natasha Marie O'Dell poured more than a gallon of gasoline onto the exterior walls of Seattle Laestadian Lutheran Church in Maltby, Washington, and ignited a fire. The blaze completely destroyed the church building, causing more than $3.2 million in damage.",
+        "country_iso2": "US",
+        "denomination": "Lutheran",
+        "history_note": null,
+        "incident_date": "2023-08-25",
+        "incident_type": "fire",
+        "outcome_as_of": "2025-09-04",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
       }
     },
     {
@@ -1182,6 +1457,116 @@
         "last_verified_at": null,
         "history_source_id": null,
         "location_precision": "approximate"
+      }
+    },
+    {
+      "id": "inc_107",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.46617,
+          41.8501
+        ]
+      },
+      "properties": {
+        "id": "inc_107",
+        "city": "North Providence",
+        "cause": "confirmed_criminal",
+        "region": "Rhode Island",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1007",
+            "url": "https://www.justice.gov/opa/pr/rhode-island-man-sentenced-setting-fires-around-exterior-church-and-assaulting-federal",
+            "title": "Rhode Island Man Sentenced for Setting Fires Around the Exterior of a Church and Assaulting Federal Officers",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Department of Justice",
+            "archive_url": "https://web.archive.org/web/20260525022253/https://www.justice.gov/opa/pr/rhode-island-man-sentenced-setting-fires-around-exterior-church-and-assaulting-federal",
+            "source_type": "official_statement",
+            "published_at": "2025-06-06"
+          }
+        ],
+        "severity": "minor_damage",
+        "church_id": "ch_107",
+        "data_notes": "Pleaded guilty in February 2025 to malicious damage by means of fire and obstruction of free exercise of religious beliefs; sentenced to more than six years on 2025-06-05. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "Shiloh Gospel Temple Ministries",
+        "description": "On February 11, 2024, Kevin Colantonio used gasoline and a lighter to ignite five fires around the exterior of Shiloh Gospel Temple Ministries in North Providence, Rhode Island. Police quickly extinguished the flames, limiting the building to exterior damage.",
+        "country_iso2": "US",
+        "denomination": null,
+        "history_note": null,
+        "incident_date": "2024-02-11",
+        "incident_type": "fire",
+        "outcome_as_of": "2025-06-06",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
+      }
+    },
+    {
+      "id": "inc_100",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.13533,
+          30.85824
+        ]
+      },
+      "properties": {
+        "id": "inc_100",
+        "city": "Wiggins",
+        "cause": "confirmed_criminal",
+        "region": "Mississippi",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1000",
+            "url": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-federal-civil-rights-and-arson-charges-setting-fire-mormon-church",
+            "title": "Mississippi Man Sentenced for Federal Civil Rights and Arson Charges for Setting Fire to Mormon Church",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Department of Justice",
+            "archive_url": "https://web.archive.org/web/20260814225619/https://www.justice.gov/opa/pr/mississippi-man-sentenced-federal-civil-rights-and-arson-charges-setting-fire-mormon-church",
+            "source_type": "official_statement",
+            "published_at": "2026-02-03"
+          }
+        ],
+        "severity": "major_damage",
+        "church_id": "ch_100",
+        "data_notes": "Covers both July 5 and July 7, 2024 arsons by the same defendant as one prosecuted episode. Convicted at federal jury trial in September 2025 and sentenced to 360 months on 2026-02-03. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "The Church of Jesus Christ of Latter-day Saints (Wiggins)",
+        "description": "On July 5 and July 7, 2024, Stefan Day Rowold broke into the Church of Jesus Christ of Latter-day Saints building in Wiggins, Mississippi, vandalized interior walls, and set two fires inside the building. Fire damage prevented the congregation from holding services in the building for months, with court-ordered restitution of $176,564.",
+        "country_iso2": "US",
+        "denomination": "Church of Jesus Christ of Latter-day Saints",
+        "history_note": null,
+        "incident_date": "2024-07-05",
+        "incident_type": "fire",
+        "outcome_as_of": "2026-02-03",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
       }
     },
     {
@@ -1268,6 +1653,61 @@
       }
     },
     {
+      "id": "inc_102",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.75963,
+          32.65376
+        ]
+      },
+      "properties": {
+        "id": "inc_102",
+        "city": "Byron",
+        "cause": "confirmed_criminal",
+        "region": "Georgia",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1002",
+            "url": "https://www.justice.gov/usao-mdga/pr/south-carolina-man-sentenced-setting-fire-central-georgia-church",
+            "title": "South Carolina Man Sentenced for Setting Fire to Central Georgia Church",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, Middle District of Georgia",
+            "archive_url": "https://web.archive.org/web/20260815011241/https://www.justice.gov/usao-mdga/pr/south-carolina-man-sentenced-setting-fire-central-georgia-church",
+            "source_type": "official_statement",
+            "published_at": "2026-07-09"
+          }
+        ],
+        "severity": "minor_damage",
+        "church_id": "ch_102",
+        "data_notes": "Severity conservatively recorded as minor_damage because the DOJ release describes fires in the sanctuary, office, and van without stating total structural loss or a dollar figure. Pleaded guilty 2026-04-06 and sentenced to 60 months on 2026-07-09. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "Byron United Methodist Church (Byron Heritage Church)",
+        "description": "On the night of August 20, 2024, Luke Andrew Westefeld broke into Byron United Methodist Church in Byron, Georgia, burned flags in the sanctuary, stole cash from the church office, set the office on fire, and set fire to the church van parked behind the building.",
+        "country_iso2": "US",
+        "denomination": "Methodist",
+        "history_note": null,
+        "incident_date": "2024-08-20",
+        "incident_type": "fire",
+        "outcome_as_of": "2026-07-09",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
+      }
+    },
+    {
       "id": "inc_008",
       "type": "Feature",
       "geometry": {
@@ -1320,6 +1760,61 @@
         "last_verified_at": null,
         "history_source_id": null,
         "location_precision": "exact"
+      }
+    },
+    {
+      "id": "inc_105",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.39944,
+          39.70421
+        ]
+      },
+      "properties": {
+        "id": "inc_105",
+        "city": "Plainfield",
+        "cause": "confirmed_criminal",
+        "region": "Indiana",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1005",
+            "url": "https://www.justice.gov/usao-sdin/pr/indiana-man-who-targeted-local-christian-church-vandalism-sentenced-federal-prison",
+            "title": "Indiana Man Who Targeted a Local Christian Church for Vandalism Sentenced to Federal Prison",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, Southern District of Indiana",
+            "archive_url": "https://web.archive.org/web/20260807124521/https://www.justice.gov/usao-sdin/pr/indiana-man-who-targeted-local-christian-church-vandalism-sentenced-federal-prison",
+            "source_type": "official_statement",
+            "published_at": "2026-03-03"
+          }
+        ],
+        "severity": "minor_damage",
+        "church_id": "ch_105",
+        "data_notes": "Pleaded guilty to intentional damage to religious property and sentenced to 10 months in federal prison on 2026-03-03. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "Maple Grove Baptist Church",
+        "description": "On November 18, 2024, Steven James Perkinson vandalized the outdoor sign in front of Maple Grove Baptist Church in Plainfield, Indiana, spray-painting symbols and numbers over the display and painting an 'X' over the sign's cross.",
+        "country_iso2": "US",
+        "denomination": "Baptist",
+        "history_note": null,
+        "incident_date": "2024-11-18",
+        "incident_type": "vandalism",
+        "outcome_as_of": "2026-03-03",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
       }
     },
     {
@@ -1710,6 +2205,61 @@
       }
     },
     {
+      "id": "inc_101",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.07791,
+          32.10516
+        ]
+      },
+      "properties": {
+        "id": "inc_101",
+        "city": "Columbia",
+        "cause": "confirmed_criminal",
+        "region": "Louisiana",
+        "outcome": "convicted",
+        "sources": [
+          {
+            "id": "src_1001",
+            "url": "https://www.justice.gov/usao-wdla/pr/columbia-man-pleads-guilty-federal-arson-burning-st-johns-chapel-caldwell-parish",
+            "title": "Columbia Man Pleads Guilty to Federal Arson for Burning St. John's Chapel in Caldwell Parish",
+            "language": "en",
+            "supports": [
+              "description",
+              "cause",
+              "severity",
+              "outcome",
+              "date",
+              "location"
+            ],
+            "publisher": "U.S. Attorney's Office, Western District of Louisiana",
+            "archive_url": null,
+            "source_type": "official_statement",
+            "published_at": "2026-09-01"
+          }
+        ],
+        "severity": "major_damage",
+        "church_id": "ch_101",
+        "data_notes": "Anthony Dillon Jr. pleaded guilty to federal arson on 2026-08-31. City-level coordinates via Open-Meteo.",
+        "year_built": null,
+        "church_name": "St. John Chapel",
+        "description": "In the early morning of March 27, 2026, two individuals broke into St. John Chapel in Caldwell Parish, Louisiana, stole electronic equipment, and ignited a fire using an accelerant in the administrative area. The blaze caused extensive damage to the church's sanctuary, forcing parishioners to hold weekly Masses elsewhere.",
+        "country_iso2": "US",
+        "denomination": "Roman Catholic",
+        "history_note": null,
+        "incident_date": "2026-03-27",
+        "incident_type": "fire",
+        "outcome_as_of": "2026-09-01",
+        "date_precision": "day",
+        "year_built_note": null,
+        "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+        "history_source_id": null,
+        "location_precision": "city"
+      }
+    },
+    {
       "id": "inc_015",
       "type": "Feature",
       "geometry": {
@@ -1931,7 +2481,7 @@
       }
     }
   ],
-  "generated_at": "2027-01-01T11:59:44.356Z",
+  "generated_at": "2027-01-01T12:03:30.083Z",
   "license": "CC BY 4.0",
   "attribution": "ChurchFireTracker, https://churchfiretracker.com"
 }

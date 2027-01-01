@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_106",
+    "city": "Maltby",
+    "cause": "confirmed_criminal",
+    "region": "Washington",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1006",
+        "url": "https://www.justice.gov/usao-wdwa/pr/texas-woman-sentenced-six-years-prison-arson-snohomish-county-church",
+        "title": "Texas woman sentenced to six years in prison for arson of Snohomish County church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Western District of Washington",
+        "archive_url": "https://web.archive.org/web/20260609024521/https://www.justice.gov/usao-wdwa/pr/texas-woman-sentenced-six-years-prison-arson-snohomish-county-church",
+        "source_type": "official_statement",
+        "published_at": "2025-09-04"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_106",
+    "data_notes": "Pleaded guilty in April 2025 to arson and damage to religious property; sentenced to six years in federal prison on 2025-09-04. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "Seattle Laestadian Lutheran Church",
+    "description": "On August 25, 2023, Natasha Marie O'Dell poured more than a gallon of gasoline onto the exterior walls of Seattle Laestadian Lutheran Church in Maltby, Washington, and ignited a fire. The blaze completely destroyed the church building, causing more than $3.2 million in damage.",
+    "country_iso2": "US",
+    "denomination": "Lutheran",
+    "history_note": null,
+    "incident_date": "2023-08-25",
+    "incident_type": "fire",
+    "outcome_as_of": "2025-09-04",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:03:09.478681+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -122.11318,
+    "latitude": 47.8051
+  }
+}
