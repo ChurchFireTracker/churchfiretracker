@@ -255,10 +255,10 @@ body.globe-home .snapshot-note {
 
 @media (min-width: 801px) {
   body.globe-home .snapshot-note {
-    top: 6.6rem;
+    top: auto;
     right: 1rem;
     left: auto;
-    bottom: auto;
+    bottom: 6.8rem;
     max-width: 16rem;
   }
 }
