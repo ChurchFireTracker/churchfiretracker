@@ -38,6 +38,17 @@ export function waitExceedsBudget(waitMs: number, deadlineMs?: number, now = Dat
   return deadlineMs != null && now + waitMs >= deadlineMs;
 }
 
+export class BudgetExhaustedError extends Error {
+  constructor(message = "Invocation budget exhausted before the next request") {
+    super(message);
+    this.name = "BudgetExhaustedError";
+  }
+}
+
+export function isBudgetExhausted(error: unknown): error is BudgetExhaustedError {
+  return error instanceof BudgetExhaustedError || (error instanceof Error && error.name === "BudgetExhaustedError");
+}
+
 export async function politeFetch(
   url: string,
   init: RequestInit = {},
@@ -55,7 +66,7 @@ export async function politeFetch(
     const wait = (lastCall.get(key) ?? 0) + minIntervalMs - Date.now();
     if (wait > 0) {
       if (waitExceedsBudget(wait, options.deadlineMs)) {
-        return new Response("retry budget exhausted", { status: 429 });
+        throw new BudgetExhaustedError();
       }
       await sleep(wait);
     }
@@ -75,7 +86,7 @@ export async function politeFetch(
       if (response.status === 429 || response.status === 503) {
         if (attempt >= retries) return response;
         const backoff = retryWaitMs(response.headers.get("retry-after"), attempt);
-        if (waitExceedsBudget(backoff, options.deadlineMs)) return response;
+        if (waitExceedsBudget(backoff, options.deadlineMs)) throw new BudgetExhaustedError();
         await sleep(backoff);
         attempt += 1;
         continue;

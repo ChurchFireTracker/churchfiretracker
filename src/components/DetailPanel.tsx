@@ -18,6 +18,7 @@ import { CitedFact } from "./CitedFact";
 import { EvidenceBadge } from "./EvidenceBadge";
 import { correctionUrl } from "@/lib/evidence";
 import { SourceFavicon } from "./SourceFavicon";
+import { ChurchPhoto } from "./ChurchPhoto";
 
 type Props = {
   incident: IncidentFeature;
@@ -38,10 +39,14 @@ export function DetailPanel({ incident, onClose }: Props) {
       <button type="button" className="detail-close" onClick={onClose} aria-label="Close">
         <span aria-hidden="true">×</span>
       </button>
-      <div className="detail-hero" aria-hidden="true">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/globe/poster.webp" alt="" />
-      </div>
+      {props.image ? (
+        <ChurchPhoto image={props.image} churchName={props.church_name} />
+      ) : (
+        <div className="detail-hero" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/globe/poster.webp" alt="" />
+        </div>
+      )}
       <p className="detail-kicker">{formatIncidentDate(props.incident_date, props.date_precision)}</p>
       <h2 id="detail-title">{props.church_name}</h2>
       <p className="detail-place">{location}</p>

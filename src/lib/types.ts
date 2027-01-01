@@ -42,6 +42,19 @@ export type DatePrecision = (typeof DATE_PRECISIONS)[number];
 export type SourceType = (typeof SOURCE_TYPES)[number];
 export type SupportField = (typeof SUPPORT_FIELDS)[number];
 
+export type ChurchImageKind = "commons" | "article_preview";
+
+export type ChurchImage = {
+  kind: ChurchImageKind;
+  image_url: string;
+  source_page_url: string;
+  credit: string;
+  license: string | null;
+  license_url: string | null;
+  width: number | null;
+  height: number | null;
+};
+
 export type IncidentSource = {
   id: string;
   url: string;
@@ -77,6 +90,7 @@ export type IncidentProperties = {
   year_built_note: string | null;
   history_note: string | null;
   history_source_id: string | null;
+  image: ChurchImage | null;
   sources: IncidentSource[];
 };
 

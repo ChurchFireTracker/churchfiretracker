@@ -4,7 +4,7 @@ import { loadMatchCatalog } from "../_shared/catalog.ts";
 import { feedTasks, type FeedTask } from "../_shared/feeds.ts";
 import { geocodePlace } from "../_shared/geocode.ts";
 import { resolveGoogleNewsUrl } from "../_shared/gnews.ts";
-import { politeFetch } from "../_shared/http.ts";
+import { isBudgetExhausted, politeFetch } from "../_shared/http.ts";
 import { matchChurchAndIncident } from "../_shared/match.ts";
 import { extractPlace } from "../_shared/place.ts";
 import { parseRss } from "../_shared/rss.ts";
@@ -115,6 +115,7 @@ async function fetchFeed(task: FeedTask, until: number): Promise<FeedResult> {
       rateLimited: false,
     };
   } catch (error) {
+    if (isBudgetExhausted(error)) throw error;
     return {
       hits: [],
       status: null,
@@ -213,7 +214,24 @@ Deno.serve(async (req) => {
       continue;
     }
 
-    const fetched = await fetchFeed(task, until);
+    let fetched;
+    try {
+      fetched = await fetchFeed(task, until);
+    } catch (error) {
+      if (!isBudgetExhausted(error)) throw error;
+      await saveCursor(
+        client,
+        run,
+        { feedIndex, hitIndex, lastItemHash, skipRemainingGdelt },
+        seen,
+        written,
+        false,
+        `Ingest paused at feed ${feedIndex + 1} of ${tasks.length} because the invocation budget was exhausted.`,
+        stats as unknown as Record<string, unknown>,
+      );
+      await continueFunction("ingest", req.headers.get("x-cron-token") ?? "", client);
+      return Response.json({ ok: true, done: false, feedIndex, hitIndex, seen, written, stats });
+    }
     if (fetched.error) {
       stats.failed_feeds.push({
         feed: task.kind === "gdelt" ? "gdelt" : `gnews:${task.lang}`,
@@ -262,7 +280,15 @@ Deno.serve(async (req) => {
       const scored = scoreCandidate({ title: hit.title, snippet: hit.snippet, language: task.lang });
       if (!scored.keep) continue;
       let url = hit.url;
-      if (isGoogleNewsUrl(url)) url = await resolveGoogleNewsUrl(url, until);
+      try {
+        if (isGoogleNewsUrl(url)) url = await resolveGoogleNewsUrl(url, until);
+      } catch (error) {
+        if (!isBudgetExhausted(error)) throw error;
+        hitIndex -= 1;
+        lastItemHash = hitIndex > 0 ? itemHashes[hitIndex - 1]! : lastItemHash;
+        pausedMidFeed = true;
+        break;
+      }
       let normalized: string;
       try {
         normalized = normalizeUrl(url);
@@ -282,7 +308,16 @@ Deno.serve(async (req) => {
       }
 
       const place = extractPlace(hit.title, hit.snippet, hit.countryHint);
-      const geo = place ? await geocodePlace(client, place, until) : null;
+      let geo = null;
+      try {
+        geo = place ? await geocodePlace(client, place, until) : null;
+      } catch (error) {
+        if (!isBudgetExhausted(error)) throw error;
+        hitIndex -= 1;
+        lastItemHash = hitIndex > 0 ? itemHashes[hitIndex - 1]! : lastItemHash;
+        pausedMidFeed = true;
+        break;
+      }
       const matched = matchChurchAndIncident({
         title: hit.title,
         placeText: place,

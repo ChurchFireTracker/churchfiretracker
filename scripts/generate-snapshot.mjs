@@ -144,6 +144,7 @@ function snapshotFromSeed() {
           year_built_note: null,
           history_note: null,
           history_source_id: null,
+          image: null,
           sources: incidentSources,
         },
       };

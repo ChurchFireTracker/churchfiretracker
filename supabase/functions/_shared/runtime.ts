@@ -204,5 +204,39 @@ export async function saveCursor(
   };
   if (details) patch.details = details;
   if (done) patch.lease_owner = null;
-  await patchRows(client, "pipeline_runs", `?id=eq.${run.id}`, patch);
+  if (!run.lease_owner) {
+    throw new Error("Cannot save a pipeline cursor without a lease owner");
+  }
+  const updated = await rest<Array<{ id: string }>>(
+    client,
+    `/rest/v1/pipeline_runs?id=eq.${run.id}&status=eq.running&lease_owner=eq.${run.lease_owner}`,
+    {
+      method: "PATCH",
+      headers: { Prefer: "return=representation" },
+      body: JSON.stringify(patch),
+    },
+  );
+  if (!updated?.[0]) {
+    throw new Error("Pipeline run lease was lost before the cursor could be saved");
+  }
+}
+
+export async function renewLease(client: DbClient, run: RunRow): Promise<void> {
+  if (!run.lease_owner) {
+    throw new Error("Cannot renew a pipeline lease without an owner");
+  }
+  const updated = await rest<Array<{ id: string }>>(
+    client,
+    `/rest/v1/pipeline_runs?id=eq.${run.id}&status=eq.running&lease_owner=eq.${run.lease_owner}`,
+    {
+      method: "PATCH",
+      headers: { Prefer: "return=representation" },
+      body: JSON.stringify({
+        lease_expires_at: new Date(Date.now() + PIPELINE_LEASE_TTL_SECONDS * 1000).toISOString(),
+      }),
+    },
+  );
+  if (!updated?.[0]) {
+    throw new Error("Pipeline run lease was lost before it could be renewed");
+  }
 }

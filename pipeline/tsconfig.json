@@ -30,6 +30,7 @@
     "../supabase/functions/_shared/feeds.ts",
     "../supabase/functions/_shared/resume.ts",
     "../supabase/functions/_shared/http.ts",
-    "../supabase/functions/_shared/queries.ts"
+    "../supabase/functions/_shared/queries.ts",
+    "../supabase/functions/_shared/images.ts"
   ]
 }
