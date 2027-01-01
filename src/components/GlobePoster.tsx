@@ -26,7 +26,7 @@ export function GlobePoster({ dots, faded, children }: Props) {
             height={1080}
             alt="Globe showing published church damage incidents"
             fetchPriority="high"
-            decoding="async"
+            decoding="sync"
           />
         </picture>
         <svg

@@ -49,7 +49,7 @@ export function IncidentTable({
       <h2 id={headingId}>{heading}</h2>
       {incidents.length === 0 ? <p>No published incidents match these filters.</p> : null}
       <table>
-        <caption className="list-caption">Matching published incidents</caption>
+        <caption className="list-caption">Published incidents matching the current filters</caption>
         <thead>
           <tr>
             {(

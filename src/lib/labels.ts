@@ -12,7 +12,7 @@ export const INCIDENT_TYPE_LABELS: Record<IncidentType, string> = {
   fire: "Fire",
   explosion: "Explosion",
   vandalism: "Vandalism",
-  break_in_theft: "Break-in / theft",
+  break_in_theft: "Break-in or theft",
 };
 
 export const SEVERITY_LABELS: Record<Severity, string> = {
