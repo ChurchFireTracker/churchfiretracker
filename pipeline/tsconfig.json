@@ -26,6 +26,10 @@
     "../supabase/functions/_shared/sha256.ts",
     "../supabase/functions/_shared/config.ts",
     "../supabase/functions/_shared/candidates.ts",
-    "../supabase/functions/_shared/title-dedupe.ts"
+    "../supabase/functions/_shared/title-dedupe.ts",
+    "../supabase/functions/_shared/feeds.ts",
+    "../supabase/functions/_shared/resume.ts",
+    "../supabase/functions/_shared/http.ts",
+    "../supabase/functions/_shared/queries.ts"
   ]
 }

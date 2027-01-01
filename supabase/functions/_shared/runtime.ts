@@ -1,5 +1,4 @@
-import { EDGE_TIME_BUDGET_MS, USER_AGENT } from "./config.ts";
-import { politeFetch } from "./http.ts";
+import { EDGE_TIME_BUDGET_MS, PIPELINE_LEASE_TTL_SECONDS, USER_AGENT } from "./config.ts";
 
 export interface DbClient {
   url: string;
@@ -37,8 +36,31 @@ async function rest<T>(client: DbClient, path: string, init: RequestInit = {}): 
   return (text ? JSON.parse(text) : undefined) as T;
 }
 
+const SELECT_PAGE_SIZE = 1000;
+
+function queryHasLimit(query: string): boolean {
+  return /(?:\?|&)limit=\d+/i.test(query);
+}
+
 export async function selectAll<T>(client: DbClient, table: string, query = ""): Promise<T[]> {
-  return await rest<T[]>(client, `/rest/v1/${table}${query}`);
+  if (queryHasLimit(query)) {
+    return await rest<T[]>(client, `/rest/v1/${table}${query}`);
+  }
+
+  const rows: T[] = [];
+  let from = 0;
+  while (true) {
+    const page = await rest<T[]>(client, `/rest/v1/${table}${query}`, {
+      headers: {
+        Range: `${from}-${from + SELECT_PAGE_SIZE - 1}`,
+        "Range-Unit": "items",
+      },
+    });
+    rows.push(...page);
+    if (page.length < SELECT_PAGE_SIZE) break;
+    from += SELECT_PAGE_SIZE;
+  }
+  return rows;
 }
 
 export async function rpc<T>(client: DbClient, name: string, body: unknown): Promise<T> {
@@ -89,6 +111,10 @@ export async function authorizeCron(req: Request, client: DbClient): Promise<boo
   return await rpc<boolean>(client, "pipeline_cron_token_ok", { token });
 }
 
+export function isContinuation(req: Request): boolean {
+  return req.headers.get("x-pipeline-continuation") === "1";
+}
+
 export async function continueFunction(
   functionName: string,
   token: string,
@@ -105,6 +131,7 @@ export async function continueFunction(
     headers: {
       "Content-Type": "application/json",
       "x-cron-token": token,
+      "x-pipeline-continuation": "1",
       "User-Agent": USER_AGENT,
     },
     body: "{}",
@@ -125,28 +152,33 @@ export interface RunRow {
   cursor: Record<string, unknown> | null;
   items_seen: number;
   items_written: number;
+  details?: Record<string, unknown> | null;
+  lease_owner?: string | null;
+}
+
+export interface SkippedRun {
+  status: "skipped";
+}
+
+export function isSkippedRun(run: RunRow | SkippedRun): run is SkippedRun {
+  return run.status === "skipped" && !("id" in run);
 }
 
 export async function resumeOrStart(
   client: DbClient,
   job: string,
-): Promise<RunRow> {
-  const open = await selectAll<RunRow>(
-    client,
-    "pipeline_runs",
-    `?job=eq.${job}&status=eq.running&select=id,job,status,cursor,items_seen,items_written&order=started_at.desc&limit=1`,
-  );
-  if (open[0]) return open[0];
-  const id = crypto.randomUUID();
-  await insertRow(client, "pipeline_runs", {
-    id,
-    job,
-    status: "running",
-    cursor: {},
-    items_seen: 0,
-    items_written: 0,
+  req: Request,
+): Promise<RunRow | SkippedRun> {
+  const owner = crypto.randomUUID();
+  const claimed = await rpc<RunRow | RunRow[] | null>(client, "claim_pipeline_run", {
+    p_job: job,
+    p_owner: owner,
+    p_ttl_seconds: PIPELINE_LEASE_TTL_SECONDS,
+    p_takeover: isContinuation(req),
   });
-  return { id, job, status: "running", cursor: {}, items_seen: 0, items_written: 0 };
+  const row = Array.isArray(claimed) ? claimed[0] : claimed;
+  if (!row || !row.id) return { status: "skipped" };
+  return { ...row, lease_owner: owner };
 }
 
 export async function saveCursor(
@@ -157,13 +189,20 @@ export async function saveCursor(
   written: number,
   done: boolean,
   message: string,
+  details?: Record<string, unknown>,
 ): Promise<void> {
-  await patchRows(client, "pipeline_runs", `?id=eq.${run.id}`, {
+  const patch: Record<string, unknown> = {
     cursor,
     items_seen: seen,
     items_written: written,
     message,
     status: done ? "success" : "running",
     finished_at: done ? new Date().toISOString() : null,
-  });
+    lease_expires_at: done
+      ? new Date().toISOString()
+      : new Date(Date.now() + PIPELINE_LEASE_TTL_SECONDS * 1000).toISOString(),
+  };
+  if (details) patch.details = details;
+  if (done) patch.lease_owner = null;
+  await patchRows(client, "pipeline_runs", `?id=eq.${run.id}`, patch);
 }

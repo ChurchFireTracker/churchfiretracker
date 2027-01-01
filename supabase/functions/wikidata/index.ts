@@ -9,6 +9,7 @@ import {
   continueFunction,
   deadline,
   edgeEnv,
+  isSkippedRun,
   resumeOrStart,
   saveCursor,
   selectAll,
@@ -55,7 +56,11 @@ Deno.serve(async (req) => {
     return new Response("unauthorized", { status: 401 });
   }
 
-  const run = await resumeOrStart(client, "wikidata");
+  const claimed = await resumeOrStart(client, "wikidata", req);
+  if (isSkippedRun(claimed)) {
+    return Response.json({ ok: true, status: "skipped" });
+  }
+  const run = claimed;
   const queries = wikidataQueries();
   let queryIndex = Number(run.cursor?.queryIndex ?? 0);
   let hitIndex = Number(run.cursor?.hitIndex ?? 0);

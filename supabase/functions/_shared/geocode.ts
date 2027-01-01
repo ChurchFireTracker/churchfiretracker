@@ -1,4 +1,4 @@
-import { NOMINATIM_URL, USER_AGENT } from "./config.ts";
+import { GEOCODE_TIMEOUT_MS, NOMINATIM_URL, USER_AGENT } from "./config.ts";
 import { politeFetch } from "./http.ts";
 import { selectAll, upsertRows, type DbClient } from "./runtime.ts";
 
@@ -12,13 +12,17 @@ export function geocodeKey(query: string): string {
   return query.trim().toLowerCase().replace(/\s+/g, " ");
 }
 
-export async function geocodePlace(client: DbClient, query: string): Promise<GeocodeHit | null> {
+export async function geocodePlace(
+  client: DbClient,
+  query: string,
+  deadlineMs?: number,
+): Promise<GeocodeHit | null> {
   const key = geocodeKey(query);
   if (!key) return null;
   const cached = await selectAll<{ lat: number | null; lon: number | null; display_name: string | null }>(
     client,
     "geocode_cache",
-    `?query_key=eq.${encodeURIComponent(key)}&select=lat,lon,display_name`,
+    `?query_key=eq.${encodeURIComponent(key)}&select=lat,lon,display_name&limit=1`,
   );
   if (cached[0]) {
     if (cached[0].lat == null || cached[0].lon == null) return null;
@@ -27,7 +31,7 @@ export async function geocodePlace(client: DbClient, query: string): Promise<Geo
   const url = `${NOMINATIM_URL}?${new URLSearchParams({ q: query, format: "json", limit: "1" })}`;
   const response = await politeFetch(url, {
     headers: { "User-Agent": USER_AGENT, Accept: "application/json" },
-  }, { minIntervalMs: 1100, timeoutMs: 20000 });
+  }, { minIntervalMs: 1100, timeoutMs: GEOCODE_TIMEOUT_MS, retries: 1, deadlineMs });
   let hit: GeocodeHit | null = null;
   if (response.ok) {
     const rows = await response.json() as Array<{ lat: string; lon: string; display_name: string }>;

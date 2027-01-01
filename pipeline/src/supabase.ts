@@ -22,8 +22,31 @@ async function rest<T>(
   return (text ? JSON.parse(text) : undefined) as T;
 }
 
+const SELECT_PAGE_SIZE = 1000;
+
+function queryHasLimit(query: string): boolean {
+  return /(?:\?|&)limit=\d+/i.test(query);
+}
+
 export async function selectAll<T>(client: SupabaseClient, table: string, query = ""): Promise<T[]> {
-  return await rest<T[]>(client, `/rest/v1/${table}${query}`);
+  if (queryHasLimit(query)) {
+    return await rest<T[]>(client, `/rest/v1/${table}${query}`);
+  }
+
+  const rows: T[] = [];
+  let from = 0;
+  while (true) {
+    const page = await rest<T[]>(client, `/rest/v1/${table}${query}`, {
+      headers: {
+        Range: `${from}-${from + SELECT_PAGE_SIZE - 1}`,
+        "Range-Unit": "items",
+      },
+    });
+    rows.push(...page);
+    if (page.length < SELECT_PAGE_SIZE) break;
+    from += SELECT_PAGE_SIZE;
+  }
+  return rows;
 }
 
 export async function rpc<T>(client: SupabaseClient, name: string, body: unknown = {}): Promise<T> {

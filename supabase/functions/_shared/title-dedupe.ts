@@ -8,6 +8,7 @@ export function normalizeTitle(title: string): string {
   return stripPublisherSuffix(title)
     .toLowerCase()
     .normalize("NFKD")
+    .replace(/\p{M}/gu, "")
     .replace(/[^\p{L}\p{N}\s]/gu, " ")
     .replace(/\s+/g, " ")
     .trim();

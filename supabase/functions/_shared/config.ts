@@ -17,3 +17,6 @@ export const TITLE_DUPLICATE_MIN = 0.85;
 export const RELEVANCE_KEEP_MIN = 0.42;
 
 export const EDGE_TIME_BUDGET_MS = 45_000;
+export const PIPELINE_LEASE_TTL_SECONDS = 90;
+export const RESOLVE_TIMEOUT_MS = 6_000;
+export const GEOCODE_TIMEOUT_MS = 6_000;

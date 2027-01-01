@@ -32,8 +32,8 @@ export async function geocodePlace(
   fetchImpl?: typeof fetch,
 ): Promise<GeocodeHit | null> {
   const options = fetchImpl
-    ? { minIntervalMs: 1100, timeoutMs: 20000, fetchImpl }
-    : { minIntervalMs: 1100, timeoutMs: 20000 };
+    ? { minIntervalMs: 1100, timeoutMs: 6000, retries: 1, fetchImpl }
+    : { minIntervalMs: 1100, timeoutMs: 6000, retries: 1 };
   const key = geocodeKey(query);
   if (!key) return null;
   const cached = await cache.get(key);

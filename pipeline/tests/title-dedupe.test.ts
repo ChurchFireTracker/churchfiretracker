@@ -42,4 +42,9 @@ describe("syndication title dedupe", () => {
     expect(storedNormalizedTitle("Church Fire - Local Paper", null)).toBe("church fire");
     expect(storedNormalizedTitle("Ignored", { normalized_title: "church fire" })).toBe("church fire");
   });
+
+  it("strips combining marks after NFKD so eglise matches", () => {
+    expect(normalizeTitle("Église incendiée - Journal")).toBe("eglise incendiee");
+    expect(normalizeTitle("eglise incendiee")).toBe("eglise incendiee");
+  });
 });
