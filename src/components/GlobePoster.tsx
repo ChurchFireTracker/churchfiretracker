@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+
 type Dot = {
   id: string;
   x: number;
@@ -8,9 +10,10 @@ type Dot = {
 type Props = {
   dots: Dot[];
   faded: boolean;
+  children?: ReactNode;
 };
 
-export function GlobePoster({ dots, faded }: Props) {
+export function GlobePoster({ dots, faded, children }: Props) {
   return (
     <div className={`globe-poster${faded ? " is-faded" : ""}`}>
       <div className="globe-poster-frame">
@@ -31,6 +34,7 @@ export function GlobePoster({ dots, faded }: Props) {
             <circle key={dot.id} cx={dot.x} cy={dot.y} r="11" className={`dot-${dot.incidentType}`} />
           ))}
         </svg>
+        {children}
       </div>
     </div>
   );

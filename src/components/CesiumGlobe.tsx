@@ -75,9 +75,27 @@ export function CesiumGlobe({ incidents, selectedId, onSelect, onHover, onReady 
 
       viewer.scene.globe.enableLighting = false;
       viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#07080A");
+      viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString("#0E1014");
+      viewer.scene.globe.showGroundAtmosphere = true;
+      if (viewer.scene.skyAtmosphere) {
+        viewer.scene.skyAtmosphere.hueShift = -0.08;
+        viewer.scene.skyAtmosphere.saturationShift = 0.15;
+        viewer.scene.skyAtmosphere.brightnessShift = -0.18;
+      }
+      const styleImagery = () => {
+        const imagery = viewer.imageryLayers.get(0);
+        if (!imagery) return;
+        imagery.brightness = 0.48;
+        imagery.contrast = 1.28;
+        imagery.saturation = 0.7;
+        imagery.gamma = 0.85;
+        viewer.scene.requestRender();
+      };
+      styleImagery();
+      viewer.imageryLayers.layerAdded.addEventListener(styleImagery);
       viewer.cesiumWidget.creditContainer.setAttribute("aria-hidden", "true");
       viewer.camera.setView({
-        destination: Cesium.Cartesian3.fromDegrees(-20, 18, 16_000_000),
+        destination: Cesium.Cartesian3.fromDegrees(-20, 18, 11_200_000),
       });
 
       const dataSource = new Cesium.CustomDataSource("incidents");

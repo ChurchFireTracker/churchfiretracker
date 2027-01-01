@@ -132,18 +132,19 @@ export function GlobeExperience({ initialIncidents }: Props) {
         <div className="globe-stage">
           {view === "globe" ? (
             <>
-              <GlobePoster dots={dots} faded={globeReady} />
-              {mountGlobe ? (
-                <CesiumGlobe
-                  incidents={visible}
-                  selectedId={selected?.id ?? null}
-                  onSelect={(id) => writeUrl(filters, id)}
-                  onHover={(label, point) =>
-                    setHover(label && point ? { label, x: point.x, y: point.y } : null)
-                  }
-                  onReady={() => setGlobeReady(true)}
-                />
-              ) : null}
+              <GlobePoster dots={dots} faded={globeReady}>
+                {mountGlobe ? (
+                  <CesiumGlobe
+                    incidents={visible}
+                    selectedId={selected?.id ?? null}
+                    onSelect={(id) => writeUrl(filters, id)}
+                    onHover={(label, point) =>
+                      setHover(label && point ? { label, x: point.x, y: point.y } : null)
+                    }
+                    onReady={() => setGlobeReady(true)}
+                  />
+                ) : null}
+              </GlobePoster>
               {hover ? (
                 <div className="hover-tip" style={{ left: hover.x + 16, top: hover.y + 16 }}>
                   {hover.label}
@@ -203,6 +204,7 @@ export function GlobeExperience({ initialIncidents }: Props) {
                 value={filters.query}
                 onChange={(event) => writeUrl({ ...filters, query: event.target.value }, selectedId)}
                 autoComplete="off"
+                placeholder="Search church or location"
               />
             </div>
             <button
