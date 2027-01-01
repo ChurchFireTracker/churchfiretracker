@@ -11,7 +11,10 @@ type Props = {
 };
 
 export function CitedFact({ label, value, field, sources }: Props) {
-  const supporting = sourcesForField(sources, field);
+  const direct = sourcesForField(sources, field);
+  const supporting =
+    direct.length > 0 ? direct : field === "type" ? sourcesForField(sources, "description") : [];
+  const missing = value === "Not stated in sources";
 
   return (
     <div>
@@ -19,7 +22,7 @@ export function CitedFact({ label, value, field, sources }: Props) {
       <dd>
         {value}
         {supporting.length === 0 ? (
-          <span className="muted citation-gap">Not stated in sources</span>
+          missing ? <span className="muted citation-gap">Not stated in sources</span> : null
         ) : (
           supporting.map((source, index) => (
             <details key={source.id} className="cite-marker">

@@ -16,7 +16,7 @@ import {
   filtersToSearchParams,
   uniqueCountries,
 } from "@/lib/filters";
-import { formatIncidentDate } from "@/lib/format";
+import { formatIncidentDate, formatLocation } from "@/lib/format";
 import { causeLabel, incidentTypeLabel, SEVERITY_LABELS, OUTCOME_LABELS } from "@/lib/labels";
 import { loadIncidents } from "@/lib/load-incidents";
 import type { Filters, IncidentFeature } from "@/lib/types";
@@ -128,7 +128,10 @@ export function GlobeExperience({ initialIncidents }: Props) {
 
   return (
     <main id="main" className="globe-shell">
-      <section className="hero" aria-labelledby="home-heading">
+      <section
+        className={`hero${view === "list" ? " is-list" : ""}${selected ? " has-detail" : ""}`}
+        aria-labelledby="home-heading"
+      >
         <div className="globe-stage">
           {view === "globe" ? (
             <>
@@ -181,9 +184,24 @@ export function GlobeExperience({ initialIncidents }: Props) {
             <CountUp value={confirmed} />
             <span>Confirmed criminal</span>
           </div>
-          <div>
-            <strong className="stat-number">{latest ? formatIncidentDate(latest.properties.incident_date, latest.properties.date_precision) : "—"}</strong>
-            <small>{latest ? latest.properties.church_name : "No published incident"}</small>
+          <div className="stat-latest">
+            {latest ? (
+              <a href={`/?incident=${latest.id}`}>
+                <strong>{latest.properties.church_name}</strong>
+                <span>
+                  {formatLocation({
+                    city: latest.properties.city,
+                    region: latest.properties.region,
+                    country: countryName(latest.properties.country_iso2),
+                  })}
+                </span>
+                <small>
+                  {formatIncidentDate(latest.properties.incident_date, latest.properties.date_precision)}
+                </small>
+              </a>
+            ) : (
+              <strong>No published incident</strong>
+            )}
           </div>
         </div>
 

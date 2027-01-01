@@ -53,26 +53,39 @@ export function markerDataUrl(
   pulse = 0,
 ): string {
   const canvas = document.createElement("canvas");
-  canvas.width = 64;
-  canvas.height = 64;
+  canvas.width = 80;
+  canvas.height = 80;
   const ctx = canvas.getContext("2d");
   if (!ctx) return "";
 
-  const cx = 32;
-  const cy = 32;
-  const size = 12 * severityScale(severity);
+  const cx = 40;
+  const cy = 40;
+  const size = 13 * severityScale(severity);
   const color = TYPE_COLORS[incidentType];
 
+  const glow = ctx.createRadialGradient(cx, cy, 4, cx, cy, 28 + pulse * 8);
+  glow.addColorStop(0, color);
+  glow.addColorStop(1, "rgba(0,0,0,0)");
+  ctx.globalAlpha = 0.55;
+  ctx.fillStyle = glow;
   ctx.beginPath();
-  ctx.arc(cx, cy, 16 + pulse * 8, 0, Math.PI * 2);
-  ctx.fillStyle = color;
-  ctx.globalAlpha = 0.22;
+  ctx.arc(cx, cy, 28 + pulse * 8, 0, Math.PI * 2);
   ctx.fill();
   ctx.globalAlpha = 1;
 
+  if (pulse > 0) {
+    ctx.beginPath();
+    ctx.arc(cx, cy, 18 + pulse * 16, 0, Math.PI * 2);
+    ctx.strokeStyle = color;
+    ctx.globalAlpha = 0.7 * (1 - pulse);
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+  }
+
   if (precision !== "exact") {
     ctx.beginPath();
-    ctx.arc(cx, cy, 24, 0, Math.PI * 2);
+    ctx.arc(cx, cy, 26, 0, Math.PI * 2);
     ctx.setLineDash([4, 3]);
     ctx.strokeStyle = "#F5F6F8";
     ctx.lineWidth = 2;

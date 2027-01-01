@@ -67,35 +67,34 @@ export function CesiumGlobe({ incidents, selectedId, onSelect, onHover, onReady 
         requestRenderMode: true,
         maximumRenderTimeChange: Infinity,
         baseLayer: Cesium.ImageryLayer.fromProviderAsync(
-          Cesium.TileMapServiceImageryProvider.fromUrl(
-            Cesium.buildModuleUrl("Assets/Textures/NaturalEarthII"),
-          ),
+          Cesium.TileMapServiceImageryProvider.fromUrl("/globe/dark-earth/"),
         ),
       });
 
       viewer.scene.globe.enableLighting = false;
       viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#07080A");
-      viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString("#0E1014");
-      viewer.scene.globe.showGroundAtmosphere = true;
+      viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString("#080A0E");
+      viewer.scene.globe.showGroundAtmosphere = false;
+      viewer.scene.fog.enabled = false;
       if (viewer.scene.skyAtmosphere) {
-        viewer.scene.skyAtmosphere.hueShift = -0.08;
-        viewer.scene.skyAtmosphere.saturationShift = 0.15;
-        viewer.scene.skyAtmosphere.brightnessShift = -0.18;
+        viewer.scene.skyAtmosphere.show = true;
+        viewer.scene.skyAtmosphere.hueShift = 0.55;
+        viewer.scene.skyAtmosphere.saturationShift = 0.2;
+        viewer.scene.skyAtmosphere.brightnessShift = -0.35;
       }
-      const styleImagery = () => {
-        const imagery = viewer.imageryLayers.get(0);
-        if (!imagery) return;
-        imagery.brightness = 0.48;
-        imagery.contrast = 1.28;
-        imagery.saturation = 0.7;
-        imagery.gamma = 0.85;
-        viewer.scene.requestRender();
-      };
-      styleImagery();
-      viewer.imageryLayers.layerAdded.addEventListener(styleImagery);
+      viewer.scene.globe.show = true;
+      viewer.imageryLayers.addImageryProvider(
+        new Cesium.GridImageryProvider({
+          color: Cesium.Color.fromCssColorString("rgba(183, 189, 199, 0.12)"),
+          glowColor: Cesium.Color.TRANSPARENT,
+          glowWidth: 0,
+          backgroundColor: Cesium.Color.TRANSPARENT,
+          cells: 8,
+        }),
+      );
       viewer.cesiumWidget.creditContainer.setAttribute("aria-hidden", "true");
       viewer.camera.setView({
-        destination: Cesium.Cartesian3.fromDegrees(-20, 18, 11_200_000),
+        destination: Cesium.Cartesian3.fromDegrees(-20, 18, 16_500_000),
       });
 
       const dataSource = new Cesium.CustomDataSource("incidents");
