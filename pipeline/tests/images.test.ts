@@ -2,8 +2,11 @@ import { describe, expect, it } from "vitest";
 import {
   decodeHtmlEntities,
   extractPreviewImage,
+  isChurchCommonsSubject,
   isFreeLicense,
   isGenericPreviewUrl,
+  isRepeatedPreviewUrl,
+  isSiteDefaultPreview,
   looksLikeImageResponse,
 } from "../../supabase/functions/_shared/images.ts";
 import { parsePoint } from "../../supabase/functions/_shared/geo.ts";
@@ -61,5 +64,68 @@ describe("church image helpers", () => {
       '<meta property="og:image" content="https://cdn.example/photo.jpg?x=1&amp;y=2">',
       "https://news.example/story",
     )).toBe("https://cdn.example/photo.jpg?x=1&y=2");
+  });
+
+  it("rejects outlet logos and default share images", () => {
+    expect(isGenericPreviewUrl("https://media.rnztools.nz/rnz/image/upload/s--x--/v1/rnz-home-open-graph")).toBe(true);
+    expect(isGenericPreviewUrl("https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.png")).toBe(true);
+    expect(isGenericPreviewUrl("https://cdn.indcatholicnews.com/img/social/fbimage.jpg")).toBe(true);
+    expect(isGenericPreviewUrl("https://media.nbcnewyork.com/2024/05/Tile-NBC-New-York.png")).toBe(true);
+    expect(isGenericPreviewUrl("https://cdn.example/photos/church-fire.jpg")).toBe(false);
+    expect(extractPreviewImage(
+      '<meta property="og:image" content="https://cdn.indcatholicnews.com/img/social/fbimage.jpg">',
+      "https://www.indcatholicnews.com/news/1",
+    )).toBeNull();
+  });
+
+  it("fully decodes named and numeric HTML entities in preview URLs", () => {
+    expect(decodeHtmlEntities("https://cdn.example/photo.jpg?a=1&amp;b=2")).toBe("https://cdn.example/photo.jpg?a=1&b=2");
+    expect(decodeHtmlEntities("https://cdn.example/photo.jpg?a=1&#038;b=2")).toBe("https://cdn.example/photo.jpg?a=1&b=2");
+    expect(decodeHtmlEntities("https://cdn.example/photo.jpg?a=1&#38;b=2")).toBe("https://cdn.example/photo.jpg?a=1&b=2");
+    expect(decodeHtmlEntities("https://cdn.example/photo.jpg?a=1&#x26;b=2")).toBe("https://cdn.example/photo.jpg?a=1&b=2");
+    expect(extractPreviewImage(
+      '<meta property="og:image" content="https://cdn.example/photo.jpg?x=1&#038;y=2">',
+      "https://news.example/story",
+    )).toBe("https://cdn.example/photo.jpg?x=1&y=2");
+  });
+
+  it("treats a preview reused across articles or churches as a site default", () => {
+    const seen = new Map<string, Set<string>>();
+    expect(isRepeatedPreviewUrl("https://cdn.example/default.jpg", "https://news.example/a", seen)).toBe(false);
+    expect(isRepeatedPreviewUrl("https://cdn.example/default.jpg", "https://news.example/b", seen)).toBe(true);
+    expect(isSiteDefaultPreview("https://cdn.example/default.jpg", [
+      { image_url: "https://cdn.example/default.jpg", source_page_url: "https://news.example/a" },
+      { image_url: "https://cdn.example/default.jpg", source_page_url: "https://other.example/b" },
+    ])).toBe(true);
+    expect(isSiteDefaultPreview("https://cdn.example/church.jpg", [
+      { image_url: "https://cdn.example/church.jpg", source_page_url: "https://news.example/a" },
+    ])).toBe(false);
+  });
+
+  it("keeps Commons files that depict the church and rejects other buildings", () => {
+    expect(isChurchCommonsSubject(
+      "File:Mission San Gabriel Arcangel.jpg",
+      "The mission church",
+      ["Category:Mission San Gabriel Arcángel"],
+      "Mission San Gabriel Arcángel",
+    )).toBe(true);
+    expect(isChurchCommonsSubject(
+      "File:Sangarbriel_cityhall.jpg",
+      "San Gabriel City Hall",
+      ["Category:City halls in California"],
+      "Mission San Gabriel Arcángel",
+    )).toBe(false);
+    expect(isChurchCommonsSubject(
+      "File:Town_hall_square.jpg",
+      "The town hall",
+      ["Category:Town halls"],
+      "St Mary's Church",
+    )).toBe(false);
+    expect(isChurchCommonsSubject(
+      "File:Unrelated_street.jpg",
+      "A street scene",
+      ["Category:Streets"],
+      "St Mary's Church",
+    )).toBe(false);
   });
 });

@@ -2,10 +2,15 @@ import { USER_AGENT } from "../_shared/config.ts";
 import {
   commonsFilePage,
   commonsThumbUrl,
+  decodeHtmlEntities,
   extractPreviewImage,
   fileNameFromWikidataImage,
   haversineMeters,
+  isChurchCommonsSubject,
   isFreeLicense,
+  isGenericPreviewUrl,
+  isRepeatedPreviewUrl,
+  isSiteDefaultPreview,
   looksLikeImageResponse,
   type ChurchImageDraft,
 } from "../_shared/images.ts";
@@ -172,8 +177,9 @@ async function commonsImage(
     `https://commons.wikimedia.org/w/api.php?${new URLSearchParams({
       action: "query",
       titles: `File:${fileName}`,
-      prop: "imageinfo",
+      prop: "imageinfo|categories",
       iiprop: "url|size|mime|extmetadata",
+      cllimit: "50",
       iiurlwidth: "800",
       format: "json",
     })}`,
@@ -182,17 +188,25 @@ async function commonsImage(
   );
   if (!info.ok) return null;
   const body = await info.json() as {
-    query?: { pages?: Record<string, { imageinfo?: Array<{
-      thumburl?: string;
-      url?: string;
-      thumbwidth?: number;
-      thumbheight?: number;
-      extmetadata?: Record<string, { value?: string }>;
-    }> }> };
+    query?: { pages?: Record<string, {
+      title?: string;
+      categories?: Array<{ title?: string }>;
+      imageinfo?: Array<{
+        thumburl?: string;
+        url?: string;
+        thumbwidth?: number;
+        thumbheight?: number;
+        extmetadata?: Record<string, { value?: string }>;
+      }>;
+    }> };
   };
   const page = Object.values(body.query?.pages ?? {})[0];
   const imageinfo = page?.imageinfo?.[0];
   if (!imageinfo) return null;
+  const description = (imageinfo.extmetadata?.ImageDescription?.value ?? imageinfo.extmetadata?.ObjectName?.value ?? "")
+    .replace(/<[^>]+>/g, " ");
+  const categories = (page?.categories ?? []).map((category) => category.title ?? "");
+  if (!isChurchCommonsSubject(page?.title ?? fileName, description, categories, church.name)) return null;
   const license = imageinfo.extmetadata?.LicenseShortName?.value ?? imageinfo.extmetadata?.License?.value ?? null;
   if (!isFreeLicense(license)) return null;
   const imageUrl = imageinfo.thumburl ?? commonsThumbUrl(fileName);
@@ -227,6 +241,9 @@ async function articlePreview(
   incidentId: string,
   sources: Array<{ url: string; publisher: string }>,
   until: number,
+  previewRows: Array<{ image_url: string; source_page_url: string }>,
+  seenPreviews: Map<string, Set<string>>,
+  hiddenUrls: Set<string>,
 ): Promise<ChurchImageDraft | null> {
   for (const source of sources) {
     try {
@@ -236,8 +253,12 @@ async function articlePreview(
       }, { minIntervalMs: 800, timeoutMs: 8000, retries: 1, deadlineMs: until });
       if (!page.ok) continue;
       const html = await page.text();
-      const imageUrl = extractPreviewImage(html, source.url);
+      const extracted = extractPreviewImage(html, source.url);
+      const imageUrl = extracted ? decodeHtmlEntities(extracted) : null;
       if (!imageUrl || !imageUrl.startsWith("https://")) continue;
+      if (isGenericPreviewUrl(imageUrl) || hiddenUrls.has(imageUrl)) continue;
+      if (isSiteDefaultPreview(imageUrl, previewRows)) continue;
+      if (isRepeatedPreviewUrl(imageUrl, source.url, seenPreviews)) continue;
       const valid = await validateImage(imageUrl, until);
       if (!valid) continue;
       return {
@@ -296,6 +317,23 @@ Deno.serve(async (req) => {
     "church_images",
     "?status=eq.active&select=church_id,kind",
   );
+  const hiddenRows = await selectAll<{ image_url: string }>(
+    client,
+    "church_images",
+    "?status=eq.hidden&select=image_url",
+  );
+  const hiddenUrls = new Set(hiddenRows.map((row) => decodeHtmlEntities(row.image_url)));
+  const previewRows = await selectAll<{ image_url: string; source_page_url: string }>(
+    client,
+    "church_images",
+    "?kind=eq.article_preview&select=image_url,source_page_url",
+  );
+  const seenPreviews = new Map<string, Set<string>>();
+  for (const row of previewRows) {
+    const pages = seenPreviews.get(row.image_url) ?? new Set<string>();
+    pages.add(row.source_page_url);
+    seenPreviews.set(row.image_url, pages);
+  }
   const hasImage = new Set(
     existing.filter((row) => !upgrade || row.kind === "commons").map((row) => row.church_id),
   );
@@ -357,17 +395,26 @@ Deno.serve(async (req) => {
       if (point) draft = await commonsImage(church, point, until);
       if (!draft && !previewOnly.has(church.id)) {
         for (const incidentId of incidentsByChurch.get(church.id) ?? []) {
-          draft = await articlePreview(church.id, incidentId, sourcesByIncident.get(incidentId) ?? [], until);
+          draft = await articlePreview(
+            church.id,
+            incidentId,
+            sourcesByIncident.get(incidentId) ?? [],
+            until,
+            previewRows,
+            seenPreviews,
+            hiddenUrls,
+          );
           if (draft) break;
         }
       }
       if (draft) {
+        draft.image_url = decodeHtmlEntities(draft.image_url);
         const existingRows = await selectAll<{ status: string }>(
           client,
           "church_images",
           `?church_id=eq.${encodeURIComponent(church.id)}&image_url=eq.${encodeURIComponent(draft.image_url)}&select=status&limit=1`,
         );
-        if (existingRows[0]?.status !== "hidden") {
+        if (!hiddenUrls.has(draft.image_url) && existingRows[0]?.status !== "hidden") {
           await upsertRows(client, "church_images", [{
             ...draft,
             status: "active",
