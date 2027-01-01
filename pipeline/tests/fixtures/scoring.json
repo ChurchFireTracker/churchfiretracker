@@ -1,0 +1,44 @@
+{
+  "keep": [
+    {
+      "title": "Fire destroys historic church in Nantes",
+      "snippet": "Firefighters battled a blaze that damaged the cathedral roof.",
+      "type": "fire"
+    },
+    {
+      "title": "Église vandalisée à Lyon après une profanation",
+      "snippet": "Des statues ont été détruites dans la chapelle.",
+      "type": "vandalism"
+    }
+  ],
+  "drop": [
+    {
+      "title": "The campaign is a dumpster fire, church leaders say",
+      "reason": "metaphor"
+    },
+    {
+      "title": "United set the league on fire as Church scores twice",
+      "reason": "metaphor"
+    },
+    {
+      "title": "Mr Church told the inquiry the parish was quiet",
+      "reason": "surname"
+    },
+    {
+      "title": "Police investigate bomb threat at downtown church; no damage reported",
+      "reason": "threat_only"
+    },
+    {
+      "title": "Smoke at Monroe church prompts emergency response; no fire found",
+      "reason": "no_damage"
+    },
+    {
+      "title": "Jahreswechsel: Feuerwehr Gelsenkirchen bei Einsätzen mit Böllern beworfen",
+      "reason": "no_church"
+    },
+    {
+      "title": "Church collects school supplies for Dix Elementary students displaced by fire",
+      "reason": "church_as_helper"
+    }
+  ]
+}

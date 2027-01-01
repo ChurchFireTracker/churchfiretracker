@@ -1,0 +1,38 @@
+{
+  "head": {
+    "vars": ["item", "itemLabelEn", "event", "eventLabel", "date", "coord", "countryLabel", "ref", "enwiki", "localwiki"]
+  },
+  "results": {
+    "bindings": [
+      {
+        "item": { "type": "uri", "value": "http://www.wikidata.org/entity/Q435812" },
+        "itemLabelEn": { "xml:lang": "en", "type": "literal", "value": "Södra Råda Old Church" },
+        "event": { "type": "uri", "value": "http://www.wikidata.org/entity/Q168983" },
+        "eventLabel": { "xml:lang": "en", "type": "literal", "value": "conflagration" },
+        "date": { "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "type": "literal", "value": "2001-11-12T00:00:00Z" },
+        "coord": { "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral", "type": "literal", "value": "Point(14.204011 59.003917)" },
+        "countryLabel": { "xml:lang": "en", "type": "literal", "value": "Sweden" },
+        "ref": { "type": "uri", "value": "https://example.org/sodra-rada-fire" },
+        "enwiki": { "type": "uri", "value": "https://en.wikipedia.org/wiki/S%C3%B6dra_R%C3%A5da_Old_Church" },
+        "localwiki": { "type": "uri", "value": "https://sv.wikipedia.org/wiki/S%C3%B6dra_R%C3%A5da_gamla_kyrka" }
+      },
+      {
+        "item": { "type": "uri", "value": "http://www.wikidata.org/entity/Q435812" },
+        "itemLabelEn": { "xml:lang": "en", "type": "literal", "value": "Södra Råda Old Church" },
+        "event": { "type": "uri", "value": "http://www.wikidata.org/entity/Q168983" },
+        "eventLabel": { "xml:lang": "en", "type": "literal", "value": "conflagration" },
+        "date": { "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "type": "literal", "value": "2001-11-12T00:00:00Z" },
+        "coord": { "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral", "type": "literal", "value": "Point(14.204011 59.003917)" },
+        "countryLabel": { "xml:lang": "en", "type": "literal", "value": "Sweden" },
+        "ref": { "type": "uri", "value": "https://example.org/sodra-rada-second-source" },
+        "enwiki": { "type": "uri", "value": "https://en.wikipedia.org/wiki/S%C3%B6dra_R%C3%A5da_Old_Church" }
+      },
+      {
+        "item": { "type": "uri", "value": "http://www.wikidata.org/entity/Q1" },
+        "itemLabelEn": { "xml:lang": "en", "type": "literal", "value": "Too old church fire" },
+        "event": { "type": "uri", "value": "http://www.wikidata.org/entity/Q3196" },
+        "date": { "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "type": "literal", "value": "1994-01-01T00:00:00Z" }
+      }
+    ]
+  }
+}

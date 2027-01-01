@@ -1,0 +1,23 @@
+{
+  "name": "churchfiretracker-pipeline",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "ingest": "tsx src/cli-ingest.ts",
+    "wikidata": "tsx ingest/wikidata.ts",
+    "archive": "tsx src/cli-archive.ts",
+    "linkcheck": "tsx src/cli-linkcheck.ts",
+    "export": "tsx src/cli-export.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.5",
+    "tsx": "4.19.2",
+    "typescript": "5.7.3",
+    "vitest": "3.0.5"
+  }
+}
