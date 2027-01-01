@@ -94,13 +94,15 @@ function ChartBlock({ title, rows }: { title: string; rows: CountRow[] }) {
   );
 }
 
-export function StatsView() {
-  const [incidents, setIncidents] = useState<IncidentFeature[]>([]);
+export function StatsView({ initialIncidents }: { initialIncidents: IncidentFeature[] }) {
+  const [incidents, setIncidents] = useState<IncidentFeature[]>(initialIncidents);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     loadIncidents()
-      .then((result) => setIncidents(result.collection.features))
+      .then((result) => {
+        if (result.origin === "live") setIncidents(result.collection.features);
+      })
       .catch(() => setError("Published incident data could not be loaded."));
   }, []);
 

@@ -1,33 +1,32 @@
 # Design
 
-ChurchFireTracker is designed as a calm public record, closer to a data-journalism desk than a dashboard. The interface uses restraint, visible sourcing, and a globe-first layout.
+ChurchFireTracker uses the official mark: a dark globe, a white church, a flame, and a red location pin. The interface is a dark, source-backed record. The flame belongs to the brand. The incident text stays factual and does not speculate about motive.
 
-## Source of the decisions
+## Palette
 
-Design choices were informed by the UI/UX Pro Max skill, cloned outside this repository and not vendored here. The skill was searched for editorial style, journalism typography, neutral archive colour, keyboard and modal focus, reduced motion, accessible charts, and Next.js metadata.
+Colours were sampled from `logo-master.png`.
 
-The skill's first design-system match leaned toward a technical dashboard: Fira Code and Fira Sans, navy and amber. That pairing was rejected because the brief asks for a characterful serif and a clean sans. The skill's news-media palette used breaking red. That palette was rejected because the brief forbids alarm colour.
+- Near-black background `#07080A`
+- Graphite surfaces `#0E1014`, `#15181E`, `#1C2027`
+- Signal red `#E3262B` for pins, primary actions, and large accents
+- Ember `#F26A1B` and amber `#FFB21A` for fire, heat, and severity
+- White `#F5F6F8` and grey `#B7BDC7` text
 
-## What was kept from the skill
+Dark is the flagship theme. A light theme remains available. Signal red on near-black is 4.37:1, so it is used for large text and controls, not for small body copy. Body links on dark surfaces are white. Light-theme links use `#C41E24`, which meets AA on white.
 
-- Editorial Grid / Magazine as the closest style match for a public record: high contrast, print-like hierarchy, and generous space.
-- Newsreader as the headline face, from the skill's News Editorial pairing. Newsreader is drawn for long-form reading and gives the record a documentary voice.
-- Source Sans 3 for interface text and data, with tabular numerals. The skill paired Newsreader with Roboto; Source Sans 3 was chosen instead because it stays quiet beside the serif and supports tabular figures for counts.
-- Knowledge-base neutrals rather than news red: warm paper, ink text, and one deep blue accent.
-- UX rules that shaped the build: visible focus, labelled controls, no colour-only meaning, reduced-motion camera jumps, chart tables as the accessible alternative, and reserved space to limit layout shift.
+## Type
 
-## Visual system
+- Space Grotesk for headlines, self-hosted by the framework with `font-display: swap` and a Latin subset
+- Inter for interface text, with tabular numerals for counts and tables
 
-- Tokens live in CSS variables: colour, spacing, radius, and elevation.
-- Light mode uses paper `#f6f4ef` and ink `#1c1917`. Dark mode uses `#12110f` and `#f4f0e8`.
-- The accent is `#1f4e79` in light mode and `#8fb4d6` in dark mode.
-- Cause colours follow a colourblind-safe set and keep a distinct shape: confirmed blue diamond, suspected amber triangle, accidental green circle, undetermined purple square. Shapes remain the non-colour cue.
-- Motion is limited to the globe fade-in and short camera moves. Reduced motion jumps the camera and skips the fade.
+## Markers
 
-## Layout
+Markers are coloured by incident type and keep a distinct shape: fire, explosion, vandalism, and break-in. Severity changes marker size. Recent incidents use a slow ripple, and that motion is off when the visitor prefers reduced motion. Cause remains a labelled field, not the only visual cue.
 
-The globe fills the view. Search stays visible. Filters open in a collapsible panel, with active filters shown as chips that clear in one action. The list view is a sortable table, not a secondary afterthought. Incident pages are static, source-complete, and shareable.
+## Performance
 
-## Deferred
+The home page paints a poster, headline, statistics, controls, and the incident list first. Cesium stays out of that first load and starts when the visitor chooses Load 3D globe. Save-Data, low memory, and reduced motion keep the poster until that choice. Cesium files are served from `/cesium/` with an immutable cache header.
 
-Timeline playback, a command palette, and cause-mix cluster rings are recorded in `docs/ROADMAP.md`.
+## Accessibility
+
+Focus is visible, colour is not the only cue, charts have tables, and the globe has a list alternative. Keyboard shortcuts: `/` focuses search, Escape closes the detail panel or filters.

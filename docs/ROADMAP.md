@@ -21,7 +21,7 @@ These items were considered for the design pass and deferred so the foundation c
 
 ## Current foundation
 
-- Design tokens, Newsreader and Source Sans 3, and light and dark themes.
+- Design tokens, Space Grotesk and Inter, and light and dark themes.
 - Globe with numbered clusters, search, collapsible filters, and filter chips.
 - Detail panel with sources and source strength derived from linked `supports` data.
 - Accessible list view.

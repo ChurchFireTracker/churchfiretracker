@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/", label: "Globe" },
   { href: "/stats/", label: "Stats" },
   { href: "/methodology/", label: "Methodology" },
+  { href: "/data/", label: "Data" },
   { href: "/about/", label: "About" },
 ];
 
@@ -17,7 +18,9 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Link className="brand" href="/">
-        ChurchFireTracker
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/brand/logo-96.png" width={48} height={48} alt="" />
+        <span className="brand-word">ChurchFireTracker</span>
       </Link>
       <nav className="nav" aria-label="Primary">
         {LINKS.map((link) => {

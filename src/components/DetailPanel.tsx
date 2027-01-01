@@ -17,6 +17,7 @@ import { SourceStrength } from "./SourceStrength";
 import { CitedFact } from "./CitedFact";
 import { EvidenceBadge } from "./EvidenceBadge";
 import { correctionUrl } from "@/lib/evidence";
+import { SourceFavicon } from "./SourceFavicon";
 
 type Props = {
   incident: IncidentFeature;
@@ -37,12 +38,18 @@ export function DetailPanel({ incident, onClose }: Props) {
       <button type="button" className="icon-button" onClick={onClose}>
         Close
       </button>
+      <p className="detail-kicker">{formatIncidentDate(props.incident_date, props.date_precision)}</p>
       <h2 id="detail-title">{props.church_name}</h2>
+      <p>{location}</p>
+      <p>
+        <span className="type-label">{incidentTypeLabel(props.incident_type)}</span>
+        <span className={`severity-badge severity-${props.severity}`}>
+          {SEVERITY_LABELS[props.severity]}
+        </span>
+      </p>
       <p>
         <a href={`/incident/${props.id}/`}>Open shareable incident page</a>
       </p>
-      <p className="type-label">{incidentTypeLabel(props.incident_type)}</p>
-      <p>{location}</p>
       <p className="muted">{LOCATION_PRECISION_LABELS[props.location_precision]}</p>
       {props.location_precision !== "exact" ? (
         <p>
@@ -121,6 +128,8 @@ export function DetailPanel({ incident, onClose }: Props) {
           <ol>
             {props.sources.map((source) => (
               <li key={source.id} className="source-card">
+                <SourceFavicon url={source.url} publisher={source.publisher} />
+                <div>
                 <p>
                   <strong>{source.publisher}</strong>
                 </p>
@@ -147,6 +156,7 @@ export function DetailPanel({ incident, onClose }: Props) {
                   Supports:{" "}
                   {source.supports.map((field) => SUPPORT_LABELS[field] ?? field).join(", ")}
                 </p>
+                </div>
               </li>
             ))}
           </ol>

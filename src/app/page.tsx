@@ -1,10 +1,7 @@
-import { Suspense } from "react";
-import { GlobeExperience, GlobeFallback } from "@/components/GlobeExperience";
+import { GlobeExperience } from "@/components/GlobeExperience";
+import { readSnapshot } from "@/lib/snapshot-data";
 
 export default function HomePage() {
-  return (
-    <Suspense fallback={<GlobeFallback />}>
-      <GlobeExperience />
-    </Suspense>
-  );
+  const incidents = readSnapshot().features;
+  return <GlobeExperience initialIncidents={incidents} />;
 }

@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { formatIncidentDate } from "@/lib/format";
 import { causeLabel, incidentTypeLabel } from "@/lib/labels";
@@ -18,27 +20,34 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ id:
   const meta = incident
     ? `${incidentTypeLabel(incident.properties.incident_type)} · ${formatIncidentDate(incident.properties.incident_date, incident.properties.date_precision)} · ${causeLabel(incident.properties.cause, incident.properties.incident_type)}`
     : "Source-backed church damage record";
+  const logo = readFileSync(join(process.cwd(), "public", "brand", "logo.png"));
+  const src = `data:image/png;base64,${logo.toString("base64")}`;
 
   return new ImageResponse(
-    <div
-      style={{
-        width: "100%",
-        height: "100%",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "space-between",
-        background: "#f6f4ef",
-        color: "#1c1917",
-        padding: 64,
-      }}
-    >
-      <div style={{ fontSize: 28, letterSpacing: 1 }}>ChurchFireTracker</div>
-      <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-        <div style={{ fontSize: 64, lineHeight: 1.1 }}>{title}</div>
-        <div style={{ fontSize: 28, color: "#57534e" }}>{meta}</div>
+    (
+      <div
+        style={{
+          width: "100%",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          background: "#07080A",
+          color: "#F5F6F8",
+          padding: 64,
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+          <img src={src} width={72} height={72} alt="" />
+          <div style={{ fontSize: 28 }}>ChurchFireTracker</div>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+          <div style={{ fontSize: 60, lineHeight: 1.05 }}>{title}</div>
+          <div style={{ fontSize: 28, color: "#B7BDC7" }}>{meta}</div>
+        </div>
+        <div style={{ fontSize: 22, color: "#FFB21A" }}>Source-backed record since 2000</div>
       </div>
-      <div style={{ fontSize: 22, color: "#1f4e79" }}>A source-backed record since 2000</div>
-    </div>,
+    ),
     size,
   );
 }

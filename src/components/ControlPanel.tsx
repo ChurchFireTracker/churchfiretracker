@@ -44,9 +44,9 @@ export function ControlPanel({ open, filters, countries, onClose, onChange }: Pr
       </div>
       <div className="control-grid">
         <div className="field">
-          <label htmlFor="search">Search church or location</label>
+          <label htmlFor="filter-search">Search church or location</label>
           <input
-            id="search"
+            id="filter-search"
             type="search"
             value={filters.query}
             onChange={(event) => update("query", event.target.value)}

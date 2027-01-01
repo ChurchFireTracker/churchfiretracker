@@ -10,23 +10,35 @@ type Props = {
   incidents: IncidentFeature[];
   selectedId: string | null;
   onSelect: (id: string | null) => void;
+  onHover: (label: string | null, point?: { x: number; y: number }) => void;
+  onReady: () => void;
 };
 
 function prefersReducedMotion(): boolean {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
+function isRecent(date: string): boolean {
+  const then = Date.parse(`${date}T00:00:00Z`);
+  if (Number.isNaN(then)) return false;
+  return Date.now() - then < 1000 * 60 * 60 * 24 * 180;
+}
+
+export function CesiumGlobe({ incidents, selectedId, onSelect, onHover, onReady }: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const viewerRef = useRef<InstanceType<CesiumModule["Viewer"]> | null>(null);
   const cesiumRef = useRef<CesiumModule | null>(null);
   const sourceRef = useRef<InstanceType<CesiumModule["CustomDataSource"]> | null>(null);
   const onSelectRef = useRef(onSelect);
+  const onHoverRef = useRef(onHover);
+  const onReadyRef = useRef(onReady);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
     onSelectRef.current = onSelect;
-  }, [onSelect]);
+    onHoverRef.current = onHover;
+    onReadyRef.current = onReady;
+  }, [onSelect, onHover, onReady]);
 
   useEffect(() => {
     let cancelled = false;
@@ -62,6 +74,7 @@ export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
       });
 
       viewer.scene.globe.enableLighting = false;
+      viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#07080A");
       viewer.cesiumWidget.creditContainer.setAttribute("aria-hidden", "true");
       viewer.camera.setView({
         destination: Cesium.Cartesian3.fromDegrees(-20, 18, 16_000_000),
@@ -105,11 +118,9 @@ export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
               .filter((value): value is NonNullable<typeof value> => Boolean(value));
             if (positions.length > 0) {
               const sphere = Cesium.BoundingSphere.fromPoints(positions);
-              if (prefersReducedMotion()) {
-                viewer.camera.flyToBoundingSphere(sphere, { duration: 0 });
-              } else {
-                viewer.camera.flyToBoundingSphere(sphere, { duration: 0.8 });
-              }
+              viewer.camera.flyToBoundingSphere(sphere, {
+                duration: prefersReducedMotion() ? 0 : 0.8,
+              });
             }
             return;
           }
@@ -119,10 +130,22 @@ export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
         }
       }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
 
+      handler.setInputAction((movement: { endPosition: InstanceType<CesiumModule["Cartesian2"]> }) => {
+        const picked = viewer.scene.pick(movement.endPosition);
+        const id = picked?.id;
+        if (id instanceof Cesium.Entity && typeof id.name === "string") {
+          onHoverRef.current(id.name, { x: movement.endPosition.x, y: movement.endPosition.y });
+          return;
+        }
+        onHoverRef.current(null);
+      }, Cesium.ScreenSpaceEventType.MOUSE_MOVE);
+
       viewerRef.current = viewer;
       cesiumRef.current = Cesium;
       sourceRef.current = dataSource;
       setReady(true);
+      onReadyRef.current();
+      viewer.resize();
       viewer.scene.requestRender();
     }
 
@@ -150,19 +173,49 @@ export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
         id: incident.id,
         name: incident.properties.church_name,
         position: Cesium.Cartesian3.fromDegrees(lon, lat),
-        properties: {
-          cause: incident.properties.cause,
-        },
         billboard: {
-          image: markerDataUrl(incident.properties.cause, incident.properties.location_precision),
+          image: markerDataUrl(
+            incident.properties.incident_type,
+            incident.properties.location_precision,
+            incident.properties.severity,
+          ),
           verticalOrigin: Cesium.VerticalOrigin.CENTER,
           disableDepthTestDistance: Number.POSITIVE_INFINITY,
-          scale: incident.id === selectedId ? 1.2 : 1,
+          scale: incident.id === selectedId ? 1.18 : 1,
         },
       });
     }
     viewer.scene.requestRender();
   }, [incidents, selectedId, ready]);
+
+  useEffect(() => {
+    if (!ready || prefersReducedMotion()) return;
+    const recent = incidents.filter((incident) => isRecent(incident.properties.incident_date));
+    if (recent.length === 0) return;
+    let frame = 0;
+    let pulse = 0;
+    const tick = () => {
+      pulse = (pulse + 0.04) % 1;
+      const dataSource = sourceRef.current;
+      const viewer = viewerRef.current;
+      if (dataSource && viewer) {
+        for (const incident of recent) {
+          const entity = dataSource.entities.getById(incident.id);
+          if (!entity?.billboard) continue;
+          entity.billboard.image = markerDataUrl(
+            incident.properties.incident_type,
+            incident.properties.location_precision,
+            incident.properties.severity,
+            pulse,
+          ) as never;
+        }
+        viewer.scene.requestRender();
+      }
+      frame = window.setTimeout(tick, 180);
+    };
+    frame = window.setTimeout(tick, 180);
+    return () => window.clearTimeout(frame);
+  }, [incidents, ready]);
 
   useEffect(() => {
     const Cesium = cesiumRef.current;

@@ -16,6 +16,7 @@ import { CitedFact } from "./CitedFact";
 import { EvidenceBadge } from "./EvidenceBadge";
 import { CiteThisRecord } from "./CiteThisRecord";
 import { correctionUrl } from "@/lib/evidence";
+import { SourceFavicon } from "./SourceFavicon";
 
 export function IncidentArticle({
   incident,
@@ -58,9 +59,15 @@ export function IncidentArticle({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <p className="type-label">{incidentTypeLabel(props.incident_type)}</p>
+      <p className="detail-kicker">{formatIncidentDate(props.incident_date, props.date_precision)}</p>
       <h1>{props.church_name}</h1>
       <p>{location}</p>
+      <p>
+        <span className="type-label">{incidentTypeLabel(props.incident_type)}</span>
+        <span className={`severity-badge severity-${props.severity}`}>
+          {SEVERITY_LABELS[props.severity]}
+        </span>
+      </p>
       <p className="muted">{LOCATION_PRECISION_LABELS[props.location_precision]}</p>
       <p>
         <a href={`/?incident=${props.id}`}>View on the globe</a>
@@ -127,6 +134,8 @@ export function IncidentArticle({
         <ol>
           {props.sources.map((source) => (
             <li key={source.id} className="source-card">
+              <SourceFavicon url={source.url} publisher={source.publisher} />
+              <div>
               <p>
                 <strong>{source.publisher}</strong>
               </p>
@@ -146,6 +155,7 @@ export function IncidentArticle({
                 Supports:{" "}
                 {source.supports.map((field) => SUPPORT_LABELS[field] ?? field).join(", ")}
               </p>
+              </div>
             </li>
           ))}
         </ol>

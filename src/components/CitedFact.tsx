@@ -19,7 +19,7 @@ export function CitedFact({ label, value, field, sources }: Props) {
       <dd>
         {value}
         {supporting.length === 0 ? (
-          <span className="muted"> Not stated in sources</span>
+          <span className="muted citation-gap">Not stated in sources</span>
         ) : (
           supporting.map((source, index) => (
             <details key={source.id} className="cite-marker">
