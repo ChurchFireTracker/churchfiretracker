@@ -1,0 +1,38 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident_count": 15,
+  "by_year": {
+    "2015": 1,
+    "2019": 2,
+    "2020": 3,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 3
+  },
+  "by_country": {
+    "IL": 1,
+    "US": 4,
+    "FR": 2,
+    "CA": 1,
+    "EG": 1,
+    "DE": 1,
+    "CL": 1,
+    "GB": 1,
+    "AU": 1,
+    "BR": 1,
+    "NZ": 1
+  },
+  "by_type": {
+    "fire": 15
+  },
+  "by_cause": {
+    "confirmed_criminal": 6,
+    "undetermined": 2,
+    "accidental": 5,
+    "suspected_criminal": 2
+  }
+}

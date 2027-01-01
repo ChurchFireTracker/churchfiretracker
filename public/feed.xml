@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>St Paul's Presbyterian Church (2026-10-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_012/"/>
+    <id>https://churchfiretracker.com/incident/inc_012/</id>
+    <updated>2026-11-03T00:00:00Z</updated>
+    <summary>A fire broke out at about 1 a.m. at St Paul's Presbyterian Church on Tennyson Street, Napier. The interior was largely burned out and the main sanctuary was later slated for demolition, while the church offices were untouched.</summary>
+  </entry>
+  <entry>
+    <title>Igreja Matriz São José (2026-10-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_009/"/>
+    <id>https://churchfiretracker.com/incident/inc_009/</id>
+    <updated>2026-11-12T00:00:00Z</updated>
+    <summary>A fire started at about 10:22 a.m. at the Igreja Matriz São José in Treze de Maio, minutes after a Mass. The church was completely destroyed.</summary>
+  </entry>
+  <entry>
+    <title>St Kilian's Church (2026-07-31)</title>
+    <link href="https://churchfiretracker.com/incident/inc_015/"/>
+    <id>https://churchfiretracker.com/incident/inc_015/</id>
+    <updated>2026-08-19T00:00:00Z</updated>
+    <summary>A fire broke out just before 6 a.m. at the rear of St Kilian's Church in Bendigo. Firefighters held the fire to the back of the church; the sacristy was destroyed, while the main body of the church, the altar, tabernacle and organ were not damaged.</summary>
+  </entry>
+  <entry>
+    <title>St John the Baptist Church (2025-10-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_011/"/>
+    <id>https://churchfiretracker.com/incident/inc_011/</id>
+    <updated>2025-10-04T00:00:00Z</updated>
+    <summary>A fire engulfed St John the Baptist Church in Harleston. Firefighters saved much of the structure and the roof remained intact, but the building suffered significant internal damage.</summary>
+  </entry>
+  <entry>
+    <title>Iglesia San Antonio de Padua (2024-10-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_008/"/>
+    <id>https://churchfiretracker.com/incident/inc_008/</id>
+    <updated>2024-11-08T00:00:00Z</updated>
+    <summary>A fire on October 11, 2024 destroyed almost all of the historic Franciscan church of San Antonio de Padua in Iquique. Firefighters traced the origin to an electrical fault on the second floor above the altar dome.</summary>
+  </entry>
+  <entry>
+    <title>First Baptist Church of Dallas (historic sanctuary) (2024-07-19)</title>
+    <link href="https://churchfiretracker.com/incident/inc_006/"/>
+    <id>https://churchfiretracker.com/incident/inc_006/</id>
+    <updated>2024-11-13T00:00:00Z</updated>
+    <summary>A four-alarm fire broke out on a Friday evening in the historic sanctuary of First Baptist Dallas. The interior was gutted, while the church worked to save the exterior walls.</summary>
+  </entry>
+  <entry>
+    <title>Stadtkirche Großröhrsdorf (Evangelische Kirche Großröhrsdorf) (2023-08-04)</title>
+    <link href="https://churchfiretracker.com/incident/inc_010/"/>
+    <id>https://churchfiretracker.com/incident/inc_010/</id>
+    <updated>2024-10-17T00:00:00Z</updated>
+    <summary>In the early morning, a side room of the Stadtkirche in Großröhrsdorf was set on fire. The fire spread to the roof structure and the interior, which burned out down to the walls, and the top of the church tower collapsed.</summary>
+  </entry>
+  <entry>
+    <title>Abu Sefein Church (2022-08-14)</title>
+    <link href="https://churchfiretracker.com/incident/inc_007/"/>
+    <id>https://churchfiretracker.com/incident/inc_007/</id>
+    <updated>2022-08-18T00:00:00Z</updated>
+    <summary>A fire broke out on a Sunday morning at the Abu Sefein church in Imbaba, Giza, during a service. 41 people were killed, and the building was later assigned to the Armed Forces Engineering Authority for restoration.</summary>
+  </entry>
+  <entry>
+    <title>St. George Coptic Orthodox Church (2021-07-19)</title>
+    <link href="https://churchfiretracker.com/incident/inc_013/"/>
+    <id>https://churchfiretracker.com/incident/inc_013/</id>
+    <updated>2022-04-08T00:00:00Z</updated>
+    <summary>An early-morning fire destroyed the St. George Coptic Orthodox Church in Surrey's Whalley neighbourhood, leaving charred pieces of walls. Five days earlier, the church door had been damaged in an attempted arson.</summary>
+  </entry>
+  <entry>
+    <title>Middle Collegiate Church (2020-12-05)</title>
+    <link href="https://churchfiretracker.com/incident/inc_004/"/>
+    <id>https://churchfiretracker.com/incident/inc_004/</id>
+    <updated>2023-11-20T00:00:00Z</updated>
+    <summary>A six-alarm fire that began before 5 a.m. in a vacant building on East 7th Street spread to Middle Collegiate Church. The church was gutted, leaving its stone exterior and bell.</summary>
+  </entry>
+  <entry>
+    <title>Cathédrale Saint-Pierre-et-Saint-Paul de Nantes (Nantes Cathedral) (2020-07-18)</title>
+    <link href="https://churchfiretracker.com/incident/inc_002/"/>
+    <id>https://churchfiretracker.com/incident/inc_002/</id>
+    <updated>2023-03-30T00:00:00Z</updated>
+    <summary>An early-morning fire broke out in three places inside Nantes Cathedral. Firefighters saved the main structure, but the main organ, dating from 1621, was destroyed, along with paintings and stained glass.</summary>
+  </entry>
+  <entry>
+    <title>Mission San Gabriel Arcángel (2020-07-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_005/"/>
+    <id>https://churchfiretracker.com/incident/inc_005/</id>
+    <updated>2026-02-13T00:00:00Z</updated>
+    <summary>A four-alarm fire reported at 4:24 a.m. caused extensive damage to the historic San Gabriel Mission church, spreading to the roof and along the building. Crews stopped the fire before it reached the altar, museum and rectory.</summary>
+  </entry>
+  <entry>
+    <title>Notre-Dame de Paris (2019-04-15)</title>
+    <link href="https://churchfiretracker.com/incident/inc_001/"/>
+    <id>https://churchfiretracker.com/incident/inc_001/</id>
+    <updated>2024-11-09T00:00:00Z</updated>
+    <summary>A fire broke out at Notre-Dame de Paris while the cathedral was undergoing restoration. The cathedral lost its spire and roof, along with its clock and part of its stone vault.</summary>
+  </entry>
+  <entry>
+    <title>St. Mary Baptist Church (2019-03-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_003/"/>
+    <id>https://churchfiretracker.com/incident/inc_003/</id>
+    <updated>2020-11-02T00:00:00Z</updated>
+    <summary>St. Mary Baptist Church in Port Barre was set on fire, the first of three Baptist churches in St. Landry Parish burned over a 10-day period. The church building was completely destroyed.</summary>
+  </entry>
+  <entry>
+    <title>Church of the Multiplication of the Loaves and Fishes (2015-06-18)</title>
+    <link href="https://churchfiretracker.com/incident/inc_014/"/>
+    <id>https://churchfiretracker.com/incident/inc_014/</id>
+    <updated>2017-12-12T00:00:00Z</updated>
+    <summary>Fires were set early in the morning in the monastery section of the Church of the Multiplication at Tabgha. Much of the monastery's interior was consumed and its roof destroyed, while the part of the church housing the stone associated with the loaves and fishes was not damaged.</summary>
+  </entry>
+</feed>

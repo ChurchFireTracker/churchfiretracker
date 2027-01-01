@@ -7,7 +7,7 @@ const collection = JSON.parse(
   readFileSync(join(root, "public", "data", "incidents.geojson"), "utf8"),
 );
 const base = "https://churchfiretracker.com";
-const paths = ["/", "/stats/", "/methodology/", "/about/", "/data/"];
+const paths = ["/", "/stats/", "/methodology/", "/about/", "/data/", "/feed.xml"];
 
 for (const feature of collection.features ?? []) {
   paths.push(`/incident/${feature.id}/`);

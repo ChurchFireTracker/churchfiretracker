@@ -581,3 +581,36 @@ th button {
     opacity: 1;
   }
 }
+
+.cite-marker {
+  display: inline-block;
+  margin-left: 0.2rem;
+}
+
+.meta-list dd .muted {
+  margin-left: 0.35rem;
+}
+
+.cite-marker summary {
+  display: inline;
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.75rem;
+  vertical-align: super;
+}
+
+.cite-card,
+.cite-format pre {
+  margin-top: 0.4rem;
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  white-space: pre-wrap;
+}
+
+.evidence-badge {
+  margin: 1rem 0;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}

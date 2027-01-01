@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { IncidentArticle } from "@/components/IncidentArticle";
 import { formatIncidentDate } from "@/lib/format";
+import { lastChangeDate } from "@/lib/change-log";
 import { readSnapshot, snapshotIncident } from "@/lib/snapshot-data";
 
 type Props = {
@@ -35,7 +36,7 @@ export default async function IncidentPage({ params }: Props) {
   if (!incident) notFound();
   return (
     <main id="main" className="page">
-      <IncidentArticle incident={incident} />
+      <IncidentArticle incident={incident} updated={lastChangeDate(incident.id)} />
     </main>
   );
 }

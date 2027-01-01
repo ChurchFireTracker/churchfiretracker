@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in GB</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2025-10-04T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>St John the Baptist Church (2025-10-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_011/"/>
+    <id>https://churchfiretracker.com/incident/inc_011/</id>
+    <updated>2025-10-04T00:00:00Z</updated>
+    <summary>A fire engulfed St John the Baptist Church in Harleston. Firefighters saved much of the structure and the roof remained intact, but the building suffered significant internal damage.</summary>
+  </entry>
+</feed>

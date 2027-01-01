@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in NZ</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>St Paul's Presbyterian Church (2026-10-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_012/"/>
+    <id>https://churchfiretracker.com/incident/inc_012/</id>
+    <updated>2026-11-03T00:00:00Z</updated>
+    <summary>A fire broke out at about 1 a.m. at St Paul's Presbyterian Church on Tennyson Street, Napier. The interior was largely burned out and the main sanctuary was later slated for demolition, while the church offices were untouched.</summary>
+  </entry>
+</feed>

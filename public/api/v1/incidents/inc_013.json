@@ -1,0 +1,79 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_013",
+    "church_id": "ch_013",
+    "church_name": "St. George Coptic Orthodox Church",
+    "denomination": "Coptic Orthodox",
+    "country_iso2": "CA",
+    "region": "British Columbia",
+    "city": "Surrey",
+    "location_precision": "exact",
+    "incident_date": "2021-07-19",
+    "date_precision": "day",
+    "incident_type": "fire",
+    "description": "An early-morning fire destroyed the St. George Coptic Orthodox Church in Surrey's Whalley neighbourhood, leaving charred pieces of walls. Five days earlier, the church door had been damaged in an attempted arson.",
+    "cause": "confirmed_criminal",
+    "severity": "total_loss",
+    "outcome": "convicted",
+    "outcome_as_of": "2022-04-08",
+    "data_notes": "Cause: confirmed_criminal because the woman responsible pleaded guilty to arson and was sentenced. Kathleen Panek was sentenced on April 8, 2022 to four years in prison. A September 2024 CBC report says she was sentenced to nearly five years; the contemporaneous court report of a four-year sentence is used, and the discrepancy is noted. One CBC article refers to an October 2021 fire in its text while its photo caption and other reports give July 19, 2021, which is used. Severity: total_loss because the church burned to the ground.",
+    "last_verified_at": null,
+    "year_built": null,
+    "year_built_note": null,
+    "history_note": null,
+    "history_source_id": null,
+    "sources": [
+      {
+        "id": "src_026",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.6108048",
+        "archive_url": "https://web.archive.org/web/20261027042023/https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.6108048",
+        "publisher": "CBC News",
+        "title": "Woman charged with arson after fire destroyed Surrey church",
+        "published_at": null,
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ]
+      },
+      {
+        "id": "src_027",
+        "url": "https://theprogress.com/2022/04/08/surrey-church-arsonist-sentenced-to-four-years-in-prison/",
+        "archive_url": null,
+        "publisher": "Chilliwack Progress (Surrey Now-Leader)",
+        "title": "Surrey church arsonist sentenced to four years in prison",
+        "published_at": "2022-04-08",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome",
+          "description",
+          "date"
+        ]
+      },
+      {
+        "id": "src_028",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.7316951",
+        "archive_url": "https://web.archive.org/web/20260909164005/https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.7316951",
+        "publisher": "CBC News",
+        "title": "B.C. community aims to rebuild torched Coptic Orthodox church",
+        "published_at": "2024-09-08",
+        "source_type": "news",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome",
+          "history"
+        ]
+      }
+    ],
+    "longitude": -122.836671,
+    "latitude": 49.199649
+  }
+}

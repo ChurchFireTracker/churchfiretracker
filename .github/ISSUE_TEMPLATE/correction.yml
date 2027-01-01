@@ -1,0 +1,42 @@
+name: Correction
+description: Report an error in a published incident. A source URL is required.
+title: "Correction: "
+labels: [data]
+body:
+  - type: input
+    id: incident_id
+    attributes:
+      label: Incident ID
+      description: The published incident ID, for example inc_001.
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Field
+      options:
+        - date
+        - location
+        - type
+        - cause
+        - severity
+        - outcome
+        - description
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_change
+    attributes:
+      label: Proposed change
+      description: What should the published record say?
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL
+      description: A source that supports the correction.
+      placeholder: https://
+    validations:
+      required: true

@@ -14,6 +14,9 @@ import {
 import { hasHistory } from "@/lib/validate";
 import type { IncidentFeature } from "@/lib/types";
 import { SourceStrength } from "./SourceStrength";
+import { CitedFact } from "./CitedFact";
+import { EvidenceBadge } from "./EvidenceBadge";
+import { correctionUrl } from "@/lib/evidence";
 
 type Props = {
   incident: IncidentFeature;
@@ -48,34 +51,44 @@ export function DetailPanel({ incident, onClose }: Props) {
         </p>
       ) : null}
 
+      <EvidenceBadge sources={props.sources} outcomeAsOf={props.outcome_as_of} />
+
       <dl className="meta-list">
-        <div>
-          <dt>Incident type</dt>
-          <dd>{incidentTypeLabel(props.incident_type)}</dd>
-        </div>
-        <div>
-          <dt>Incident date</dt>
-          <dd>
-            {formatIncidentDate(props.incident_date, props.date_precision)}
-            {props.date_precision !== "day" ? ` (${props.date_precision} precision)` : ""}
-          </dd>
-        </div>
-        <div>
-          <dt>Cause</dt>
-          <dd>{causeLabel(props.cause, props.incident_type)}</dd>
-        </div>
-        <div>
-          <dt>Severity</dt>
-          <dd>{SEVERITY_LABELS[props.severity]}</dd>
-        </div>
-        <div>
-          <dt>Investigation outcome</dt>
-          <dd>
-            {OUTCOME_LABELS[props.outcome]}
-            {asOf ? ` as of ${asOf}` : ""}
-          </dd>
-        </div>
+        <CitedFact
+          label="Incident type"
+          value={incidentTypeLabel(props.incident_type)}
+          field="type"
+          sources={props.sources}
+        />
+        <CitedFact label="Location" value={location} field="location" sources={props.sources} />
+        <CitedFact
+          label="Incident date"
+          value={`${formatIncidentDate(props.incident_date, props.date_precision)}${props.date_precision !== "day" ? ` (${props.date_precision} precision)` : ""}`}
+          field="date"
+          sources={props.sources}
+        />
+        <CitedFact
+          label="Cause"
+          value={causeLabel(props.cause, props.incident_type)}
+          field="cause"
+          sources={props.sources}
+        />
+        <CitedFact
+          label="Severity"
+          value={SEVERITY_LABELS[props.severity]}
+          field="severity"
+          sources={props.sources}
+        />
+        <CitedFact
+          label="Investigation outcome"
+          value={`${OUTCOME_LABELS[props.outcome]}${asOf ? ` as of ${asOf}` : ""}`}
+          field="outcome"
+          sources={props.sources}
+        />
       </dl>
+      <p>
+        <a href={correctionUrl(props.id)}>Suggest a correction</a>
+      </p>
 
       <section>
         <h3>Description</h3>

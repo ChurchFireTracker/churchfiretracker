@@ -10,6 +10,8 @@ import {
   type CountRow,
 } from "@/lib/stats";
 import type { IncidentFeature } from "@/lib/types";
+import { countryName } from "@/lib/countries";
+import { EVIDENCE_LABELS, highestTier } from "@/lib/evidence";
 
 function downloadCsv(incidents: IncidentFeature[]) {
   const header = [
@@ -139,6 +141,56 @@ export function StatsView() {
       <ChartBlock title="Incidents by type" rows={types} />
       <ChartBlock title="Incidents by cause" rows={causes} />
       <ChartBlock title="Incidents by country" rows={countries} />
+      <CoverageTable incidents={incidents} />
     </main>
+  );
+}
+
+function CoverageTable({ incidents }: { incidents: IncidentFeature[] }) {
+  const rows = countsByCountry(incidents).map((country) => {
+    const subset = incidents.filter((incident) => incident.properties.country_iso2 === country.key);
+    const tiers = { court: 0, investigators: 0, official: 0, news: 0, none: 0 };
+    for (const incident of subset) {
+      tiers[highestTier(incident.properties.sources)] += 1;
+    }
+    return { ...country, tiers };
+  });
+
+  return (
+    <section className="chart-block">
+      <h2>Coverage by country</h2>
+      <p>
+        This dataset reflects available reporting. It is not a census of every church fire or
+        criminal attack.
+      </p>
+      <table>
+        <caption>Incident count and highest source tier by country</caption>
+        <thead>
+          <tr>
+            <th scope="col">Country</th>
+            <th scope="col">Incidents</th>
+            <th scope="col">Court record</th>
+            <th scope="col">Investigators</th>
+            <th scope="col">Official statement</th>
+            <th scope="col">News only</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={row.key}>
+              <td>{countryName(row.key)}</td>
+              <td>{row.count}</td>
+              <td>{row.tiers.court}</td>
+              <td>{row.tiers.investigators}</td>
+              <td>{row.tiers.official}</td>
+              <td>{row.tiers.news}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="muted">
+        {EVIDENCE_LABELS.news} means the highest linked source is a news report.
+      </p>
+    </section>
   );
 }

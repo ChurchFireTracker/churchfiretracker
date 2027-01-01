@@ -29,6 +29,11 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "ChurchFireTracker",
   },
+  alternates: {
+    types: {
+      "application/atom+xml": "/feed.xml",
+    },
+  },
 };
 
 const themeScript = `

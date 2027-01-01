@@ -102,6 +102,14 @@ export default function MethodologyPage() {
         outcome, the outcome is recorded as unknown.
       </p>
 
+      <h2 id="evidence">Evidence tiers</h2>
+      <p>
+        Each incident shows the highest tier among its linked sources: court record, then
+        investigators, then official statement, then news only. Field markers show which sources
+        support a specific fact. A fact with no supporting source is labelled as not stated in
+        sources.
+      </p>
+
       <h2>Source hierarchy</h2>
       <p>When sources conflict, the following order is used:</p>
       <ol>

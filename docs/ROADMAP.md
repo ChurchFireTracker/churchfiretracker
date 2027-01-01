@@ -9,6 +9,16 @@ These items were considered for the design pass and deferred so the foundation c
 - Command palette on Cmd/Ctrl-K for jumping to churches, places, and countries.
 - Cluster markers drawn as donut rings that show the cause mix inside each cluster.
 
+## Shipped
+
+- Field-level source markers on the detail panel and incident pages.
+- Evidence tier badge with source count and outcome-as-of date.
+- Cite-this-record formats and permalink on incident pages.
+- Static open data API under `/api/v1/`.
+- Atom feeds for all incidents and for each country in the dataset.
+- Prefilled correction and data-report issue forms.
+- Coverage table by country and source tier on the stats page.
+
 ## Current foundation
 
 - Design tokens, Newsreader and Source Sans 3, and light and dark themes.

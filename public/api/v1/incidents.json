@@ -1,0 +1,946 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incidents": [
+    {
+      "id": "inc_014",
+      "church_id": "ch_014",
+      "church_name": "Church of the Multiplication of the Loaves and Fishes",
+      "denomination": "Roman Catholic",
+      "country_iso2": "IL",
+      "region": "Northern District",
+      "city": "Tabgha",
+      "location_precision": "exact",
+      "incident_date": "2015-06-18",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "Fires were set early in the morning in the monastery section of the Church of the Multiplication at Tabgha. Much of the monastery's interior was consumed and its roof destroyed, while the part of the church housing the stone associated with the loaves and fishes was not damaged.",
+      "cause": "confirmed_criminal",
+      "severity": "major_damage",
+      "outcome": "convicted",
+      "outcome_as_of": "2017-12-12",
+      "data_notes": "Cause: confirmed_criminal because a court convicted a man of setting fire to the church. Yinon Reuveni was found guilty and sentenced on December 12, 2017 to four years in prison. Police initially said the fire was arson. A report says another person was acquitted in the case; that could not be re-checked against a loading source here. Severity: major_damage because the damage was concentrated in the monastery section and the main church area was not damaged. Outcome date is the sentencing report.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_029",
+          "url": "https://www.cnn.com/2015/06/18/middleeast/israel-galilee-christian-church-fire",
+          "archive_url": "https://web.archive.org/web/20261130101741/https://www.cnn.com/2015/06/18/middleeast/israel-galilee-christian-church-fire/",
+          "publisher": "CNN",
+          "title": "Fire at 'Loaves and Fishes' church was arson, Israeli police say",
+          "published_at": "2015-06-18",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "severity",
+            "date",
+            "location",
+            "history"
+          ]
+        },
+        {
+          "id": "src_030",
+          "url": "https://www.timesofisrael.com/galilee-loaves-church-arsonist-sentenced-to-4-years/",
+          "archive_url": "https://web.archive.org/web/20250124043740/https://www.timesofisrael.com/galilee-loaves-church-arsonist-sentenced-to-4-years/",
+          "publisher": "The Times of Israel",
+          "title": "Galilee 'Loaves' church arsonist sentenced to 4 years",
+          "published_at": "2017-12-12",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause",
+            "outcome",
+            "severity"
+          ]
+        }
+      ],
+      "longitude": 35.548611,
+      "latitude": 32.873333
+    },
+    {
+      "id": "inc_003",
+      "church_id": "ch_003",
+      "church_name": "St. Mary Baptist Church",
+      "denomination": "Baptist",
+      "country_iso2": "US",
+      "region": "Louisiana",
+      "city": "Port Barre",
+      "location_precision": "city",
+      "incident_date": "2019-03-26",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "St. Mary Baptist Church in Port Barre was set on fire, the first of three Baptist churches in St. Landry Parish burned over a 10-day period. The church building was completely destroyed.",
+      "cause": "confirmed_criminal",
+      "severity": "total_loss",
+      "outcome": "convicted",
+      "outcome_as_of": "2020-11-02",
+      "data_notes": "Cause: confirmed_criminal based on a guilty plea in federal court. Holden Matthews pleaded guilty on February 10, 2020 to intentionally setting fire to this church and two others, and was sentenced on November 2, 2020 to 25 years in prison. The other two churches, Greater Union Baptist Church (April 2, 2019) and Mount Pleasant Baptist Church (April 4, 2019), are not included in this seed set. Location: no confirmed coordinates for the church building were found, so the Wikidata coordinates of Port Barre are used with city precision.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_004",
+          "url": "https://www.justice.gov/archives/opa/pr/louisiana-man-pleads-guilty-burning-three-baptist-churches-st-landry-parish",
+          "archive_url": "https://web.archive.org/web/20260818110549/https://www.justice.gov/archives/opa/pr/louisiana-man-pleads-guilty-burning-three-baptist-churches-st-landry-parish",
+          "publisher": "U.S. Department of Justice",
+          "title": "Louisiana Man Pleads Guilty to Burning Three Baptist Churches in St. Landry Parish",
+          "published_at": "2020-02-10",
+          "source_type": "official_statement",
+          "language": "en",
+          "supports": [
+            "description",
+            "cause",
+            "severity",
+            "date",
+            "location",
+            "history"
+          ]
+        },
+        {
+          "id": "src_005",
+          "url": "https://apnews.com/article/holden-matthews-25-years-sentence-4c25b60217cdeacb289290c7fe626089",
+          "archive_url": "https://web.archive.org/web/20241119065747/https://apnews.com/article/holden-matthews-25-years-sentence-4c25b60217cdeacb289290c7fe626089",
+          "publisher": "Associated Press",
+          "title": "Louisiana man gets 25 years for torching 3 Black churches",
+          "published_at": "2020-11-02",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "outcome",
+            "cause"
+          ]
+        }
+      ],
+      "longitude": -91.95401,
+      "latitude": 30.5602
+    },
+    {
+      "id": "inc_001",
+      "church_id": "ch_001",
+      "church_name": "Notre-Dame de Paris",
+      "denomination": "Roman Catholic",
+      "country_iso2": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "location_precision": "exact",
+      "incident_date": "2019-04-15",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A fire broke out at Notre-Dame de Paris while the cathedral was undergoing restoration. The cathedral lost its spire and roof, along with its clock and part of its stone vault.",
+      "cause": "undetermined",
+      "severity": "major_damage",
+      "outcome": "unknown",
+      "outcome_as_of": "2024-11-09",
+      "data_notes": "Cause: as of November 2024 the judicial investigation had not established a precise cause. Prosecutors said the evidence increasingly pointed to an accident, with an electrical fault or a cigarette among the hypotheses considered, but no definitive cause had been identified, so the cause is recorded as undetermined. Severity: major_damage rather than total_loss because the main structure survived and the cathedral was later restored and reopened. Outcome: prosecutors confirmed in November 2024 that no charges had been filed; because no charges were reported rather than a formal decision not to charge, the outcome is recorded as unknown. Coordinates from Wikipedia/Wikidata.",
+      "last_verified_at": null,
+      "year_built": 1163,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_001",
+          "url": "https://www.thelocal.fr/20241109/no-culprit-found-five-years-on-from-notre-dame-fire",
+          "archive_url": "https://web.archive.org/web/20241111082657/https://www.thelocal.fr/20241109/no-culprit-found-five-years-on-from-notre-dame-fire",
+          "publisher": "The Local France",
+          "title": "No culprit found five years on from Notre Dame fire",
+          "published_at": "2024-11-09",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "cause",
+            "severity",
+            "outcome",
+            "date"
+          ]
+        }
+      ],
+      "longitude": 2.35,
+      "latitude": 48.853056
+    },
+    {
+      "id": "inc_005",
+      "church_id": "ch_005",
+      "church_name": "Mission San Gabriel Arcángel",
+      "denomination": "Roman Catholic",
+      "country_iso2": "US",
+      "region": "California",
+      "city": "San Gabriel",
+      "location_precision": "exact",
+      "incident_date": "2020-07-11",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A four-alarm fire reported at 4:24 a.m. caused extensive damage to the historic San Gabriel Mission church, spreading to the roof and along the building. Crews stopped the fire before it reached the altar, museum and rectory.",
+      "cause": "confirmed_criminal",
+      "severity": "major_damage",
+      "outcome": "convicted",
+      "outcome_as_of": "2026-02-13",
+      "data_notes": "Cause: confirmed_criminal because the defendant pleaded no contest to arson of a structure. He was charged in May 2021; a judge later dismissed the case and prosecutors planned to refile. He pleaded no contest in August 2025 and was sentenced on February 13, 2026 to 10 years in state prison. Severity: major_damage because the roof was destroyed and there was substantial damage, but parts of the church, including the altar area, survived.",
+      "last_verified_at": null,
+      "year_built": 1771,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_008",
+          "url": "https://apnews.com/article/california-fires-religion-2b8000f0b463300ee555c89f1a0b8096",
+          "archive_url": "https://web.archive.org/web/20250624091323/https://apnews.com/article/california-fires-religion-2b8000f0b463300ee555c89f1a0b8096",
+          "publisher": "Associated Press",
+          "title": "Man charged with setting fire at historic California mission",
+          "published_at": "2021-05-04",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "date",
+            "location"
+          ]
+        },
+        {
+          "id": "src_009",
+          "url": "https://mynewsla.com/crime/2026/02/13/man-sentenced-in-fire-that-damaged-san-gabriel-mission/",
+          "archive_url": "https://web.archive.org/web/20260214023931/https://mynewsla.com/crime/2026/02/13/man-sentenced-in-fire-that-damaged-san-gabriel-mission/",
+          "publisher": "MyNewsLA.com",
+          "title": "Judge Sentences Man for Fire That Damaged San Gabriel Mission",
+          "published_at": "2026-02-13",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause",
+            "outcome",
+            "severity",
+            "description",
+            "date",
+            "history"
+          ]
+        }
+      ],
+      "longitude": -118.106667,
+      "latitude": 34.096667
+    },
+    {
+      "id": "inc_002",
+      "church_id": "ch_002",
+      "church_name": "Cathédrale Saint-Pierre-et-Saint-Paul de Nantes (Nantes Cathedral)",
+      "denomination": "Roman Catholic",
+      "country_iso2": "FR",
+      "region": "Pays de la Loire",
+      "city": "Nantes",
+      "location_precision": "exact",
+      "incident_date": "2020-07-18",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "An early-morning fire broke out in three places inside Nantes Cathedral. Firefighters saved the main structure, but the main organ, dating from 1621, was destroyed, along with paintings and stained glass.",
+      "cause": "confirmed_criminal",
+      "severity": "major_damage",
+      "outcome": "convicted",
+      "outcome_as_of": "2023-03-30",
+      "data_notes": "Cause: confirmed_criminal because a court convicted the man who admitted setting the fires. He was convicted on March 29, 2023 of destruction and damage to the property of others and sentenced to four years in prison; the court found his discernment had been impaired. Severity: major_damage because the main structure was saved, although the organ and artworks were lost. The defendant was later placed under investigation in a separate case, the killing of a priest; that case is unrelated to this incident's outcome.",
+      "last_verified_at": null,
+      "year_built": 1434,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_002",
+          "url": "https://www.theguardian.com/world/2020/jul/26/nantes-cathedral-fire-volunteer-arrested-and-charged-with-arson",
+          "archive_url": null,
+          "publisher": "The Guardian",
+          "title": "Nantes Cathedral fire: church volunteer confesses to starting blaze",
+          "published_at": "2020-07-26",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "severity",
+            "date",
+            "location",
+            "history"
+          ]
+        },
+        {
+          "id": "src_003",
+          "url": "https://www.rfi.fr/fr/france/20230329-incendie-de-la-cath%C3%A9drale-de-nantes-un-b%C3%A9n%C3%A9vole-rwandais-condamn%C3%A9-%C3%A0-quatre-ans-de-prison-ferme",
+          "archive_url": "https://web.archive.org/web/20230418061830/https://www.rfi.fr/fr/france/20230329-incendie-de-la-cath%C3%A9drale-de-nantes-un-b%C3%A9n%C3%A9vole-rwandais-condamn%C3%A9-%C3%A0-quatre-ans-de-prison-ferme",
+          "publisher": "RFI",
+          "title": "Incendie de la cathédrale de Nantes: un bénévole rwandais condamné à quatre ans de prison ferme",
+          "published_at": "2023-03-30",
+          "source_type": "news",
+          "language": "fr",
+          "supports": [
+            "cause",
+            "outcome",
+            "date"
+          ]
+        }
+      ],
+      "longitude": -1.5508,
+      "latitude": 47.218
+    },
+    {
+      "id": "inc_004",
+      "church_id": "ch_004",
+      "church_name": "Middle Collegiate Church",
+      "denomination": "United Church of Christ",
+      "country_iso2": "US",
+      "region": "New York",
+      "city": "New York City",
+      "location_precision": "exact",
+      "incident_date": "2020-12-05",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A six-alarm fire that began before 5 a.m. in a vacant building on East 7th Street spread to Middle Collegiate Church. The church was gutted, leaving its stone exterior and bell.",
+      "cause": "accidental",
+      "severity": "total_loss",
+      "outcome": "unknown",
+      "outcome_as_of": "2023-11-20",
+      "data_notes": "Cause: accidental because FDNY fire marshals determined the fire was accidental and caused by electrical wiring; they said the investigation was still ongoing at that time. Severity: total_loss because the sanctuary was gutted; the facade survived initially but was later ruled unsafe and demolition of it began in November 2023. One later report gives the fire date as December 7, 2020, but contemporary reports and the church's history give December 5, 2020. Outcome: no arrest or charges are expected for an accidental fire, but no source reviewed states an investigative outcome, so it is recorded as unknown. Address: the church gives 50 East 7th Street, while Wikipedia places it at 112 Second Avenue; the coordinates are Wikipedia's.",
+      "last_verified_at": null,
+      "year_built": 1892,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_006",
+          "url": "https://www.nbcnewyork.com/news/local/electrical-wiring-blamed-for-sparking-6-alarm-east-village-church-fire-fdny-says/2776858/",
+          "archive_url": null,
+          "publisher": "NBC New York",
+          "title": "Electrical Wiring Blamed for Sparking 6-Alarm East Village Church Fire, FDNY Says",
+          "published_at": "2020-12-12",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "cause",
+            "date",
+            "location",
+            "history"
+          ]
+        },
+        {
+          "id": "src_007",
+          "url": "https://baptistnews.com/article/three-years-later-historic-facade-of-middle-church-begins-demolition-today/",
+          "archive_url": "https://web.archive.org/web/20240908190742/https://baptistnews.com/article/three-years-later-historic-facade-of-middle-church-begins-demolition-today/",
+          "publisher": "Baptist News Global",
+          "title": "Three years later, historic facade of Middle Church begins demolition today",
+          "published_at": "2023-11-20",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "severity",
+            "description"
+          ]
+        }
+      ],
+      "longitude": -73.988092,
+      "latitude": 40.727732
+    },
+    {
+      "id": "inc_013",
+      "church_id": "ch_013",
+      "church_name": "St. George Coptic Orthodox Church",
+      "denomination": "Coptic Orthodox",
+      "country_iso2": "CA",
+      "region": "British Columbia",
+      "city": "Surrey",
+      "location_precision": "exact",
+      "incident_date": "2021-07-19",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "An early-morning fire destroyed the St. George Coptic Orthodox Church in Surrey's Whalley neighbourhood, leaving charred pieces of walls. Five days earlier, the church door had been damaged in an attempted arson.",
+      "cause": "confirmed_criminal",
+      "severity": "total_loss",
+      "outcome": "convicted",
+      "outcome_as_of": "2022-04-08",
+      "data_notes": "Cause: confirmed_criminal because the woman responsible pleaded guilty to arson and was sentenced. Kathleen Panek was sentenced on April 8, 2022 to four years in prison. A September 2024 CBC report says she was sentenced to nearly five years; the contemporaneous court report of a four-year sentence is used, and the discrepancy is noted. One CBC article refers to an October 2021 fire in its text while its photo caption and other reports give July 19, 2021, which is used. Severity: total_loss because the church burned to the ground.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_026",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.6108048",
+          "archive_url": "https://web.archive.org/web/20261027042023/https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.6108048",
+          "publisher": "CBC News",
+          "title": "Woman charged with arson after fire destroyed Surrey church",
+          "published_at": null,
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "severity",
+            "date",
+            "location"
+          ]
+        },
+        {
+          "id": "src_027",
+          "url": "https://theprogress.com/2022/04/08/surrey-church-arsonist-sentenced-to-four-years-in-prison/",
+          "archive_url": null,
+          "publisher": "Chilliwack Progress (Surrey Now-Leader)",
+          "title": "Surrey church arsonist sentenced to four years in prison",
+          "published_at": "2022-04-08",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause",
+            "outcome",
+            "description",
+            "date"
+          ]
+        },
+        {
+          "id": "src_028",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.7316951",
+          "archive_url": "https://web.archive.org/web/20260909164005/https://www.cbc.ca/news/canada/british-columbia/surrey-church-fire-1.7316951",
+          "publisher": "CBC News",
+          "title": "B.C. community aims to rebuild torched Coptic Orthodox church",
+          "published_at": "2024-09-08",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause",
+            "outcome",
+            "history"
+          ]
+        }
+      ],
+      "longitude": -122.836671,
+      "latitude": 49.199649
+    },
+    {
+      "id": "inc_007",
+      "church_id": "ch_007",
+      "church_name": "Abu Sefein Church",
+      "denomination": "Coptic Orthodox",
+      "country_iso2": "EG",
+      "region": "Giza",
+      "city": "Imbaba",
+      "location_precision": "approximate",
+      "incident_date": "2022-08-14",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A fire broke out on a Sunday morning at the Abu Sefein church in Imbaba, Giza, during a service. 41 people were killed, and the building was later assigned to the Armed Forces Engineering Authority for restoration.",
+      "cause": "accidental",
+      "severity": "major_damage",
+      "outcome": "unknown",
+      "outcome_as_of": "2022-08-18",
+      "data_notes": "Cause: accidental. The Public Prosecution concluded the fire was not intentional and was caused by a short circuit linked to the generator used during a power outage. The Interior Ministry's initial report attributed it to an air-conditioning unit on the second floor that short-circuited; a later report described a short circuit to the air-conditioning unit linked to the generator. These accounts differ in detail but agree the fire was electrical and not deliberate. Severity: major_damage is a judgment call. Sources describe a charred chapel and burnt furnishings and a restoration project, but do not clearly state how much of the structure was lost. Location: coordinates are those given on the Wikipedia article about the fire, so precision is approximate. Outcome: no criminal charges reported; recorded as unknown.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_013",
+          "url": "https://www.egyptindependent.com/abu-seifein-church-fire-caused-by-short-circuit-investigations/",
+          "archive_url": "https://web.archive.org/web/20260520012059/https://www.egyptindependent.com/abu-seifein-church-fire-caused-by-short-circuit-investigations/",
+          "publisher": "Egypt Independent",
+          "title": "Abu Seifein Church fire caused by short circuit: investigations",
+          "published_at": "2022-08-18",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause"
+          ]
+        },
+        {
+          "id": "src_014",
+          "url": "https://egyptian-gazette.com/egypt/no-evidence-of-criminal-act-behind-abo-sefein-church-fire/",
+          "archive_url": "https://web.archive.org/web/20260308160800/https://egyptian-gazette.com/egypt/no-evidence-of-criminal-act-behind-abo-sefein-church-fire/",
+          "publisher": "Egyptian Gazette",
+          "title": "No evidence of criminal act behind Abo Sefein Church fire",
+          "published_at": "2022-08-18",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause"
+          ]
+        },
+        {
+          "id": "src_015",
+          "url": "https://www.theguardian.com/world/2022/aug/14/egypt-church-fire-giza",
+          "archive_url": null,
+          "publisher": "The Guardian",
+          "title": "At least 41 people killed in Egypt church fire, say officials",
+          "published_at": "2022-08-14",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "date",
+            "location",
+            "history"
+          ]
+        },
+        {
+          "id": "src_016",
+          "url": "https://www.arabnews.com/node/2143166/middle-east",
+          "archive_url": "https://web.archive.org/web/20260515171347/https://www.arabnews.com/node/2143166/middle-east",
+          "publisher": "Arab News",
+          "title": "Fire-ravaged Abu Sefein Church to undergo repairs",
+          "published_at": "2022-08-15",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "severity",
+            "description"
+          ]
+        },
+        {
+          "id": "src_017",
+          "url": "https://www.christianitytoday.com/2022/08/egypt-church-fire-coptic-christian-building-law-abu-seifein/",
+          "archive_url": "https://web.archive.org/web/20260417162255/https://www.christianitytoday.com/2022/08/egypt-church-fire-coptic-christian-building-law-abu-seifein/",
+          "publisher": "Christianity Today",
+          "title": "Egypt Church Fire Kills 41, Sparks Blame of Building Law's Legacy",
+          "published_at": "2022-08-18",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "severity",
+            "history",
+            "cause"
+          ]
+        }
+      ],
+      "longitude": 31.186944,
+      "latitude": 30.075
+    },
+    {
+      "id": "inc_010",
+      "church_id": "ch_010",
+      "church_name": "Stadtkirche Großröhrsdorf (Evangelische Kirche Großröhrsdorf)",
+      "denomination": "Evangelical-Lutheran",
+      "country_iso2": "DE",
+      "region": "Saxony",
+      "city": "Großröhrsdorf",
+      "location_precision": "exact",
+      "incident_date": "2023-08-04",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "In the early morning, a side room of the Stadtkirche in Großröhrsdorf was set on fire. The fire spread to the roof structure and the interior, which burned out down to the walls, and the top of the church tower collapsed.",
+      "cause": "confirmed_criminal",
+      "severity": "total_loss",
+      "outcome": "convicted",
+      "outcome_as_of": "2024-10-17",
+      "data_notes": "Cause: confirmed_criminal by court finding. The Federal Court of Justice (Bundesgerichtshof) press release states that the defendant set the room on fire with petrol; he was convicted of aggravated arson (schwere Brandstiftung) and sentenced to nine years, and the conviction became final on October 8, 2024 after his appeal was rejected. Severity: total_loss because the interior burned out down to the walls and the tower top collapsed. The court release describes the defendant's attitude toward the congregation; that is not repeated here.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_020",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2024/2024202.html",
+          "archive_url": null,
+          "publisher": "Bundesgerichtshof",
+          "title": "Verurteilung im Strafprozess wegen des Kirchenbrandes in Großröhrsdorf rechtskräftig",
+          "published_at": "2024-10-17",
+          "source_type": "official_statement",
+          "language": "de",
+          "supports": [
+            "description",
+            "cause",
+            "severity",
+            "outcome",
+            "date",
+            "location",
+            "history"
+          ]
+        }
+      ],
+      "longitude": 14.015544,
+      "latitude": 51.14425
+    },
+    {
+      "id": "inc_006",
+      "church_id": "ch_006",
+      "church_name": "First Baptist Church of Dallas (historic sanctuary)",
+      "denomination": "Southern Baptist",
+      "country_iso2": "US",
+      "region": "Texas",
+      "city": "Dallas",
+      "location_precision": "exact",
+      "incident_date": "2024-07-19",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A four-alarm fire broke out on a Friday evening in the historic sanctuary of First Baptist Dallas. The interior was gutted, while the church worked to save the exterior walls.",
+      "cause": "undetermined",
+      "severity": "major_damage",
+      "outcome": "unknown",
+      "outcome_as_of": "2024-11-13",
+      "data_notes": "Cause: undetermined. Dallas Fire-Rescue said in September 2024 that the cause would remain undetermined; in November 2024 the church said investigators had ruled out arson but had not determined a specific cause. Severity: major_damage because the sanctuary interior was gutted but exterior walls were kept for rebuilding; borderline with total_loss. Date: one September 2024 report gives July 20, but reports from the day of the fire say Friday, July 19, 2024, which is used here. Outcome: no charges reported; recorded as unknown.",
+      "last_verified_at": null,
+      "year_built": 1890,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_010",
+          "url": "https://www.fox4news.com/news/first-baptist-dallas-fire-cause-undetermined",
+          "archive_url": "https://web.archive.org/web/20260804050801/https://www.fox4news.com/news/first-baptist-dallas-fire-cause-undetermined",
+          "publisher": "FOX 4 Dallas-Fort Worth",
+          "title": "Cause of First Baptist Dallas fire 'to remain undetermined', Dallas Fire-Rescue says",
+          "published_at": "2024-09-27",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause",
+            "severity",
+            "date",
+            "history"
+          ]
+        },
+        {
+          "id": "src_011",
+          "url": "https://baptistnews.com/article/first-baptist-dallas-fire-was-not-arson/",
+          "archive_url": "https://web.archive.org/web/20250120101754/https://baptistnews.com/article/first-baptist-dallas-fire-was-not-arson/",
+          "publisher": "Baptist News Global",
+          "title": "First Baptist Dallas fire was not arson",
+          "published_at": "2024-11-13",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause",
+            "severity"
+          ]
+        },
+        {
+          "id": "src_012",
+          "url": "https://www.christianitytoday.com/2024/07/first-baptist-dallas-fire-church-robert-jeffress-sanctuary/",
+          "archive_url": "https://web.archive.org/web/20260106030516/https://www.christianitytoday.com/2024/07/first-baptist-dallas-fire-church-robert-jeffress-sanctuary/",
+          "publisher": "Christianity Today (Baptist Press)",
+          "title": "Historic First Baptist Dallas Sanctuary Burns in Four-Alarm Fire",
+          "published_at": "2024-07-19",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "date",
+            "history",
+            "location"
+          ]
+        }
+      ],
+      "longitude": -96.799444,
+      "latitude": 32.784722
+    },
+    {
+      "id": "inc_008",
+      "church_id": "ch_008",
+      "church_name": "Iglesia San Antonio de Padua",
+      "denomination": "Roman Catholic (Franciscan)",
+      "country_iso2": "CL",
+      "region": "Tarapacá",
+      "city": "Iquique",
+      "location_precision": "exact",
+      "incident_date": "2024-10-11",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A fire on October 11, 2024 destroyed almost all of the historic Franciscan church of San Antonio de Padua in Iquique. Firefighters traced the origin to an electrical fault on the second floor above the altar dome.",
+      "cause": "accidental",
+      "severity": "total_loss",
+      "outcome": "unknown",
+      "outcome_as_of": "2024-11-08",
+      "data_notes": "Cause: accidental. The Iquique fire brigade's expert report ruled out third-party involvement and attributed the fire to an electrical fault, and the chief prosecutor of Iquique confirmed that conclusion. A further police (PDI) report was still pending at the time. Severity: total_loss because the building was destroyed almost entirely; a Spanish-language encyclopedia entry says it was completely destroyed. Outcome: no charges reported; recorded as unknown.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_018",
+          "url": "https://www.aciprensa.com/noticias/108223/bomberos-incendio-de-iglesia-historica-en-chile-no-fue-intencional",
+          "archive_url": "https://web.archive.org/web/20251107193247/https://www.aciprensa.com/noticias/108223/bomberos-incendio-de-iglesia-historica-en-chile-no-fue-intencional",
+          "publisher": "ACI Prensa (EWTN News)",
+          "title": "Bomberos: Incendio de iglesia histórica en Chile no fue intencional",
+          "published_at": "2024-11-08",
+          "source_type": "news",
+          "language": "es",
+          "supports": [
+            "description",
+            "cause",
+            "severity",
+            "date",
+            "location",
+            "history"
+          ]
+        }
+      ],
+      "longitude": -70.141973,
+      "latitude": -20.217223
+    },
+    {
+      "id": "inc_011",
+      "church_id": "ch_011",
+      "church_name": "St John the Baptist Church",
+      "denomination": "Church of England",
+      "country_iso2": "GB",
+      "region": "Norfolk",
+      "city": "Harleston",
+      "location_precision": "exact",
+      "incident_date": "2025-10-01",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A fire engulfed St John the Baptist Church in Harleston. Firefighters saved much of the structure and the roof remained intact, but the building suffered significant internal damage.",
+      "cause": "accidental",
+      "severity": "major_damage",
+      "outcome": "unknown",
+      "outcome_as_of": "2025-10-04",
+      "data_notes": "Cause: accidental. Norfolk Fire and Rescue Service said its investigation found the fire started in the kitchen and was accidental. Severity: major_damage because of significant internal damage, while much of the structure and the roof survived. Outcome: no charges reported; recorded as unknown.",
+      "last_verified_at": null,
+      "year_built": 1872,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_021",
+          "url": "https://www.bbc.co.uk/news/articles/c5yk6deed47o",
+          "archive_url": "https://web.archive.org/web/20261003071228/https://www.bbc.co.uk/news/articles/c5yk6deed47o",
+          "publisher": "BBC News",
+          "title": "Town's Victorian church fire ruled accidental",
+          "published_at": "2025-10-04",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "cause",
+            "severity",
+            "location",
+            "history"
+          ]
+        },
+        {
+          "id": "src_022",
+          "url": "https://www.dioceseofnorwich.org/news-and-events/news/st-john-the-baptist-church-harleston-fire-a-statement/",
+          "archive_url": null,
+          "publisher": "Diocese of Norwich",
+          "title": "St John the Baptist Church Harleston fire, a statement",
+          "published_at": null,
+          "source_type": "official_statement",
+          "language": "en",
+          "supports": [
+            "date",
+            "history",
+            "location"
+          ]
+        }
+      ],
+      "longitude": 1.30085,
+      "latitude": 52.40227
+    },
+    {
+      "id": "inc_015",
+      "church_id": "ch_015",
+      "church_name": "St Kilian's Church",
+      "denomination": "Roman Catholic",
+      "country_iso2": "AU",
+      "region": "Victoria",
+      "city": "Bendigo",
+      "location_precision": "city",
+      "incident_date": "2026-07-31",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A fire broke out just before 6 a.m. at the rear of St Kilian's Church in Bendigo. Firefighters held the fire to the back of the church; the sacristy was destroyed, while the main body of the church, the altar, tabernacle and organ were not damaged.",
+      "cause": "suspected_criminal",
+      "severity": "minor_damage",
+      "outcome": "charged",
+      "outcome_as_of": "2026-08-19",
+      "data_notes": "Cause: suspected_criminal because police charged a man with arson over the fire. Early in the investigation Fire Rescue Victoria said there was no evidence at that stage that it was suspicious; the later arson charge supersedes that preliminary statement. Severity: minor_damage is a judgment call. The sacristy was destroyed and repair costs were estimated at about $1.1 million, but the main church was intact and reopened within about three months. One passage in the charging report says the fire was on August 19, which is the date of the court appearance; the fire date of July 31, 2026 is stated elsewhere in the same report. Outcome: charged, with a return to court expected on November 2, 2026; no later outcome was found. Location: no confirmed building coordinates were found, so Bendigo's Wikipedia coordinates are used with city precision.",
+      "last_verified_at": null,
+      "year_built": 1888,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_031",
+          "url": "https://www.bendigoadvertiser.com.au/story/9333400/st-kilians-church-man-charged-following-historic-bendigo-fire/",
+          "archive_url": "https://web.archive.org/web/20260828092543/https://www.bendigoadvertiser.com.au/story/9333400/st-kilians-church-man-charged-following-historic-bendigo-fire/",
+          "publisher": "Bendigo Advertiser",
+          "title": "St Kilian's fire: accused arsonist faces court after mental health relapse",
+          "published_at": "2026-08-19",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "cause",
+            "outcome",
+            "date",
+            "history"
+          ]
+        },
+        {
+          "id": "src_032",
+          "url": "https://www.bendigoadvertiser.com.au/story/9383328/st-kilians-church-fire-bill-to-top-1m-as-doors-reopen/",
+          "archive_url": "https://web.archive.org/web/20261118120851/https://www.bendigoadvertiser.com.au/story/9383328/st-kilians-church-fire-bill-to-top-1m-as-doors-reopen/",
+          "publisher": "Bendigo Advertiser",
+          "title": "Historic church welcomes back parishioners as total fire cost revealed",
+          "published_at": "2026-11-02",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "severity",
+            "date"
+          ]
+        },
+        {
+          "id": "src_033",
+          "url": "https://www.bendigoadvertiser.com.au/story/9321184/historic-st-kilians-church-in-bendigo-building-damaged-in-fire/",
+          "archive_url": "https://web.archive.org/web/20260806022952/https://www.bendigoadvertiser.com.au/story/9321184/historic-st-kilians-church-in-bendigo-building-damaged-in-fire/",
+          "publisher": "Bendigo Advertiser",
+          "title": "Fire latest: investigators reveal key detail as St Kilian's probe continues",
+          "published_at": "2026-08-02",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "date",
+            "location",
+            "severity"
+          ]
+        }
+      ],
+      "longitude": 144.266667,
+      "latitude": -36.75
+    },
+    {
+      "id": "inc_009",
+      "church_id": "ch_009",
+      "church_name": "Igreja Matriz São José",
+      "denomination": "Roman Catholic",
+      "country_iso2": "BR",
+      "region": "Santa Catarina",
+      "city": "Treze de Maio",
+      "location_precision": "city",
+      "incident_date": "2026-10-11",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A fire started at about 10:22 a.m. at the Igreja Matriz São José in Treze de Maio, minutes after a Mass. The church was completely destroyed.",
+      "cause": "accidental",
+      "severity": "total_loss",
+      "outcome": "unknown",
+      "outcome_as_of": "2026-11-12",
+      "data_notes": "Cause: accidental, based on the fire brigade's (Corpo de Bombeiros) expert report, which found a short circuit in wiring above the ceiling near the sacristy. The parish priest said the police investigation had not yet been concluded. Severity: total_loss because the church was completely destroyed and the parish said it would have to be rebuilt. The year is 2026, taken from the report published November 12, 2026 about the fire on October 11. Location: the church building was not found in OpenStreetMap, so the town's Wikipedia/Wikidata coordinates are used with city precision. No sourced history details were found.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_019",
+          "url": "https://ndmais.com.br/seguranca/laudo-pericial-revela-causa-do-incendio-que-destruiu-completamente-igreja-sc/",
+          "archive_url": "https://web.archive.org/web/20261117195809/https://ndmais.com.br/seguranca/laudo-pericial-revela-causa-do-incendio-que-destruiu-completamente-igreja-sc/",
+          "publisher": "ND Mais",
+          "title": "Laudo pericial revela causa do incêndio que destruiu completamente igreja em SC minutos depois de missa no local",
+          "published_at": "2026-11-12",
+          "source_type": "news",
+          "language": "pt",
+          "supports": [
+            "description",
+            "cause",
+            "severity",
+            "date",
+            "location"
+          ]
+        }
+      ],
+      "longitude": -49.14778,
+      "latitude": -28.55889
+    },
+    {
+      "id": "inc_012",
+      "church_id": "ch_012",
+      "church_name": "St Paul's Presbyterian Church",
+      "denomination": "Presbyterian",
+      "country_iso2": "NZ",
+      "region": "Hawke's Bay",
+      "city": "Napier",
+      "location_precision": "exact",
+      "incident_date": "2026-10-26",
+      "date_precision": "day",
+      "incident_type": "fire",
+      "description": "A fire broke out at about 1 a.m. at St Paul's Presbyterian Church on Tennyson Street, Napier. The interior was largely burned out and the main sanctuary was later slated for demolition, while the church offices were untouched.",
+      "cause": "suspected_criminal",
+      "severity": "total_loss",
+      "outcome": "charged",
+      "outcome_as_of": "2026-11-03",
+      "data_notes": "Cause: suspected_criminal because police arrested a 54-year-old man and charged him with arson; there is no conviction, so it is not confirmed_criminal. Date: police said the fire was on \"last Sunday, 25 October\", but 25 October 2026 was a Sunday and the fire was at about 1 a.m. on Monday 26 October, Labour Day, according to 1News; 26 October is used. Severity: total_loss is a judgment call. Reports say the church was destroyed or gutted and the main sanctuary would be demolished, but the offices were untouched and some of the 1931 rebuild may be salvageable. Outcome: charged as of November 3, 2026; no later court outcome was found.",
+      "last_verified_at": null,
+      "year_built": null,
+      "year_built_note": null,
+      "history_note": null,
+      "history_source_id": null,
+      "sources": [
+        {
+          "id": "src_023",
+          "url": "https://www.police.govt.nz/news/release/man-charged-arson-following-napier-church-fire",
+          "archive_url": "https://web.archive.org/web/20261111050933/https://www.police.govt.nz/news/release/man-charged-arson-following-napier-church-fire",
+          "publisher": "New Zealand Police",
+          "title": "Man charged with arson following Napier church fire",
+          "published_at": "2026-11-03",
+          "source_type": "police_fire_record",
+          "language": "en",
+          "supports": [
+            "cause",
+            "outcome",
+            "date"
+          ]
+        },
+        {
+          "id": "src_024",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/2168504/everything-s-pretty-charred-police-seek-cause-of-fire-that-gutted-napier-church",
+          "archive_url": "https://web.archive.org/web/20261105094650/https://www.rnz.co.nz/news/crime-and-justice/2168504/everything-s-pretty-charred-police-seek-cause-of-fire-that-gutted-napier-church",
+          "publisher": "RNZ",
+          "title": "'Everything's pretty charred': Police seek cause of fire that gutted Napier church",
+          "published_at": "2026-10-26",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "severity",
+            "location"
+          ]
+        },
+        {
+          "id": "src_025",
+          "url": "https://www.1news.co.nz/2026/11/03/after-1929-fire-and-1931-quake-napier-church-faces-third-iteration/",
+          "archive_url": "https://web.archive.org/web/20261103050619/https://www.1news.co.nz/2026/11/03/after-1929-fire-and-1931-quake-napier-church-faces-third-iteration/",
+          "publisher": "1News",
+          "title": "After 1929 fire and 1931 quake, Napier church faces 'third iteration'",
+          "published_at": "2026-11-03",
+          "source_type": "news",
+          "language": "en",
+          "supports": [
+            "description",
+            "severity",
+            "date",
+            "history",
+            "outcome"
+          ]
+        }
+      ],
+      "longitude": 176.915824,
+      "latitude": -39.489765
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_008",
+    "church_id": "ch_008",
+    "church_name": "Iglesia San Antonio de Padua",
+    "denomination": "Roman Catholic (Franciscan)",
+    "country_iso2": "CL",
+    "region": "Tarapacá",
+    "city": "Iquique",
+    "location_precision": "exact",
+    "incident_date": "2024-10-11",
+    "date_precision": "day",
+    "incident_type": "fire",
+    "description": "A fire on October 11, 2024 destroyed almost all of the historic Franciscan church of San Antonio de Padua in Iquique. Firefighters traced the origin to an electrical fault on the second floor above the altar dome.",
+    "cause": "accidental",
+    "severity": "total_loss",
+    "outcome": "unknown",
+    "outcome_as_of": "2024-11-08",
+    "data_notes": "Cause: accidental. The Iquique fire brigade's expert report ruled out third-party involvement and attributed the fire to an electrical fault, and the chief prosecutor of Iquique confirmed that conclusion. A further police (PDI) report was still pending at the time. Severity: total_loss because the building was destroyed almost entirely; a Spanish-language encyclopedia entry says it was completely destroyed. Outcome: no charges reported; recorded as unknown.",
+    "last_verified_at": null,
+    "year_built": null,
+    "year_built_note": null,
+    "history_note": null,
+    "history_source_id": null,
+    "sources": [
+      {
+        "id": "src_018",
+        "url": "https://www.aciprensa.com/noticias/108223/bomberos-incendio-de-iglesia-historica-en-chile-no-fue-intencional",
+        "archive_url": "https://web.archive.org/web/20251107193247/https://www.aciprensa.com/noticias/108223/bomberos-incendio-de-iglesia-historica-en-chile-no-fue-intencional",
+        "publisher": "ACI Prensa (EWTN News)",
+        "title": "Bomberos: Incendio de iglesia histórica en Chile no fue intencional",
+        "published_at": "2024-11-08",
+        "source_type": "news",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location",
+          "history"
+        ]
+      }
+    ],
+    "longitude": -70.141973,
+    "latitude": -20.217223
+  }
+}
