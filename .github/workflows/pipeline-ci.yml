@@ -5,12 +5,17 @@ on:
     paths:
       - "pipeline/**"
       - ".github/workflows/pipeline-*.yml"
+      - "supabase/functions/**"
       - "supabase/migrations/20270101110000_pipeline.sql"
+      - "supabase/migrations/20270101120000_pipeline_cron.sql"
+      - "supabase/config.toml"
   push:
     branches: [main]
     paths:
       - "pipeline/**"
       - ".github/workflows/pipeline-*.yml"
+      - "supabase/functions/**"
+      - "supabase/config.toml"
 
 jobs:
   test:

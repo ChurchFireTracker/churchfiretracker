@@ -4,34 +4,43 @@ The pipeline finds candidate reports, keeps published sources reachable, and exp
 
 The live database currently holds **28 published incidents**: 15 fire, 4 explosion, 5 vandalism, and 4 break-in/theft.
 
+Write jobs run as Supabase Edge Functions. They use the `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` values that Supabase injects into the function runtime. No GitHub secret and no human hand-off is required for ingest, Wikidata, archive, or link check.
+
 ## Architecture
 
 ```mermaid
 flowchart TD
-  gdelt[GDELT DOC 2.0] --> ingest[ingest every 4 hours]
+  cron[pg_cron plus pg_net] -->|x-cron-token from Vault| ingest[Edge Function ingest]
+  cron --> wiki[Edge Function wikidata]
+  cron --> archive[Edge Function archive]
+  cron --> linkcheck[Edge Function linkcheck]
+  gdelt[GDELT DOC 2.0] --> ingest
   gnews[Google News RSS] --> ingest
-  wikidata[Wikidata SPARQL weekly] --> wiki[wikidata ingest]
+  sparql[Wikidata SPARQL] --> wiki
   ingest --> candidates[(candidates)]
   wiki --> candidates
   candidates --> verify[daily verification run]
   verify -->|accepted after source checks| published[(published incidents)]
   verify -->|rejected or duplicate| candidates
-  published --> export[nightly export to data/]
-  sources[(sources)] --> archive[daily Wayback archive]
-  sources --> linkcheck[weekly link check]
+  published --> export[GitHub Actions export]
+  sources[(sources)] --> archive
+  sources --> linkcheck
   archive --> sources
   linkcheck --> sources
+  export --> data[data CSV GeoJSON datapackage]
 ```
 
-Jobs live under `pipeline/` and run from `.github/workflows/pipeline-*.yml`.
+| Job | Where it runs | Schedule | Auth |
+| --- | --- | --- | --- |
+| `ingest` | Edge Function `ingest` | `17 */4 * * *` | `x-cron-token`, `verify_jwt = false` |
+| `wikidata` | Edge Function `wikidata` | `23 6 * * 1` | `x-cron-token`, `verify_jwt = false` |
+| `archive` | Edge Function `archive` | `41 4 * * *` | `x-cron-token`, `verify_jwt = false` |
+| `linkcheck` | Edge Function `linkcheck` | `17 5 * * 1` | `x-cron-token`, `verify_jwt = false` |
+| `export` | GitHub Actions | nightly | public publishable key only |
 
-| Job | Schedule | Writes |
-| --- | --- | --- |
-| `ingest` | `17 */4 * * *` | `candidates`, `geocode_cache`, `pipeline_runs` |
-| `wikidata` | `23 6 * * 1` | `candidates`, `pipeline_runs` |
-| `archive` | daily | `sources.archive_url`, `pipeline_runs` |
-| `linkcheck` | weekly | `sources.last_*`, `pipeline_runs` |
-| `export` | nightly | `data/` via the public publishable key |
+Each Edge Function rejects a request whose `x-cron-token` does not match Vault. The check is `pipeline_cron_token_ok(token)`, a `SECURITY DEFINER` RPC executable only by `service_role`. Work is chunked to stay under the Edge Function time budget. Progress is stored in `pipeline_runs.cursor`, and an unfinished run calls itself again with the same token.
+
+Shared pure logic lives in `supabase/functions/_shared/`. The vitest suite in `pipeline/tests` imports that code.
 
 ## Candidate flow and publication
 
@@ -44,7 +53,7 @@ Wikidata and Wikipedia are discovery only. A Wikidata entity URL, a Wikipedia si
 
 ## Wikidata discovery
 
-`pipeline/ingest/wikidata.ts` queries `https://query.wikidata.org/sparql` with the project User-Agent. Property IDs were checked against Wikidata before use:
+The `wikidata` Edge Function queries `https://query.wikidata.org/sparql` with the project User-Agent. Property IDs were checked against Wikidata before use:
 
 - `Q16970` church building and subclasses
 - `Q1370598` structure of worship, filtered to Christianity (`P140` / `Q5043`)
@@ -58,7 +67,7 @@ Only dates on or after 2000-01-01 are kept. Each hit is stored with `feed='wikid
 
 ## Rate-limit etiquette
 
-- GDELT: at least 6 seconds between requests; back off on 429.
+- GDELT: at least 8 seconds between requests; back off on 429.
 - Google News RSS: about 1 request per second; resolve publisher URLs only after scoring.
 - Nominatim: 1 request per second; User-Agent `ChurchFireTracker/1.0 (+https://churchfiretracker.com)`; results cached in `geocode_cache`.
 - Wikidata SPARQL: 2 seconds between queries; retry 429/503; fall back to `query-next.wikidata.org` if the primary endpoint fails.
@@ -71,10 +80,20 @@ Only dates on or after 2000-01-01 are kept. Each hit is stored with `feed='wikid
 cd pipeline
 npm ci
 npm test
-npm run ingest -- --dry-run
-npm run wikidata -- --dry-run
 ```
 
-Write jobs need `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`. If either secret is missing in CI, the workflow logs a skip line and exits 0. Export reads published rows through `public_incidents_geojson` and the public views with the publishable key.
+Export reads published rows through `public_incidents_geojson` and the public views with the publishable key:
 
-The pipeline migration is `supabase/migrations/20270101110000_pipeline.sql`. The already-applied batch 2 files are `20270101110500_seed_batch2.sql`, `20270101110510_publish_batch2.sql`, and `seed/batch2/`. Do not re-run those seed migrations.
+```bash
+cd pipeline
+npm run export
+```
+
+Apply migrations in this order, then deploy the four Edge Functions with `verify_jwt = false`:
+
+1. `supabase/migrations/20270101110000_pipeline.sql`
+2. `supabase/migrations/20270101110500_seed_batch2.sql` (already live; do not re-run)
+3. `supabase/migrations/20270101110510_publish_batch2.sql` (already live; do not re-run)
+4. `supabase/migrations/20270101120000_pipeline_cron.sql`
+
+Do not apply these from CI. The lead applies them with the Supabase tooling.

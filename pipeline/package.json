@@ -6,10 +6,6 @@
     "node": ">=22"
   },
   "scripts": {
-    "ingest": "tsx src/cli-ingest.ts",
-    "wikidata": "tsx ingest/wikidata.ts",
-    "archive": "tsx src/cli-archive.ts",
-    "linkcheck": "tsx src/cli-linkcheck.ts",
     "export": "tsx src/cli-export.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"

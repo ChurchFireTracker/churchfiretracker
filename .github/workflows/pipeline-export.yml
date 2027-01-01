@@ -30,8 +30,6 @@ jobs:
         id: export
         working-directory: pipeline
         env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           SUPABASE_PUBLISHABLE_KEY: sb_publishable_OD2SgsxUa8BuBvCAcKyLXw_OzVCQhmX
         run: npm run export
       - name: Commit if changed
