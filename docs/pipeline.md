@@ -39,6 +39,8 @@ flowchart TD
 | `images` | Edge Function `images` | `7 * * * *` | `x-cron-token`, `verify_jwt = false` |
 | `export` | GitHub Actions | nightly | public publishable key only |
 
+When public church photos or published church details change, statement-level triggers set `pages_deploy_state.deploy_pending` so the static site rebuilds through the existing pages-deploy-hook debounce.
+
 Each Edge Function rejects a request whose `x-cron-token` does not match Vault. The check is `pipeline_cron_token_ok(token)`, a `SECURITY DEFINER` RPC executable only by `service_role`. Work is chunked to stay under the Edge Function time budget. Progress is stored in `pipeline_runs.cursor`, and an unfinished run calls itself again with the same token.
 
 Shared pure logic lives in `supabase/functions/_shared/`. The vitest suite in `pipeline/tests` imports that code.
@@ -99,6 +101,7 @@ Apply migrations in this order, then deploy the four Edge Functions with `verify
 5. `supabase/migrations/20270101130000_pipeline_lease.sql`
 6. `supabase/migrations/20270101140000_church_images.sql`
 7. `supabase/migrations/20270101150000_prefer_commons_images.sql`
+8. `supabase/migrations/20270101160000_deploy_hook_on_photos.sql` (already live; do not re-run)
 
 Apply the lease migration before deploying the Edge Functions that call `claim_pipeline_run`. After the title normalizer change, recompute stored `refs.normalized_title` values with `node supabase/scripts/recompute-normalized-titles.mjs`. That script is not applied automatically.
 
