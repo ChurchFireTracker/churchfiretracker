@@ -5,7 +5,7 @@ import { readSnapshot } from "@/lib/snapshot-data";
 export const metadata: Metadata = {
   title: "Statistics",
   description:
-    "Charts and tables of published ChurchFireTracker incidents by year, country, type, cause, and source coverage.",
+    "Published ChurchFireTracker incidents by year, country, type, cause, and source coverage.",
   alternates: { canonical: "/stats/" },
 };
 

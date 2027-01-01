@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 
 const LINKS = [
@@ -14,6 +15,7 @@ const LINKS = [
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <header className="site-header">
@@ -22,14 +24,28 @@ export function SiteHeader() {
         <img src="/brand/mark-small.svg" width={36} height={36} alt="" />
         <span className="brand-word">ChurchFireTracker</span>
       </Link>
-      <nav className="nav" aria-label="Primary">
+      <button
+        type="button"
+        className="menu-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="primary-nav"
+        onClick={() => setMenuOpen((value) => !value)}
+      >
+        {menuOpen ? "Close" : "Menu"}
+      </button>
+      <nav id="primary-nav" className={`nav${menuOpen ? " is-open" : ""}`} aria-label="Primary">
         {LINKS.map((link) => {
           const current =
             link.href === "/"
               ? pathname === "/"
               : pathname === link.href || pathname === link.href.slice(0, -1);
           return (
-            <Link key={link.href} href={link.href} aria-current={current ? "page" : undefined}>
+            <Link
+              key={link.href}
+              href={link.href}
+              aria-current={current ? "page" : undefined}
+              onClick={() => setMenuOpen(false)}
+            >
               {link.label}
             </Link>
           );

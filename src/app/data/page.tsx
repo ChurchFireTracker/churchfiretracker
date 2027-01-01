@@ -11,7 +11,7 @@ export default function DataPage() {
     <main id="main" className="page">
       <h1>Open data</h1>
       <p className="lede">
-        Published records are available as static files generated at build time. The dataset is
+        Published incidents are available as static files generated at build time. The dataset is
         licensed under CC BY 4.0.
       </p>
       <h2>API</h2>

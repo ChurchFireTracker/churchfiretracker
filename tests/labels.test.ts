@@ -24,7 +24,7 @@ test("mixed views use combined cause labels", () => {
 });
 
 test("incident type labels and accidental scope", () => {
-  assert.equal(incidentTypeLabel("break_in_theft"), "Break-in / theft");
+  assert.equal(incidentTypeLabel("break_in_theft"), "Break-in or theft");
   assert.equal(accidentalAllowed("fire"), true);
   assert.equal(accidentalAllowed("explosion"), true);
   assert.equal(accidentalAllowed("vandalism"), false);

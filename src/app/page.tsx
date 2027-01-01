@@ -5,7 +5,7 @@ import { readSnapshot } from "@/lib/snapshot-data";
 export const metadata: Metadata = {
   title: "ChurchFireTracker",
   description:
-    "A source-backed record of churches damaged or destroyed by fire, vandalism, and other criminal attacks since 2000.",
+    "A source-backed map of churches damaged or destroyed by fire, vandalism, and other criminal attacks since 2000.",
   alternates: { canonical: "/" },
 };
 

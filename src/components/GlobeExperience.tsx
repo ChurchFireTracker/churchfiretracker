@@ -64,6 +64,23 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
   }, []);
 
   useEffect(() => {
+    document.body.classList.add("globe-home");
+    return () => document.body.classList.remove("globe-home");
+  }, []);
+
+  useEffect(() => {
+    if (view !== "globe" || mountGlobe) return;
+    const start = () => requestGlobe();
+    const onInteract = () => start();
+    window.addEventListener("pointerdown", onInteract, { once: true });
+    const timer = window.setTimeout(start, 2800);
+    return () => {
+      window.removeEventListener("pointerdown", onInteract);
+      window.clearTimeout(timer);
+    };
+  }, [mountGlobe, requestGlobe, view]);
+
+  useEffect(() => {
     let cancelled = false;
     const refresh = () => {
       loadIncidents()
@@ -164,11 +181,29 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
   }, [closeDetail, filtersOpen, selectedId]);
 
   const chips = activeChips(filters);
+  const searchHits = useMemo(() => {
+    const query = filters.query.trim().toLowerCase();
+    if (query.length < 2) return [];
+    return visible
+      .filter((incident) => {
+        const haystack = [
+          incident.properties.church_name,
+          incident.properties.city,
+          incident.properties.region,
+          countryName(incident.properties.country_iso2),
+        ]
+          .filter(Boolean)
+          .join(" ")
+          .toLowerCase();
+        return haystack.includes(query);
+      })
+      .slice(0, 6);
+  }, [filters.query, visible]);
 
   return (
     <main id="main" className="globe-shell">
       <section
-        className={`hero${view === "list" ? " is-list" : ""}${selected ? " has-detail" : ""}`}
+        className={`hero${view === "list" ? " is-list" : ""}${selected ? " has-detail" : ""}${filtersOpen ? " filters-open" : ""}`}
         aria-labelledby="home-heading"
       >
         <div className="globe-stage">
@@ -210,10 +245,7 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
 
         <div className="hero-copy">
           <h1 id="home-heading">Church damage, sourced and mapped</h1>
-          <p>
-            A source-backed record of churches damaged or destroyed by fire, vandalism, and other
-            criminal attacks since 2000.
-          </p>
+          <p>Published incidents of church damage since 2000.</p>
         </div>
 
         <div className="stat-strip" aria-label="Headline statistics">
@@ -227,7 +259,7 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
           </div>
           <div>
             <CountUp value={confirmed} />
-            <span>Confirmed criminal</span>
+            <span>Confirmed criminal act</span>
           </div>
           <div className="stat-latest">
             {latest ? (
@@ -248,22 +280,29 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
                 </small>
               </a>
             ) : (
-              <strong>No published incident</strong>
+              <strong>No matching incident</strong>
             )}
           </div>
         </div>
 
-        {!mountGlobe && view === "globe" ? (
-          <button type="button" className="load-globe stage-load" onClick={requestGlobe}>
-            Load 3D globe
-          </button>
+        {view === "globe" && mountGlobe && !globeReady && !globeError ? (
+          <p className="globe-loading" role="status">
+            Loading the 3D globe
+          </p>
         ) : null}
 
-        {globeError ? (
+        {globeError && view === "globe" ? (
           <div className="globe-error" role="alert">
             <p>{globeError} The poster map and incident list remain available.</p>
             <button type="button" className="load-globe" onClick={requestGlobe}>
               Retry 3D globe
+            </button>
+            <button
+              type="button"
+              className="icon-button"
+              onClick={() => writeUrl(filters, selectedId, "list")}
+            >
+              Open incident list
             </button>
           </div>
         ) : null}
@@ -283,6 +322,17 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
                 autoComplete="off"
                 placeholder="Search church or location"
               />
+              {searchHits.length > 0 ? (
+                <ul className="search-results" aria-label="Search results">
+                  {searchHits.map((incident) => (
+                    <li key={incident.id}>
+                      <button type="button" onClick={() => openDetail(incident.id, "globe")}>
+                        {incident.properties.church_name}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </div>
             <button
               type="button"
@@ -348,7 +398,7 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
         ) : null}
         {selectedId && !selected ? (
           <p className="missing-incident" role="status">
-            No published incident matches that link.
+            No published incident matches this link.
           </p>
         ) : null}
         {visible.length === 0 ? (
@@ -357,15 +407,6 @@ export function GlobeExperience({ initialIncidents, prebuiltIds }: Props) {
       </section>
 
       {savedNotice ? <p className="snapshot-note">{savedNotice}</p> : null}
-
-      <section className="home-list">
-        <IncidentTable
-          incidents={visible}
-          headingId="home-list-heading"
-          heading="Matching incidents"
-          onSelect={(id) => openDetail(id, "globe")}
-        />
-      </section>
     </main>
   );
 }

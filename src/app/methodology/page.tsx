@@ -170,8 +170,8 @@ export default function MethodologyPage() {
           incidents first.
         </li>
         <li>
-          The initial public dataset is small and currently consists of fire incidents. Absence from
-          the map is not evidence that no incident occurred.
+          The published dataset is incomplete. Absence from the map is not evidence that no incident
+          occurred.
         </li>
       </ul>
 

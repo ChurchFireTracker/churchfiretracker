@@ -145,8 +145,8 @@ export function StatsView({ initialIncidents }: { initialIncidents: IncidentFeat
     <main id="main" className="page">
       <h1>Statistics</h1>
       <p className="lede">
-        Published incidents only. Each chart has a table, and the current published set can be
-        downloaded as CSV.
+        These figures cover published incidents only. Each chart has a table, and the current
+        published set can be downloaded as CSV.
       </p>
       {savedNotice ? <p className="snapshot-note">{savedNotice}</p> : null}
       <div className="stat-grid">

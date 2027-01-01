@@ -66,6 +66,32 @@ export function DetailPanel({ incident, hasShareablePage, onClose }: Props) {
       aria-labelledby="detail-title"
       aria-modal="true"
     >
+      <button
+        type="button"
+        className="sheet-handle"
+        aria-label="Resize incident details"
+        onPointerDown={(event) => {
+          const dialog = dialogRef.current;
+          if (!dialog) return;
+          const startY = event.clientY;
+          const startHeight = dialog.getBoundingClientRect().height;
+          const move = (moveEvent: PointerEvent) => {
+            const next = Math.min(
+              window.innerHeight * 0.92,
+              Math.max(window.innerHeight * 0.38, startHeight + (startY - moveEvent.clientY)),
+            );
+            dialog.style.height = `${next}px`;
+          };
+          const stop = () => {
+            window.removeEventListener("pointermove", move);
+            window.removeEventListener("pointerup", stop);
+            const height = dialog.getBoundingClientRect().height;
+            dialog.style.height = height > window.innerHeight * 0.62 ? "88dvh" : "52dvh";
+          };
+          window.addEventListener("pointermove", move);
+          window.addEventListener("pointerup", stop);
+        }}
+      />
       <button type="button" className="detail-close" onClick={onClose} aria-label="Close">
         <span aria-hidden="true">×</span>
       </button>
@@ -90,11 +116,11 @@ export function DetailPanel({ incident, hasShareablePage, onClose }: Props) {
       </p>
       {hasShareablePage ? (
         <p>
-          <a href={shareHref}>Open shareable incident page</a>
+          <a href={shareHref}>Open incident page</a>
         </p>
       ) : (
         <p className="muted">
-          A shareable incident page will be available after the next site rebuild.
+          A dedicated incident page will be available after the next site rebuild.
         </p>
       )}
       <p className="muted">{LOCATION_PRECISION_LABELS[props.location_precision]}</p>

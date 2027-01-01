@@ -138,6 +138,8 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
         viewer.camera.setView({
           destination: Cesium.Cartesian3.fromDegrees(-20, 18, 16_500_000),
         });
+        viewer.scene.screenSpaceCameraController.enableCollisionDetection = false;
+        viewer.canvas.style.touchAction = "none";
 
         const dataSource = new Cesium.CustomDataSource("incidents");
         dataSource.clustering.enabled = true;
@@ -264,6 +266,35 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
     }
     viewer.scene.requestRender();
   }, [incidents, selectedId, ready]);
+
+  useEffect(() => {
+    const viewer = viewerRef.current;
+    const Cesium = cesiumRef.current;
+    if (!ready || !viewer || !Cesium || prefersReducedMotion() || selectedId) return;
+
+    let spinning = true;
+    const stop = () => {
+      spinning = false;
+    };
+    const canvas = viewer.scene.canvas;
+    canvas.addEventListener("pointerdown", stop);
+    canvas.addEventListener("wheel", stop, { passive: true });
+
+    const onTick = () => {
+      if (!spinning || viewer.isDestroyed()) return;
+      viewer.camera.rotate(Cesium.Cartesian3.UNIT_Z, -0.00035);
+      viewer.scene.requestRender();
+    };
+    viewer.clock.onTick.addEventListener(onTick);
+    viewer.scene.requestRender();
+
+    return () => {
+      spinning = false;
+      canvas.removeEventListener("pointerdown", stop);
+      canvas.removeEventListener("wheel", stop);
+      if (!viewer.isDestroyed()) viewer.clock.onTick.removeEventListener(onTick);
+    };
+  }, [ready, selectedId]);
 
   useEffect(() => {
     if (!ready || prefersReducedMotion()) return;

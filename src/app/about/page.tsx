@@ -13,9 +13,9 @@ export default function AboutPage() {
     <main id="main" className="page">
       <h1>About ChurchFireTracker</h1>
       <p className="lede">
-        ChurchFireTracker is an open-source, transparent record of churches damaged or destroyed by
-        fire, vandalism, and other criminal attacks since 2000. Every public incident is tied to
-        cited sources.
+        ChurchFireTracker is an open-source record of churches damaged or destroyed by fire,
+        vandalism, and other criminal attacks since 2000. Every published incident is tied to cited
+        sources.
       </p>
       <h2>Open data</h2>
       <p>
