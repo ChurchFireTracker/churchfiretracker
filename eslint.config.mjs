@@ -7,5 +7,5 @@ export default defineConfig([
   ...nextVitals,
   ...nextTs,
   prettier,
-  globalIgnores([".next/**", "out/**", "public/cesium/**", "next-env.d.ts"]),
+  globalIgnores([".next/**", "out/**", "public/cesium/**", "next-env.d.ts", "pipeline/**", "supabase/functions/**"]),
 ]);
