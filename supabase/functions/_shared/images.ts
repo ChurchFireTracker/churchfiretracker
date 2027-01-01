@@ -43,6 +43,24 @@ export function fileNameFromWikidataImage(value: string): string | null {
   }
 }
 
+const GENERIC_PREVIEW = /logo|fallback|default|placeholder|metatag|og-image|\/theme\/images\//i;
+
+export function decodeHtmlEntities(value: string): string {
+  return value
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#0*38;|&amp;/gi, "&")
+    .replace(/&#0*39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex: string) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, code: string) => String.fromCodePoint(Number(code)));
+}
+
+export function isGenericPreviewUrl(url: string): boolean {
+  return GENERIC_PREVIEW.test(url);
+}
+
 export function extractPreviewImage(html: string, pageUrl: string): string | null {
   const patterns = [
     /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i,
@@ -54,7 +72,9 @@ export function extractPreviewImage(html: string, pageUrl: string): string | nul
     const match = html.match(pattern)?.[1]?.trim();
     if (!match) continue;
     try {
-      return new URL(match, pageUrl).toString();
+      const resolved = new URL(decodeHtmlEntities(match), pageUrl).toString();
+      if (isGenericPreviewUrl(resolved)) continue;
+      return resolved;
     } catch {
       continue;
     }

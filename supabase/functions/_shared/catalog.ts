@@ -1,5 +1,8 @@
 import type { ChurchRecord, IncidentRecord } from "./match.ts";
+import { parsePoint } from "./geo.ts";
 import { selectAll, type DbClient } from "./runtime.ts";
+
+export { parsePoint } from "./geo.ts";
 
 export async function loadMatchCatalog(client: DbClient): Promise<{
   churches: ChurchRecord[];
@@ -18,17 +21,4 @@ export async function loadMatchCatalog(client: DbClient): Promise<{
     churches.push({ id: church.id, name: church.name, city: church.city, lat: point.lat, lon: point.lon });
   }
   return { churches, incidents };
-}
-
-function parsePoint(location: unknown): { lat: number; lon: number } | null {
-  if (!location) return null;
-  if (typeof location === "object" && location !== null && "coordinates" in location) {
-    const coords = (location as { coordinates: number[] }).coordinates;
-    if (coords?.length >= 2) return { lon: coords[0]!, lat: coords[1]! };
-  }
-  if (typeof location === "string") {
-    const match = location.match(/POINT\(([-\d.]+) ([-\d.]+)\)/);
-    if (match) return { lon: Number(match[1]), lat: Number(match[2]) };
-  }
-  return null;
 }

@@ -10,6 +10,7 @@ on:
       - "supabase/migrations/20270101120000_pipeline_cron.sql"
       - "supabase/migrations/20270101130000_pipeline_lease.sql"
       - "supabase/migrations/20270101140000_church_images.sql"
+      - "supabase/migrations/20270101150000_prefer_commons_images.sql"
       - "supabase/scripts/**"
       - "supabase/config.toml"
   push:

@@ -15,7 +15,9 @@ import {
   continueFunction,
   deadline,
   edgeEnv,
+  isContinuation,
   isSkippedRun,
+  patchRows,
   renewLease,
   resumeOrStart,
   saveCursor,
@@ -25,10 +27,12 @@ import {
   type DbClient,
 } from "../_shared/runtime.ts";
 import { WIKIDATA_SPARQL_URL } from "../_shared/config.ts";
+import { parsePoint } from "../_shared/catalog.ts";
 
 interface ChurchRow {
   id: string;
   name: string;
+  city?: string | null;
   location: unknown;
 }
 
@@ -42,19 +46,6 @@ interface SourceLink {
   sources: { url: string; publisher: string } | null;
 }
 
-function parsePoint(location: unknown): { lat: number; lon: number } | null {
-  if (!location) return null;
-  if (typeof location === "object" && location !== null && "coordinates" in location) {
-    const coords = (location as { coordinates: number[] }).coordinates;
-    if (coords?.length >= 2) return { lon: coords[0]!, lat: coords[1]! };
-  }
-  if (typeof location === "string") {
-    const match = location.match(/POINT\(([-\d.]+) ([-\d.]+)\)/);
-    if (match) return { lon: Number(match[1]), lat: Number(match[2]) };
-  }
-  return null;
-}
-
 async function validateImage(url: string, until: number): Promise<{ width: number | null; height: number | null } | null> {
   const response = await politeFetch(url, {
     method: "GET",
@@ -63,6 +54,25 @@ async function validateImage(url: string, until: number): Promise<{ width: numbe
   }, { minIntervalMs: 400, timeoutMs: 8000, retries: 1, deadlineMs: until });
   if (!looksLikeImageResponse(response.status, response.headers.get("content-type"))) return null;
   return { width: null, height: null };
+}
+
+function normalizedName(value: string): string {
+  return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+function matchesChurchName(churchName: string, candidate: string | undefined, city?: string | null): boolean {
+  const label = normalizedName(candidate ?? "");
+  if (!label || (city && label === normalizedName(city))) return false;
+  const names = [
+    churchName,
+    churchName.replace(/\([^)]*\)/g, " "),
+    ...Array.from(churchName.matchAll(/\(([^)]*)\)/g), (m) => m[1] ?? "").filter((name) => normalizedName(name).split(" ").length >= 2),
+  ].map(normalizedName).filter(Boolean);
+  return names.some((name) =>
+    name === label ||
+    (name.split(" ").length >= 2 && (" " + label + " ").includes(" " + name + " "))
+  );
 }
 
 async function commonsImage(
@@ -107,7 +117,7 @@ async function commonsImage(
       const distance = haversineMeters(point.lat, point.lon, Number(match[2]), Number(match[1]));
       if (distance > 300) continue;
     }
-    if (label && churchName && !label.includes(churchName) && !churchName.includes(label)) continue;
+    if (!churchName || !matchesChurchName(church.name, label, church.city)) continue;
     fileName = fileNameFromWikidataImage(image);
     if (fileName) break;
   }
@@ -135,16 +145,22 @@ async function commonsImage(
         if (!entity.ok) continue;
         const data = await entity.json() as {
           entities?: Record<string, {
-            claims?: { P18?: Array<{ mainsnak?: { datavalue?: { value?: string } } }>; P625?: Array<{ mainsnak?: { datavalue?: { value?: { latitude?: number; longitude?: number } } }> };
+            labels?: Record<string, { value?: string }>;
+            aliases?: Record<string, Array<{ value?: string }>>;
+            claims?: { P18?: Array<{ mainsnak?: { datavalue?: { value?: string } } }>; P625?: Array<{ mainsnak?: { datavalue?: { value?: { latitude?: number; longitude?: number } } } }> };
           }>;
         };
         const record = data.entities?.[hit.id];
+        const entityNames = [
+          ...Object.values(record?.labels ?? {}).map((v) => v.value ?? ""),
+          ...Object.values(record?.aliases ?? {}).flat().map((v) => v.value ?? ""),
+        ];
+        if (!entityNames.some((name) => matchesChurchName(church.name, name, church.city))) continue;
         const image = record?.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
         const coord = record?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
         if (!image) continue;
-        if (coord?.latitude != null && coord.longitude != null) {
-          if (haversineMeters(point.lat, point.lon, coord.latitude, coord.longitude) > 300) continue;
-        }
+        if (coord?.latitude == null || coord.longitude == null) continue;
+        if (haversineMeters(point.lat, point.lon, coord.latitude, coord.longitude) > 300) continue;
         fileName = fileNameFromWikidataImage(image);
         if (fileName) break;
       }
@@ -184,6 +200,12 @@ async function commonsImage(
   if (!valid) return null;
   const artist = (imageinfo.extmetadata?.Artist?.value ?? "Unknown")
     .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&")
     .replace(/\s+/g, " ")
     .trim() || "Unknown";
   return {
@@ -252,7 +274,7 @@ Deno.serve(async (req) => {
   const churches = await selectAll<ChurchRow>(
     client,
     "churches",
-    "?select=id,name,location&order=id",
+    "?select=id,name,city,location&order=id",
   );
   const published = await selectAll<IncidentRow>(
     client,
@@ -260,13 +282,39 @@ Deno.serve(async (req) => {
     "?status=eq.published&select=id,church_id",
   );
   const publishedChurchIds = new Set(published.map((row) => row.church_id));
-  const existing = await selectAll<{ church_id: string }>(
+  let upgrade = run.cursor?.upgrade === true;
+  if (!isContinuation(req)) {
+    try {
+      const requestBody = await req.json() as { upgrade?: boolean };
+      upgrade = upgrade || requestBody?.upgrade === true;
+    } catch {
+      // Cron sends an empty object or no body.
+    }
+  }
+  const existing = await selectAll<{ church_id: string; kind: string }>(
     client,
     "church_images",
-    "?status=eq.active&select=church_id",
+    "?status=eq.active&select=church_id,kind",
   );
-  const hasImage = new Set(existing.map((row) => row.church_id));
-  const pending = churches.filter((church) => publishedChurchIds.has(church.id) && !hasImage.has(church.id));
+  const hasImage = new Set(
+    existing.filter((row) => !upgrade || row.kind === "commons").map((row) => row.church_id),
+  );
+  const previewOnly = new Set(existing.filter((row) => row.kind === "article_preview").map((row) => row.church_id));
+  const attempts = await selectAll<{ church_id: string; last_attempt_at: string; outcome: string }>(
+    client,
+    "image_attempts",
+    "?select=church_id,last_attempt_at,outcome",
+  );
+  const recentMiss = new Set(
+    attempts
+      .filter((row) => row.outcome === "none" && Date.now() - Date.parse(row.last_attempt_at) < 7 * 24 * 60 * 60 * 1000)
+      .map((row) => row.church_id),
+  );
+  const pending = churches.filter((church) =>
+    publishedChurchIds.has(church.id) &&
+    !hasImage.has(church.id) &&
+    (upgrade || !recentMiss.has(church.id))
+  );
   const links = await selectAll<SourceLink>(
     client,
     "incident_sources",
@@ -287,6 +335,16 @@ Deno.serve(async (req) => {
   }
 
   let index = Number(run.cursor?.index ?? 0);
+  let lastChurchId = typeof run.cursor?.lastChurchId === "string" ? run.cursor.lastChurchId : null;
+  if (lastChurchId !== null) {
+    // The pending list shrinks as images are added, so resume by church ID.
+    const positions = new Map(churches.map((church, i) => [church.id, i]));
+    const lastPosition = positions.get(lastChurchId);
+    if (lastPosition !== undefined) {
+      index = pending.findIndex((church) => (positions.get(church.id) ?? -1) > lastPosition);
+      if (index < 0) index = pending.length;
+    }
+  }
   let written = run.items_written;
   const until = deadline();
 
@@ -297,20 +355,42 @@ Deno.serve(async (req) => {
       const point = parsePoint(church.location);
       let draft: ChurchImageDraft | null = null;
       if (point) draft = await commonsImage(church, point, until);
-      if (!draft) {
+      if (!draft && !previewOnly.has(church.id)) {
         for (const incidentId of incidentsByChurch.get(church.id) ?? []) {
           draft = await articlePreview(church.id, incidentId, sourcesByIncident.get(incidentId) ?? [], until);
           if (draft) break;
         }
       }
       if (draft) {
-        await upsertRows(client, "church_images", [{
-          ...draft,
-          status: "active",
-          checked_at: new Date().toISOString(),
-        }], "church_id,image_url");
-        written += 1;
+        const existingRows = await selectAll<{ status: string }>(
+          client,
+          "church_images",
+          `?church_id=eq.${encodeURIComponent(church.id)}&image_url=eq.${encodeURIComponent(draft.image_url)}&select=status&limit=1`,
+        );
+        if (existingRows[0]?.status !== "hidden") {
+          await upsertRows(client, "church_images", [{
+            ...draft,
+            status: "active",
+            checked_at: new Date().toISOString(),
+          }], "church_id,image_url");
+          if (draft.kind === "commons" && previewOnly.has(church.id)) {
+            // Give the free Commons photo priority over the earlier article preview.
+            await patchRows(
+              client,
+              "church_images",
+              "?church_id=eq." + encodeURIComponent(church.id) + "&kind=eq.article_preview&status=eq.active",
+              { status: "hidden" },
+            );
+          }
+          written += 1;
+        }
       }
+      await upsertRows(client, "image_attempts", [{
+        church_id: church.id,
+        last_attempt_at: new Date().toISOString(),
+        outcome: draft ? "found" : "none",
+      }], "church_id");
+      lastChurchId = church.id;
       index += 1;
     } catch (error) {
       if (!isBudgetExhausted(error)) throw error;
@@ -322,7 +402,7 @@ Deno.serve(async (req) => {
   await saveCursor(
     client,
     run,
-    { index },
+    { index, lastChurchId, upgrade },
     pending.length,
     written,
     done,

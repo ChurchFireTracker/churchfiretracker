@@ -98,6 +98,7 @@ Apply migrations in this order, then deploy the four Edge Functions with `verify
 4. `supabase/migrations/20270101120000_pipeline_cron.sql`
 5. `supabase/migrations/20270101130000_pipeline_lease.sql`
 6. `supabase/migrations/20270101140000_church_images.sql`
+7. `supabase/migrations/20270101150000_prefer_commons_images.sql`
 
 Apply the lease migration before deploying the Edge Functions that call `claim_pipeline_run`. After the title normalizer change, recompute stored `refs.normalized_title` values with `node supabase/scripts/recompute-normalized-titles.mjs`. That script is not applied automatically.
 
