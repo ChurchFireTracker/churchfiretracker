@@ -7,10 +7,12 @@ export interface PoliteOptions {
   timeoutMs?: number;
   retries?: number;
   minIntervalMs?: number;
+  deadlineMs?: number;
   fetchImpl?: FetchLike;
 }
 
 const lastCall = new Map<string, number>();
+export const MAX_BACKOFF_MS = 10_000;
 
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -22,6 +24,18 @@ function hostKey(url: string): string {
   } catch {
     return url;
   }
+}
+
+export function retryWaitMs(retryAfterHeader: string | null, attempt: number, fallbackBaseMs = 2000): number {
+  const retryAfter = Number(retryAfterHeader);
+  const raw = Number.isFinite(retryAfter) && retryAfter > 0
+    ? retryAfter * 1000
+    : fallbackBaseMs * 2 ** attempt;
+  return Math.min(MAX_BACKOFF_MS, raw);
+}
+
+export function waitExceedsBudget(waitMs: number, deadlineMs?: number, now = Date.now()): boolean {
+  return deadlineMs != null && now + waitMs >= deadlineMs;
 }
 
 export async function politeFetch(
@@ -39,7 +53,12 @@ export async function politeFetch(
   let attempt = 0;
   while (true) {
     const wait = (lastCall.get(key) ?? 0) + minIntervalMs - Date.now();
-    if (wait > 0) await sleep(wait);
+    if (wait > 0) {
+      if (waitExceedsBudget(wait, options.deadlineMs)) {
+        return new Response("retry budget exhausted", { status: 429 });
+      }
+      await sleep(wait);
+    }
 
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -55,10 +74,8 @@ export async function politeFetch(
 
       if (response.status === 429 || response.status === 503) {
         if (attempt >= retries) return response;
-        const retryAfter = Number(response.headers.get("retry-after"));
-        const backoff = Number.isFinite(retryAfter) && retryAfter > 0
-          ? retryAfter * 1000
-          : Math.min(60000, 2000 * 2 ** attempt);
+        const backoff = retryWaitMs(response.headers.get("retry-after"), attempt);
+        if (waitExceedsBudget(backoff, options.deadlineMs)) return response;
         await sleep(backoff);
         attempt += 1;
         continue;
@@ -67,7 +84,9 @@ export async function politeFetch(
     } catch (error) {
       lastCall.set(key, Date.now());
       if (attempt >= retries) throw error;
-      await sleep(Math.min(30000, 1000 * 2 ** attempt));
+      const backoff = retryWaitMs(null, attempt, 1000);
+      if (waitExceedsBudget(backoff, options.deadlineMs)) throw error;
+      await sleep(backoff);
       attempt += 1;
     } finally {
       clearTimeout(timer);

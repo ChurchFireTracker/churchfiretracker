@@ -95,5 +95,8 @@ Apply migrations in this order, then deploy the four Edge Functions with `verify
 2. `supabase/migrations/20270101110500_seed_batch2.sql` (already live; do not re-run)
 3. `supabase/migrations/20270101110510_publish_batch2.sql` (already live; do not re-run)
 4. `supabase/migrations/20270101120000_pipeline_cron.sql`
+5. `supabase/migrations/20270101130000_pipeline_lease.sql`
+
+Apply the lease migration before deploying the Edge Functions that call `claim_pipeline_run`. After the title normalizer change, recompute stored `refs.normalized_title` values with `node supabase/scripts/recompute-normalized-titles.mjs`. That script is not applied automatically.
 
 Do not apply these from CI. The lead applies them with the Supabase tooling.

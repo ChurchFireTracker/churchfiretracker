@@ -15,7 +15,9 @@ export async function resolveGoogleNewsUrl(
     const article = await politeFetch(
       `https://news.google.com/rss/articles/${gid}`,
       { headers: { "User-Agent": BROWSER_UA, Cookie: COOKIE } },
-      fetchImpl ? { minIntervalMs: 800, timeoutMs: 20000, fetchImpl } : { minIntervalMs: 800, timeoutMs: 20000 },
+      fetchImpl
+        ? { minIntervalMs: 800, timeoutMs: 6000, retries: 1, fetchImpl }
+        : { minIntervalMs: 800, timeoutMs: 6000, retries: 1 },
     );
     const html = await article.text();
     const sg = html.match(/data-n-a-sg="([^"]+)"/)?.[1];
@@ -40,7 +42,9 @@ export async function resolveGoogleNewsUrl(
         },
         body,
       },
-      fetchImpl ? { minIntervalMs: 800, timeoutMs: 20000, fetchImpl } : { minIntervalMs: 800, timeoutMs: 20000 },
+      fetchImpl
+        ? { minIntervalMs: 800, timeoutMs: 6000, retries: 1, fetchImpl }
+        : { minIntervalMs: 800, timeoutMs: 6000, retries: 1 },
     );
     const raw = await resolved.text();
     const payload = raw.split("\n\n")[1];

@@ -6,6 +6,7 @@ import {
   deadline,
   edgeEnv,
   patchRows,
+  isSkippedRun,
   resumeOrStart,
   saveCursor,
   selectAll,
@@ -32,7 +33,11 @@ Deno.serve(async (req) => {
     return new Response("unauthorized", { status: 401 });
   }
 
-  const run = await resumeOrStart(client, "archive");
+  const claimed = await resumeOrStart(client, "archive", req);
+  if (isSkippedRun(claimed)) {
+    return Response.json({ ok: true, status: "skipped" });
+  }
+  const run = claimed;
   const sources = await selectAll<{ id: string; url: string }>(
     client,
     "sources",

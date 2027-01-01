@@ -1,10 +1,10 @@
-import { BROWSER_UA } from "./config.ts";
+import { BROWSER_UA, RESOLVE_TIMEOUT_MS } from "./config.ts";
 import { politeFetch } from "./http.ts";
 import { isGoogleNewsUrl } from "./url.ts";
 
 const COOKIE = "CONSENT=YES+cb; SOCS=CAI";
 
-export async function resolveGoogleNewsUrl(link: string): Promise<string> {
+export async function resolveGoogleNewsUrl(link: string, deadlineMs?: number): Promise<string> {
   if (!isGoogleNewsUrl(link)) return link;
   try {
     const gid = new URL(link).pathname.split("/").filter(Boolean).pop();
@@ -12,7 +12,7 @@ export async function resolveGoogleNewsUrl(link: string): Promise<string> {
     const article = await politeFetch(
       `https://news.google.com/rss/articles/${gid}`,
       { headers: { "User-Agent": BROWSER_UA, Cookie: COOKIE } },
-      { minIntervalMs: 800, timeoutMs: 20000 },
+      { minIntervalMs: 800, timeoutMs: RESOLVE_TIMEOUT_MS, retries: 1, deadlineMs },
     );
     const html = await article.text();
     const sg = html.match(/data-n-a-sg="([^"]+)"/)?.[1];
@@ -35,7 +35,7 @@ export async function resolveGoogleNewsUrl(link: string): Promise<string> {
           "f.req": JSON.stringify([[["Fbv4je", inner, null, "generic"]]]),
         }),
       },
-      { minIntervalMs: 800, timeoutMs: 20000 },
+      { minIntervalMs: 800, timeoutMs: RESOLVE_TIMEOUT_MS, retries: 1, deadlineMs },
     );
     const raw = await resolved.text();
     const payload = raw.split("\n\n")[1];
