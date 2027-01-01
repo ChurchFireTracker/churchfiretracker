@@ -94,7 +94,13 @@ export async function continueFunction(
   token: string,
   client: DbClient,
 ): Promise<void> {
-  await politeFetch(`${client.url.replace(/\/$/, "")}/functions/v1/${functionName}`, {
+  // Hand the rest of the run to a fresh invocation without waiting for it to
+  // finish. Waiting (and retrying after the 5 s abort) made every caller time
+  // out while its child kept running and spawned children of its own, which
+  // multiplied invocations until the platform rate-limited them and the chain
+  // died. Each invocation now starts at most one successor, and the request is
+  // kept alive in the background until the successor responds.
+  const request = fetch(`${client.url.replace(/\/$/, "")}/functions/v1/${functionName}`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -102,7 +108,14 @@ export async function continueFunction(
       "User-Agent": USER_AGENT,
     },
     body: "{}",
-  }, { timeoutMs: 5000, retries: 1 });
+  }).then((response) => {
+    if (!response.ok) console.error(`continuation of ${functionName} returned ${response.status}`);
+  }).catch((error) => {
+    console.error(`continuation of ${functionName} failed: ${String(error)}`);
+  });
+  const runtime = (globalThis as { EdgeRuntime?: { waitUntil?: (p: Promise<unknown>) => void } }).EdgeRuntime;
+  if (runtime?.waitUntil) runtime.waitUntil(request);
+  else await request;
 }
 
 export interface RunRow {
