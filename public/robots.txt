@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://churchfiretracker.com/sitemap.xml

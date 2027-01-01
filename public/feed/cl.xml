@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in CL</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2024-11-08T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>Iglesia San Antonio de Padua (2024-10-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_008/"/>
+    <id>https://churchfiretracker.com/incident/inc_008/</id>
+    <updated>2024-11-08T00:00:00Z</updated>
+    <summary>A fire on October 11, 2024 destroyed almost all of the historic Franciscan church of San Antonio de Padua in Iquique. Firefighters traced the origin to an electrical fault on the second floor above the altar dome.</summary>
+  </entry>
+</feed>

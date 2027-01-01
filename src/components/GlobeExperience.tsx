@@ -1,0 +1,313 @@
+"use client";
+
+import dynamic from "next/dynamic";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ControlPanel } from "./ControlPanel";
+import { CountUp } from "./CountUp";
+import { DetailPanel } from "./DetailPanel";
+import { GlobePoster, projectIncident } from "./GlobePoster";
+import { IncidentTable } from "./IncidentTable";
+import { Legend } from "./Legend";
+import { countryName } from "@/lib/countries";
+import {
+  defaultFilters,
+  filterIncidents,
+  filtersFromSearchParams,
+  filtersToSearchParams,
+  uniqueCountries,
+} from "@/lib/filters";
+import { formatIncidentDate } from "@/lib/format";
+import { causeLabel, incidentTypeLabel, SEVERITY_LABELS, OUTCOME_LABELS } from "@/lib/labels";
+import { loadIncidents } from "@/lib/load-incidents";
+import type { Filters, IncidentFeature } from "@/lib/types";
+
+const CesiumGlobe = dynamic(() => import("./CesiumGlobe").then((mod) => mod.CesiumGlobe), {
+  ssr: false,
+});
+
+type Props = {
+  initialIncidents: IncidentFeature[];
+};
+
+export function GlobeExperience({ initialIncidents }: Props) {
+  const searchRef = useRef<HTMLInputElement | null>(null);
+  const [incidents, setIncidents] = useState<IncidentFeature[]>(initialIncidents);
+  const [filters, setFilters] = useState<Filters>(defaultFilters);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [view, setView] = useState<"globe" | "list">("globe");
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const [mountGlobe, setMountGlobe] = useState(false);
+  const [globeReady, setGlobeReady] = useState(false);
+  const [hover, setHover] = useState<{ label: string; x: number; y: number } | null>(null);
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const params = new URLSearchParams(window.location.search);
+      setFilters(filtersFromSearchParams(params));
+      setSelectedId(params.get("incident"));
+      setView(params.get("view") === "list" ? "list" : "globe");
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
+  const requestGlobe = useCallback(() => {
+    setMountGlobe(true);
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    const refresh = () => {
+      loadIncidents()
+        .then((result) => {
+          if (cancelled || result.origin !== "live") return;
+          setIncidents(result.collection.features);
+        })
+        .catch(() => undefined);
+    };
+    const idle = window.requestIdleCallback?.(refresh, { timeout: 2500 });
+    const timer = idle === undefined ? window.setTimeout(refresh, 400) : undefined;
+    return () => {
+      cancelled = true;
+      if (idle !== undefined) window.cancelIdleCallback?.(idle);
+      if (timer !== undefined) window.clearTimeout(timer);
+    };
+  }, []);
+
+  const visible = useMemo(() => filterIncidents(incidents, filters), [incidents, filters]);
+  const selected = incidents.find((item) => item.id === selectedId) ?? null;
+  const countries = useMemo(() => uniqueCountries(incidents), [incidents]);
+  const latest = useMemo(
+    () =>
+      [...incidents].sort((a, b) =>
+        b.properties.incident_date.localeCompare(a.properties.incident_date),
+      )[0] ?? null,
+    [incidents],
+  );
+  const confirmed = incidents.filter((item) => item.properties.cause === "confirmed_criminal").length;
+  const dots = useMemo(
+    () =>
+      visible.flatMap((incident) => {
+        const [lon, lat] = incident.geometry.coordinates;
+        const point = projectIncident(lon, lat);
+        if (!point) return [];
+        return [{ id: incident.id, x: point.x, y: point.y, incidentType: incident.properties.incident_type }];
+      }),
+    [visible],
+  );
+
+  const writeUrl = useCallback(
+    (nextFilters: Filters, incidentId: string | null, nextView = view) => {
+      setFilters(nextFilters);
+      setSelectedId(incidentId);
+      setView(nextView);
+      const params = filtersToSearchParams(nextFilters, incidentId);
+      if (nextView === "list") params.set("view", "list");
+      const query = params.toString();
+      const next = query ? `${window.location.pathname}?${query}` : window.location.pathname;
+      window.history.replaceState(null, "", next);
+    },
+    [view],
+  );
+
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        if (selectedId) writeUrl(filters, null);
+        else if (filtersOpen) setFiltersOpen(false);
+      }
+      if (event.key === "/" && !(event.target instanceof HTMLInputElement)) {
+        event.preventDefault();
+        searchRef.current?.focus();
+      }
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [filters, filtersOpen, selectedId, writeUrl]);
+
+  const chips = activeChips(filters);
+
+  return (
+    <main id="main" className="globe-shell">
+      <section className="hero" aria-labelledby="home-heading">
+        <div className="globe-stage">
+          {view === "globe" ? (
+            <>
+              <GlobePoster dots={dots} faded={globeReady}>
+                {mountGlobe ? (
+                  <CesiumGlobe
+                    incidents={visible}
+                    selectedId={selected?.id ?? null}
+                    onSelect={(id) => writeUrl(filters, id)}
+                    onHover={(label, point) =>
+                      setHover(label && point ? { label, x: point.x, y: point.y } : null)
+                    }
+                    onReady={() => setGlobeReady(true)}
+                  />
+                ) : null}
+              </GlobePoster>
+              {hover ? (
+                <div className="hover-tip" style={{ left: hover.x + 16, top: hover.y + 16 }}>
+                  {hover.label}
+                </div>
+              ) : null}
+            </>
+          ) : (
+            <IncidentTable
+              incidents={visible}
+              headingId="stage-list-heading"
+              onSelect={(id) => writeUrl(filters, id, "list")}
+            />
+          )}
+        </div>
+
+        <div className="hero-copy">
+          <h1 id="home-heading">Church damage, sourced and mapped</h1>
+          <p>
+            A source-backed record of churches damaged or destroyed by fire, vandalism, and other
+            criminal attacks since 2000.
+          </p>
+        </div>
+
+        <div className="stat-strip" aria-label="Headline statistics">
+          <div>
+            <CountUp value={visible.length} />
+            <span>Published incidents</span>
+          </div>
+          <div>
+            <CountUp value={countries.length} />
+            <span>Countries</span>
+          </div>
+          <div>
+            <CountUp value={confirmed} />
+            <span>Confirmed criminal</span>
+          </div>
+          <div>
+            <strong className="stat-number">{latest ? formatIncidentDate(latest.properties.incident_date, latest.properties.date_precision) : "—"}</strong>
+            <small>{latest ? latest.properties.church_name : "No published incident"}</small>
+          </div>
+        </div>
+
+        {!mountGlobe && view === "globe" ? (
+          <button type="button" className="load-globe stage-load" onClick={requestGlobe}>
+            Load 3D globe
+          </button>
+        ) : null}
+
+        <div className="control-dock">
+          <div className="dock-row">
+            <div className="field search-field">
+              <label htmlFor="search">Search church or location</label>
+              <input
+                ref={searchRef}
+                id="search"
+                type="search"
+                value={filters.query}
+                onChange={(event) => writeUrl({ ...filters, query: event.target.value }, selectedId)}
+                autoComplete="off"
+                placeholder="Search church or location"
+              />
+            </div>
+            <button
+              type="button"
+              className="filter-toggle"
+              aria-expanded={filtersOpen}
+              onClick={() => setFiltersOpen((value) => !value)}
+            >
+              {filtersOpen ? "Hide filters" : "Filters"}
+            </button>
+            <div className="view-toggle" role="group" aria-label="View">
+              <button
+                type="button"
+                aria-pressed={view === "globe"}
+                onClick={() => writeUrl(filters, selectedId, "globe")}
+              >
+                Globe
+              </button>
+              <button
+                type="button"
+                aria-pressed={view === "list"}
+                onClick={() => writeUrl(filters, selectedId, "list")}
+              >
+                List
+              </button>
+            </div>
+          </div>
+          {chips.length > 0 ? (
+            <div className="chip-row">
+              {chips.map((chip) => (
+                <button
+                  key={chip.key}
+                  type="button"
+                  className="chip"
+                  onClick={() => writeUrl({ ...filters, [chip.key]: chip.clear }, selectedId)}
+                >
+                  {chip.label}
+                  <span aria-hidden="true"> ×</span>
+                </button>
+              ))}
+            </div>
+          ) : null}
+        </div>
+
+        {view === "globe" ? <Legend /> : null}
+        <ControlPanel
+          open={filtersOpen}
+          filters={filters}
+          countries={countries}
+          onClose={() => setFiltersOpen(false)}
+          onChange={(next) => {
+            const stillVisible =
+              selectedId !== null &&
+              filterIncidents(incidents, next).some((incident) => incident.id === selectedId);
+            writeUrl(next, stillVisible ? selectedId : null);
+          }}
+        />
+        {selected ? (
+          <DetailPanel
+            incident={selected}
+            onClose={() => writeUrl(filters, null, view)}
+          />
+        ) : null}
+        {visible.length === 0 ? (
+          <p className="empty-state">No published incidents match these filters.</p>
+        ) : null}
+      </section>
+
+      <section className="home-list" aria-labelledby="list-heading">
+        <IncidentTable incidents={visible} onSelect={(id) => writeUrl(filters, id, "globe")} />
+      </section>
+    </main>
+  );
+}
+
+function activeChips(
+  filters: Filters,
+): Array<{ key: keyof Filters; label: string; clear: string | number }> {
+  const chips: Array<{ key: keyof Filters; label: string; clear: string | number }> = [];
+  if (filters.country) chips.push({ key: "country", label: countryName(filters.country), clear: "" });
+  if (filters.incidentType) {
+    chips.push({ key: "incidentType", label: incidentTypeLabel(filters.incidentType), clear: "" });
+  }
+  if (filters.cause) {
+    chips.push({ key: "cause", label: causeLabel(filters.cause, filters.incidentType), clear: "" });
+  }
+  if (filters.severity) {
+    chips.push({ key: "severity", label: SEVERITY_LABELS[filters.severity], clear: "" });
+  }
+  if (filters.outcome) {
+    chips.push({ key: "outcome", label: OUTCOME_LABELS[filters.outcome], clear: "" });
+  }
+  return chips;
+}
+
+export function GlobeFallback() {
+  return (
+    <main id="main" className="globe-shell">
+      <section className="hero">
+        <div className="hero-copy">
+          <h1>Church damage, sourced and mapped</h1>
+        </div>
+      </section>
+    </main>
+  );
+}

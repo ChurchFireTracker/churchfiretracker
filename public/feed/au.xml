@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in AU</title>
+  <link href="https://churchfiretracker.com/feed.xml" rel="self"/>
+  <updated>2026-08-19T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/</id>
+  <entry>
+    <title>St Kilian's Church (2026-07-31)</title>
+    <link href="https://churchfiretracker.com/incident/inc_015/"/>
+    <id>https://churchfiretracker.com/incident/inc_015/</id>
+    <updated>2026-08-19T00:00:00Z</updated>
+    <summary>A fire broke out just before 6 a.m. at the rear of St Kilian's Church in Bendigo. Firefighters held the fire to the back of the church; the sacristy was destroyed, while the main body of the church, the altar, tabernacle and organ were not damaged.</summary>
+  </entry>
+</feed>

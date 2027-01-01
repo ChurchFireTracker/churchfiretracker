@@ -1,0 +1,95 @@
+{
+  "license": "CC BY 4.0",
+  "rows": [
+    {
+      "record_id": "inc_014",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_003",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_001",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_005",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_002",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_004",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_013",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_007",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_010",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_006",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_008",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_011",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_015",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_009",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    },
+    {
+      "record_id": "inc_012",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": null
+    }
+  ]
+}
