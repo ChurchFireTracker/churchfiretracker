@@ -1,8 +1,23 @@
 import type { Metadata } from "next";
+import { Newsreader, Source_Sans_3 } from "next/font/google";
+import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import "./globals.css";
 
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-newsreader",
+});
+
+const sourceSans = Source_Sans_3({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-source-sans",
+});
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://churchfiretracker.com"),
   title: {
     default: "ChurchFireTracker",
     template: "%s · ChurchFireTracker",
@@ -10,6 +25,10 @@ export const metadata: Metadata = {
   description:
     "A source-backed record of churches damaged or destroyed by fire, vandalism, and other criminal attacks since 2000.",
   icons: { icon: "/favicon.svg" },
+  openGraph: {
+    type: "website",
+    siteName: "ChurchFireTracker",
+  },
 };
 
 const themeScript = `
@@ -26,7 +45,11 @@ const themeScript = `
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${newsreader.variable} ${sourceSans.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
@@ -36,6 +59,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <SiteHeader />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );

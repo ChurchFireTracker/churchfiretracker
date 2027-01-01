@@ -1,10 +1,10 @@
 import type { Cause, LocationPrecision } from "./types";
 
-const CAUSE_COLORS: Record<Cause, string> = {
-  confirmed_criminal: "#9b1c1c",
-  suspected_criminal: "#9a4d00",
-  accidental: "#0f4c81",
-  undetermined: "#3f4a56",
+export const CAUSE_COLORS: Record<Cause, string> = {
+  confirmed_criminal: "#0072B2",
+  suspected_criminal: "#E69F00",
+  accidental: "#009E73",
+  undetermined: "#7A5195",
 };
 
 function drawShape(
@@ -38,9 +38,7 @@ export function markerDataUrl(cause: Cause, precision: LocationPrecision): strin
   canvas.width = 48;
   canvas.height = 48;
   const ctx = canvas.getContext("2d");
-  if (!ctx) {
-    return "";
-  }
+  if (!ctx) return "";
 
   const cx = 24;
   const cy = 24;
@@ -48,7 +46,7 @@ export function markerDataUrl(cause: Cause, precision: LocationPrecision): strin
     ctx.beginPath();
     ctx.arc(cx, cy, 20, 0, Math.PI * 2);
     ctx.setLineDash([4, 3]);
-    ctx.strokeStyle = "#1b1a17";
+    ctx.strokeStyle = "#1C1917";
     ctx.lineWidth = 2;
     ctx.stroke();
     ctx.setLineDash([]);
@@ -60,7 +58,6 @@ export function markerDataUrl(cause: Cause, precision: LocationPrecision): strin
   ctx.lineWidth = 2;
   ctx.strokeStyle = "#ffffff";
   ctx.stroke();
-
   return canvas.toDataURL();
 }
 
@@ -69,15 +66,13 @@ export function clusterDataUrl(count: number): string {
   canvas.width = 48;
   canvas.height = 48;
   const ctx = canvas.getContext("2d");
-  if (!ctx) {
-    return "";
-  }
+  if (!ctx) return "";
   ctx.beginPath();
   ctx.arc(24, 24, 18, 0, Math.PI * 2);
-  ctx.fillStyle = "#1b1a17";
+  ctx.fillStyle = "#1c1917";
   ctx.fill();
-  ctx.lineWidth = 3;
-  ctx.strokeStyle = "#f4f1ea";
+  ctx.lineWidth = 2;
+  ctx.strokeStyle = "#f6f4ef";
   ctx.stroke();
   ctx.fillStyle = "#ffffff";
   ctx.font = "bold 16px sans-serif";

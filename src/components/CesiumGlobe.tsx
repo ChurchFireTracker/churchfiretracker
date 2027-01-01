@@ -150,6 +150,9 @@ export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
         id: incident.id,
         name: incident.properties.church_name,
         position: Cesium.Cartesian3.fromDegrees(lon, lat),
+        properties: {
+          cause: incident.properties.cause,
+        },
         billboard: {
           image: markerDataUrl(incident.properties.cause, incident.properties.location_precision),
           verticalOrigin: Cesium.VerticalOrigin.CENTER,
@@ -180,7 +183,7 @@ export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
   return (
     <div
       ref={containerRef}
-      className="cesium-host"
+      className={`cesium-host${ready ? " is-ready" : ""}`}
       role="application"
       aria-label="Interactive globe of published church damage incidents"
     />

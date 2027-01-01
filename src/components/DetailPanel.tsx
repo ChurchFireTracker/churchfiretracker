@@ -13,6 +13,7 @@ import {
 } from "@/lib/labels";
 import { hasHistory } from "@/lib/validate";
 import type { IncidentFeature } from "@/lib/types";
+import { SourceStrength } from "./SourceStrength";
 
 type Props = {
   incident: IncidentFeature;
@@ -34,6 +35,9 @@ export function DetailPanel({ incident, onClose }: Props) {
         Close
       </button>
       <h2 id="detail-title">{props.church_name}</h2>
+      <p>
+        <a href={`/incident/${props.id}/`}>Open shareable incident page</a>
+      </p>
       <p className="type-label">{incidentTypeLabel(props.incident_type)}</p>
       <p>{location}</p>
       <p className="muted">{LOCATION_PRECISION_LABELS[props.location_precision]}</p>
@@ -77,6 +81,8 @@ export function DetailPanel({ incident, onClose }: Props) {
         <h3>Description</h3>
         <p>{props.description}</p>
       </section>
+
+      <SourceStrength sources={props.sources} />
 
       {props.data_notes ? (
         <section className="notes">

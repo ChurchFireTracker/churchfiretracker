@@ -11,40 +11,39 @@ import {
 } from "@/lib/labels";
 import type { Filters } from "@/lib/types";
 import { CAUSES, INCIDENT_TYPES, OUTCOMES, SEVERITIES } from "@/lib/types";
+import { defaultFilters } from "@/lib/filters";
 
 type Props = {
+  open: boolean;
   filters: Filters;
   countries: string[];
-  resultCount: number;
-  totalCount: number;
-  open: boolean;
-  onToggle: () => void;
+  onClose: () => void;
   onChange: (next: Filters) => void;
 };
 
-export function FilterBar({
-  filters,
-  countries,
-  resultCount,
-  totalCount,
-  open,
-  onToggle,
-  onChange,
-}: Props) {
+export function ControlPanel({ open, filters, countries, onClose, onChange }: Props) {
   const maxYear = currentYear();
 
   function update<K extends keyof Filters>(key: K, value: Filters[K]) {
     onChange({ ...filters, [key]: value });
   }
 
+  if (!open) return null;
+
   return (
     <form
-      className={`toolbar${open ? " filters-open" : ""}`}
-      onSubmit={(event) => event.preventDefault()}
+      className="control-panel"
       aria-label="Incident filters"
+      onSubmit={(event) => event.preventDefault()}
     >
-      <div className="toolbar-row">
-        <div className="field" style={{ flex: 1, minWidth: "14rem" }}>
+      <div className="chip-row">
+        <h2 className="serif">Filters</h2>
+        <button type="button" className="icon-button" onClick={onClose}>
+          Close
+        </button>
+      </div>
+      <div className="control-grid">
+        <div className="field">
           <label htmlFor="search">Search church or location</label>
           <input
             id="search"
@@ -54,46 +53,28 @@ export function FilterBar({
             autoComplete="off"
           />
         </div>
-        <button type="button" className="filter-toggle" onClick={onToggle} aria-expanded={open}>
-          {open ? "Hide filters" : "Filters"}
-        </button>
-        <p className="muted" aria-live="polite">
-          {resultCount} of {totalCount} incidents
-        </p>
-      </div>
-      <div className="toolbar-row filters-advanced">
-        <fieldset className="field">
-          <legend>Year range</legend>
-          <div className="year-range">
-            <label htmlFor="year-from">From</label>
-            <input
-              id="year-from"
-              type="number"
-              min={2000}
-              max={filters.yearTo}
-              value={filters.yearFrom}
-              onChange={(event) => update("yearFrom", Number(event.target.value))}
-            />
-            <label htmlFor="year-to">To</label>
-            <input
-              id="year-to"
-              type="number"
-              min={filters.yearFrom}
-              max={maxYear}
-              value={filters.yearTo}
-              onChange={(event) => update("yearTo", Number(event.target.value))}
-            />
-          </div>
-          <label htmlFor="year-slider">Timeline through {filters.yearTo}</label>
+        <div className="field">
+          <label htmlFor="year-from">From year</label>
           <input
-            id="year-slider"
-            type="range"
+            id="year-from"
+            type="number"
             min={2000}
+            max={filters.yearTo}
+            value={filters.yearFrom}
+            onChange={(event) => update("yearFrom", Number(event.target.value))}
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="year-to">To year</label>
+          <input
+            id="year-to"
+            type="number"
+            min={filters.yearFrom}
             max={maxYear}
             value={filters.yearTo}
             onChange={(event) => update("yearTo", Number(event.target.value))}
           />
-        </fieldset>
+        </div>
         <div className="field">
           <label htmlFor="country">Country</label>
           <select
@@ -176,6 +157,9 @@ export function FilterBar({
             ))}
           </select>
         </div>
+        <button type="button" className="icon-button" onClick={() => onChange(defaultFilters())}>
+          Clear filters
+        </button>
       </div>
     </form>
   );
