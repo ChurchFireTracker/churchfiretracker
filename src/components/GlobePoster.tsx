@@ -22,16 +22,21 @@ export function GlobePoster({ dots, faded, children }: Props) {
           <source srcSet="/globe/poster.webp" type="image/webp" />
           <img
             src="/globe/poster.webp"
-            width={1400}
-            height={1400}
+            width={1920}
+            height={1080}
             alt="Globe showing published church damage incidents"
             fetchPriority="high"
             decoding="async"
           />
         </picture>
-        <svg className="globe-dots" viewBox="0 0 1400 1400" aria-hidden="true">
+        <svg
+          className="globe-dots"
+          viewBox="0 0 1920 1080"
+          preserveAspectRatio="xMidYMid slice"
+          aria-hidden="true"
+        >
           {dots.map((dot) => (
-            <circle key={dot.id} cx={dot.x} cy={dot.y} r="11" className={`dot-${dot.incidentType}`} />
+            <circle key={dot.id} cx={dot.x} cy={dot.y} r="9" className={`dot-${dot.incidentType}`} />
           ))}
         </svg>
         {children}
@@ -50,6 +55,6 @@ export function projectIncident(lon: number, lat: number): { x: number; y: numbe
   if (cosC < 0) return null;
   const x = Math.cos(phi) * Math.sin(lambda - lon0);
   const y = Math.cos(lat0) * Math.sin(phi) - Math.sin(lat0) * Math.cos(phi) * Math.cos(lambda - lon0);
-  const radius = 1400 * 0.38;
-  return { x: 700 + x * radius, y: 700 - y * radius };
+  const radius = 620;
+  return { x: 960 + x * radius, y: 560 - y * radius };
 }

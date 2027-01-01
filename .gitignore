@@ -7,6 +7,7 @@ out/
 
 # generated Cesium static assets
 public/cesium/
+public/globe/dark-earth/
 
 # env
 .env

@@ -9,7 +9,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <Link className="footer-brand" href="/">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/logo-96.png" width={40} height={40} alt="" />
+        <img src="/brand/mark-small.svg" width={36} height={36} alt="" />
         <span className="brand-word">ChurchFireTracker</span>
       </Link>
       <p>

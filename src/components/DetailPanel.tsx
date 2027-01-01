@@ -35,12 +35,16 @@ export function DetailPanel({ incident, onClose }: Props) {
 
   return (
     <aside className="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
-      <button type="button" className="icon-button" onClick={onClose}>
-        Close
+      <button type="button" className="detail-close" onClick={onClose} aria-label="Close">
+        <span aria-hidden="true">×</span>
       </button>
+      <div className="detail-hero" aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/globe/poster.webp" alt="" />
+      </div>
       <p className="detail-kicker">{formatIncidentDate(props.incident_date, props.date_precision)}</p>
       <h2 id="detail-title">{props.church_name}</h2>
-      <p>{location}</p>
+      <p className="detail-place">{location}</p>
       <p>
         <span className="type-label">{incidentTypeLabel(props.incident_type)}</span>
         <span className={`severity-badge severity-${props.severity}`}>

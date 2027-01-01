@@ -19,7 +19,7 @@ export function SiteHeader() {
     <header className="site-header">
       <Link className="brand" href="/">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/logo-96.png" width={48} height={48} alt="" />
+        <img src="/brand/mark-small.svg" width={36} height={36} alt="" />
         <span className="brand-word">ChurchFireTracker</span>
       </Link>
       <nav className="nav" aria-label="Primary">
