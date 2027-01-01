@@ -9,6 +9,12 @@ import { LANGUAGE_EDITIONS, gdeltQuery, googleNewsUrl } from "./queries.ts";
 import { parseRss } from "./rss.ts";
 import { scoreCandidate } from "./score.ts";
 import { ewktPoint, patchRows, selectAll, upsertRows, type SupabaseClient } from "./supabase.ts";
+import {
+  isSyndicationDuplicate,
+  storedNormalizedTitle,
+  syndicationWindowStart,
+  withNormalizedTitle,
+} from "./title-dedupe.ts";
 import { isGoogleNewsUrl, normalizeUrl, urlHash } from "./url.ts";
 
 export interface RawHit {
@@ -331,10 +337,33 @@ export async function upsertCandidates(
     "candidates",
     "?select=url_hash,status",
   );
+  const recent = await selectAll<{ title: string | null; refs: Record<string, unknown> | null }>(
+    client,
+    "candidates",
+    `?select=title,refs&first_seen_at=gte.${encodeURIComponent(syndicationWindowStart())}`,
+  );
   const known = new Map(existing.map((row) => [row.url_hash, row.status]));
+  const knownTitles = new Set<string>();
+  for (const row of recent) {
+    const normalized = storedNormalizedTitle(row.title, row.refs);
+    if (normalized) knownTitles.add(normalized);
+  }
   const inserts = drafts
     .filter((draft) => !known.has(draft.url_hash))
-    .map(({ lat: _lat, lon: _lon, ...row }) => row);
+    .map(({ lat: _lat, lon: _lon, ...row }) => {
+      const duplicate = isSyndicationDuplicate(row.title, knownTitles);
+      const refs = withNormalizedTitle(
+        row.refs && typeof row.refs === "object" ? row.refs as Record<string, unknown> : null,
+        row.title,
+      );
+      const normalized = typeof refs.normalized_title === "string" ? refs.normalized_title : "";
+      if (normalized) knownTitles.add(normalized);
+      return {
+        ...row,
+        refs,
+        status: duplicate ? "duplicate" as const : row.status,
+      };
+    });
   await upsertRows(client, "candidates", inserts, "url_hash");
 
   for (const draft of drafts) {
