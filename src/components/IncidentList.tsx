@@ -1,6 +1,7 @@
 "use client";
 
 import { formatIncidentDate } from "@/lib/format";
+import { incidentTypeLabel } from "@/lib/labels";
 import type { IncidentFeature } from "@/lib/types";
 
 type Props = {
@@ -20,6 +21,8 @@ export function IncidentList({ incidents, onSelect }: Props) {
             <li key={incident.id}>
               <button type="button" onClick={() => onSelect(incident.id)}>
                 {incident.properties.church_name}
+                {", "}
+                {incidentTypeLabel(incident.properties.incident_type)}
                 {", "}
                 {formatIncidentDate(
                   incident.properties.incident_date,

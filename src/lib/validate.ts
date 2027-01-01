@@ -4,6 +4,7 @@ import type {
   IncidentCollection,
   IncidentFeature,
   IncidentSource,
+  IncidentType,
   LocationPrecision,
   Outcome,
   Severity,
@@ -12,11 +13,13 @@ import type {
 import {
   CAUSES,
   DATE_PRECISIONS,
+  INCIDENT_TYPES,
   LOCATION_PRECISIONS,
   OUTCOMES,
   SEVERITIES,
   SOURCE_TYPES,
 } from "./types";
+import { accidentalAllowed } from "./labels";
 
 function isOneOf<T extends string>(value: unknown, allowed: readonly T[]): value is T {
   return typeof value === "string" && (allowed as readonly string[]).includes(value);
@@ -82,7 +85,9 @@ export function parseIncidentFeature(value: unknown): IncidentFeature | null {
   if (!id || !churchId || !churchName || !country || !incidentDate || !description) {
     return null;
   }
+  if (!isOneOf(props.incident_type, INCIDENT_TYPES)) return null;
   if (!isOneOf(props.cause, CAUSES)) return null;
+  if (props.cause === "accidental" && !accidentalAllowed(props.incident_type)) return null;
   if (!isOneOf(props.severity, SEVERITIES)) return null;
   if (!isOneOf(props.outcome, OUTCOMES)) return null;
   if (!isOneOf(props.location_precision, LOCATION_PRECISIONS)) return null;
@@ -110,6 +115,7 @@ export function parseIncidentFeature(value: unknown): IncidentFeature | null {
       location_precision: props.location_precision as LocationPrecision,
       incident_date: incidentDate,
       date_precision: props.date_precision as DatePrecision,
+      incident_type: props.incident_type as IncidentType,
       description,
       cause: props.cause as Cause,
       severity: props.severity as Severity,

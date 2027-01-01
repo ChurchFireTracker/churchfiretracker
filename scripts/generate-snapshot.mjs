@@ -96,6 +96,17 @@ function snapshotFromSeed() {
         })
         .sort((a, b) => a.id.localeCompare(b.id));
 
+      if (!incident.incident_type) {
+        throw new Error(`${incident.id} is missing incident_type`);
+      }
+      if (
+        incident.cause === "accidental" &&
+        incident.incident_type !== "fire" &&
+        incident.incident_type !== "explosion"
+      ) {
+        throw new Error(`${incident.id} cannot be accidental for type ${incident.incident_type}`);
+      }
+
       const supports = new Set(incidentSources.flatMap((source) => source.supports));
       for (const field of ["description", "cause", "severity"]) {
         if (!supports.has(field)) {
@@ -121,6 +132,7 @@ function snapshotFromSeed() {
           location_precision: church.location_precision,
           incident_date: incident.incident_date,
           date_precision: incident.date_precision,
+          incident_type: incident.incident_type,
           description: incident.description,
           cause: incident.cause,
           severity: incident.severity,

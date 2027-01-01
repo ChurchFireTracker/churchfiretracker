@@ -10,55 +10,74 @@ export default function MethodologyPage() {
     <main id="main" className="page">
       <h1>Methodology</h1>
       <p className="lede">
-        ChurchFireTracker records published, source-backed facts about fires that damaged or
-        destroyed churches. This page describes the rules used to include, classify, and publish
-        those records.
+        ChurchFireTracker records published, source-backed facts about churches damaged or destroyed
+        by fire, vandalism, and other criminal attacks. This page describes the rules used to
+        include, classify, and publish those records.
       </p>
 
       <h2>Inclusion criteria</h2>
       <p>A record may be included when all of the following are true:</p>
       <ul>
         <li>The building is a Christian place of worship, including a former or unused church.</li>
-        <li>The event is a fire that damaged or destroyed that building.</li>
-        <li>The fire occurred on or after 1 January 2000.</li>
+        <li>The incident occurred on or after 1 January 2000.</li>
+        <li>
+          The building was damaged or destroyed by fire from any cause, or physically damaged or
+          destroyed by a deliberate criminal act.
+        </li>
         <li>The record is supported by sources that can be cited.</li>
+      </ul>
+      <p>Criminal acts in scope are:</p>
+      <ul>
+        <li>Explosion or an explosive device</li>
+        <li>Vandalism, including damage to altars, statues, tabernacles, windows, and graffiti</li>
+        <li>Break-in or theft that damages the building or its fixtures</li>
       </ul>
       <p>
         Church halls and rectories are outside the current scope, even when they stand on the same
-        site as a church.
+        site as a church. Incidents with no physical damage, such as threats or hoaxes, are
+        excluded.
       </p>
 
       <h2>Cause classification</h2>
       <ul>
         <li>
-          <strong>Confirmed arson</strong> requires an official finding or a conviction.
+          <strong>Confirmed criminal act</strong> requires an official finding, a charge-backed
+          determination, or a conviction. For fires, the public label is confirmed arson.
         </li>
         <li>
-          <strong>Suspected arson</strong> requires police, fire officials, or prosecutors to say
-          that the fire was arson. Media speculation is not enough.
+          <strong>Suspected criminal act</strong> requires police, fire officials, or prosecutors to
+          say so. For fires, the public label is suspected arson. Media speculation is not enough.
         </li>
         <li>
-          <strong>Accidental</strong> requires an official determination that the fire was
-          accidental.
+          <strong>Accidental</strong> requires an official determination and applies only to fire
+          and explosion.
         </li>
         <li>
           <strong>Undetermined</strong> is used when none of the rules above is met.
         </li>
       </ul>
+      <p>
+        Vandalism and break-ins are criminal by nature, but they are still classified by what
+        authorities have stated.
+      </p>
 
       <h2>Severity</h2>
       <ul>
         <li>
           <strong>Total loss</strong> means the church building was destroyed or left unrestorable
-          as a place of worship without reconstruction.
+          as a place of worship without reconstruction. Examples include a fire that guts the
+          building, or an explosion that collapses the structure.
         </li>
         <li>
           <strong>Major damage</strong> means substantial structural or interior damage that left
-          the building unusable for a period, without amounting to total loss.
+          the building unusable for a period, without amounting to total loss. Examples include a
+          fire that destroys the roof while walls remain, or vandalism that wrecks the sanctuary
+          interior.
         </li>
         <li>
           <strong>Minor damage</strong> means limited damage, with the main worship space largely
-          intact or quickly returned to use.
+          intact or quickly returned to use. Examples include a contained fire in a side room, or
+          broken windows and damaged fixtures after a break-in.
         </li>
       </ul>
       <p>
@@ -110,8 +129,9 @@ export default function MethodologyPage() {
       <h2>Public change log</h2>
       <p>
         Changes to published incidents are recorded in a public change log. The initial seed set of
-        15 incidents was published after linked sources were checked for support of description,
-        cause, and severity. Later corrections will be logged with the field changed and the reason.
+        15 fire incidents was published after linked sources were checked for support of
+        description, cause, and severity. Later corrections will be logged with the field changed
+        and the reason.
       </p>
 
       <h2>Known coverage gaps</h2>
@@ -122,8 +142,12 @@ export default function MethodologyPage() {
         </li>
         <li>Minor fires are under-reported relative to fires that destroy a building.</li>
         <li>
-          The initial public dataset is small. Absence from the map is not evidence that no fire
-          occurred.
+          Minor vandalism is heavily under-reported. The dataset prioritizes verifiable major
+          incidents first.
+        </li>
+        <li>
+          The initial public dataset is small and currently consists of fire incidents. Absence from
+          the map is not evidence that no incident occurred.
         </li>
       </ul>
 

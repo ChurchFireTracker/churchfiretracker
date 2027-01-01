@@ -30,10 +30,27 @@ test("published snapshot contains the 15 seed incidents with sources", () => {
     "inc_015",
   ]);
 
+  const causes = {};
+  for (const feature of collection.features) {
+    causes[feature.properties.cause] = (causes[feature.properties.cause] || 0) + 1;
+  }
+  assert.deepEqual(causes, {
+    confirmed_criminal: 6,
+    suspected_criminal: 2,
+    accidental: 5,
+    undetermined: 2,
+  });
+
   for (const feature of collection.features) {
     const props = feature.properties;
     assert.equal(feature.geometry.type, "Point");
     assert.ok(props.church_name);
+    assert.equal(props.incident_type, "fire");
+    assert.ok(
+      ["confirmed_criminal", "suspected_criminal", "accidental", "undetermined"].includes(
+        props.cause,
+      ),
+    );
     assert.ok(props.description);
     assert.ok(props.sources.length > 0);
     const supports = new Set(props.sources.flatMap((source) => source.supports));

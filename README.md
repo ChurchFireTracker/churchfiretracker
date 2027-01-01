@@ -1,10 +1,10 @@
 # ChurchFireTracker
 
-ChurchFireTracker is an open-source, transparent, source-backed tracker of churches damaged or destroyed by fire since 2000. The public site is an interactive globe: each published incident has a short factual description, classification, investigation outcome, and the sources that support it.
+ChurchFireTracker is an open-source, transparent tracker of churches damaged or destroyed since 2000. A source-backed record of churches damaged or destroyed by fire, vandalism, and other criminal attacks since 2000. The public site is an interactive globe: each published incident has a short factual description, classification, investigation outcome, and the sources that support it.
 
 Live site: [churchfiretracker.com](https://churchfiretracker.com)
 
-The dataset is small and incomplete. Absence from the map is not evidence that no fire occurred. See [methodology](src/app/methodology/page.tsx) for inclusion and classification rules.
+The dataset is small and incomplete. Absence from the map is not evidence that no incident occurred. See [methodology](src/app/methodology/page.tsx) for inclusion and classification rules.
 
 ## Setup
 
@@ -46,11 +46,13 @@ Applied schema lives in `supabase/migrations/`. Public readers see only publishe
 
 - `sources`: publisher, title, URL, optional archive URL, type, date
 - `churches`: name, location, precision, optional sourced history
-- `incidents`: date and precision, description, cause, severity, outcome, data notes, status
+- `incidents`: date and precision, incident type, description, cause, severity, outcome, data notes, status
 - `incident_sources`: which fields each source supports
 - `change_log`: public history of published incident changes
 
-Cause: `confirmed_arson`, `suspected_arson`, `accidental`, `undetermined`  
+Incident type: `fire`, `explosion`, `vandalism`, `break_in_theft`  
+Cause: `confirmed_criminal`, `suspected_criminal`, `accidental`, `undetermined`
+
 Severity: `total_loss`, `major_damage`, `minor_damage`  
 Outcome: `arrested`, `charged`, `convicted`, `acquitted`, `charges_dropped`, `no_charges`, `unknown`
 

@@ -182,7 +182,7 @@ export function CesiumGlobe({ incidents, selectedId, onSelect }: Props) {
       ref={containerRef}
       className="cesium-host"
       role="application"
-      aria-label="Interactive globe of published church fire incidents"
+      aria-label="Interactive globe of published church damage incidents"
     />
   );
 }

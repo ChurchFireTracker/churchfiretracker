@@ -1,8 +1,8 @@
 import type { Cause, LocationPrecision } from "./types";
 
 const CAUSE_COLORS: Record<Cause, string> = {
-  confirmed_arson: "#9b1c1c",
-  suspected_arson: "#9a4d00",
+  confirmed_criminal: "#9b1c1c",
+  suspected_criminal: "#9a4d00",
   accidental: "#0f4c81",
   undetermined: "#3f4a56",
 };
@@ -15,13 +15,13 @@ function drawShape(
   size: number,
 ) {
   ctx.beginPath();
-  if (cause === "confirmed_arson") {
+  if (cause === "confirmed_criminal") {
     ctx.moveTo(cx, cy - size);
     ctx.lineTo(cx + size, cy);
     ctx.lineTo(cx, cy + size);
     ctx.lineTo(cx - size, cy);
     ctx.closePath();
-  } else if (cause === "suspected_arson") {
+  } else if (cause === "suspected_criminal") {
     ctx.moveTo(cx, cy - size);
     ctx.lineTo(cx + size, cy + size);
     ctx.lineTo(cx - size, cy + size);

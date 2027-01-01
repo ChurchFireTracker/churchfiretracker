@@ -3,7 +3,8 @@
 import { countryName } from "@/lib/countries";
 import { formatAsOfDate, formatIncidentDate, formatLocation } from "@/lib/format";
 import {
-  CAUSE_LABELS,
+  causeLabel,
+  incidentTypeLabel,
   LOCATION_PRECISION_LABELS,
   OUTCOME_LABELS,
   SEVERITY_LABELS,
@@ -33,6 +34,7 @@ export function DetailPanel({ incident, onClose }: Props) {
         Close
       </button>
       <h2 id="detail-title">{props.church_name}</h2>
+      <p className="type-label">{incidentTypeLabel(props.incident_type)}</p>
       <p>{location}</p>
       <p className="muted">{LOCATION_PRECISION_LABELS[props.location_precision]}</p>
       {props.location_precision !== "exact" ? (
@@ -44,6 +46,10 @@ export function DetailPanel({ incident, onClose }: Props) {
 
       <dl className="meta-list">
         <div>
+          <dt>Incident type</dt>
+          <dd>{incidentTypeLabel(props.incident_type)}</dd>
+        </div>
+        <div>
           <dt>Incident date</dt>
           <dd>
             {formatIncidentDate(props.incident_date, props.date_precision)}
@@ -52,7 +58,7 @@ export function DetailPanel({ incident, onClose }: Props) {
         </div>
         <div>
           <dt>Cause</dt>
-          <dd>{CAUSE_LABELS[props.cause]}</dd>
+          <dd>{causeLabel(props.cause, props.incident_type)}</dd>
         </div>
         <div>
           <dt>Severity</dt>

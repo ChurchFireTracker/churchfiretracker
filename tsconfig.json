@@ -31,5 +31,5 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
   ],
-  "exclude": ["node_modules", "out", "public/cesium"]
+  "exclude": ["node_modules", "out", "public/cesium", "tests"]
 }

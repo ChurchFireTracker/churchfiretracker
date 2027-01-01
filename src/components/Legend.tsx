@@ -1,15 +1,15 @@
-import { CAUSE_LABELS, CAUSE_SHAPES } from "@/lib/labels";
+import { causeLabel, CAUSE_SHAPES } from "@/lib/labels";
 import { CAUSES } from "@/lib/types";
 
 function CauseIcon({ cause }: { cause: (typeof CAUSES)[number] }) {
-  if (cause === "confirmed_arson") {
+  if (cause === "confirmed_criminal") {
     return (
       <svg className="swatch" viewBox="0 0 16 16" aria-hidden="true">
         <polygon points="8,1 15,8 8,15 1,8" fill="var(--cause-confirmed)" />
       </svg>
     );
   }
-  if (cause === "suspected_arson") {
+  if (cause === "suspected_criminal") {
     return (
       <svg className="swatch" viewBox="0 0 16 16" aria-hidden="true">
         <polygon points="8,1 15,15 1,15" fill="var(--cause-suspected)" />
@@ -39,7 +39,7 @@ export function Legend() {
           <li key={cause}>
             <CauseIcon cause={cause} />
             <span>
-              {CAUSE_LABELS[cause]} ({CAUSE_SHAPES[cause].toLowerCase()})
+              {causeLabel(cause)} ({CAUSE_SHAPES[cause].toLowerCase()})
             </span>
           </li>
         ))}

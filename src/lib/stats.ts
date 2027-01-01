@@ -1,8 +1,8 @@
 import { countryName } from "./countries";
 import { incidentYear } from "./filters";
-import { CAUSE_LABELS, OUTCOME_LABELS, SEVERITY_LABELS } from "./labels";
-import type { Cause, IncidentFeature, Outcome, Severity } from "./types";
-import { CAUSES, OUTCOMES, SEVERITIES } from "./types";
+import { causeLabel, incidentTypeLabel, OUTCOME_LABELS, SEVERITY_LABELS } from "./labels";
+import type { Cause, IncidentFeature, IncidentType, Outcome, Severity } from "./types";
+import { CAUSES, INCIDENT_TYPES, OUTCOMES, SEVERITIES } from "./types";
 
 export type CountRow = {
   key: string;
@@ -36,11 +36,22 @@ export function countsByCountry(features: IncidentFeature[]): CountRow[] {
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
+export function countsByType(features: IncidentFeature[]): CountRow[] {
+  const counts = countBy(features, (feature) => feature.properties.incident_type);
+  return INCIDENT_TYPES.map((incidentType: IncidentType) => ({
+    key: incidentType,
+    label: incidentTypeLabel(incidentType),
+    count: counts.get(incidentType) ?? 0,
+  }));
+}
+
 export function countsByCause(features: IncidentFeature[]): CountRow[] {
   const counts = countBy(features, (feature) => feature.properties.cause);
+  const types = new Set(features.map((feature) => feature.properties.incident_type));
+  const labelType = types.size === 1 ? [...types][0] : "";
   return CAUSES.map((cause: Cause) => ({
     key: cause,
-    label: CAUSE_LABELS[cause],
+    label: causeLabel(cause, labelType),
     count: counts.get(cause) ?? 0,
   }));
 }

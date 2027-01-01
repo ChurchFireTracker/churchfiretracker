@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s · ChurchFireTracker",
   },
   description:
-    "An open, source-backed tracker of churches damaged or destroyed by fire since 2000.",
+    "A source-backed record of churches damaged or destroyed by fire, vandalism, and other criminal attacks since 2000.",
   icons: { icon: "/favicon.svg" },
 };
 

@@ -322,6 +322,15 @@ summary:focus-visible {
   margin-top: 0;
 }
 
+.type-label {
+  display: inline-block;
+  margin: 0.35rem 0;
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
 .meta-list {
   display: grid;
   gap: 0.55rem;

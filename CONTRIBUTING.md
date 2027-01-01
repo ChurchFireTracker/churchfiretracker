@@ -23,9 +23,10 @@ History notes and year-built notes are published only when a history source is a
 
 ## Classification reminders
 
-- Confirmed arson needs an official finding or conviction.
-- Suspected arson needs police, fire officials, or prosecutors to say so.
-- Accidental needs an official determination.
+- Confirmed criminal act needs an official finding, charge-backed determination, or conviction.
+- Suspected criminal act needs police, fire officials, or prosecutors to say so.
+- Accidental needs an official determination and applies only to fire and explosion.
 - Everything else is undetermined.
+- Include the incident type: fire, explosion, vandalism, or break-in / theft.
 
 See `docs/DATA_RULES.md` and the methodology page for the full rules.

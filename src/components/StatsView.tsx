@@ -7,6 +7,7 @@ import {
   countsByCountry,
   countsByOutcome,
   countsBySeverity,
+  countsByType,
   countsByYear,
   type CountRow,
 } from "@/lib/stats";
@@ -61,6 +62,7 @@ export function StatsView() {
 
   const years = useMemo(() => countsByYear(incidents), [incidents]);
   const countries = useMemo(() => countsByCountry(incidents), [incidents]);
+  const types = useMemo(() => countsByType(incidents), [incidents]);
   const causes = useMemo(() => countsByCause(incidents), [incidents]);
   const severities = useMemo(() => countsBySeverity(incidents), [incidents]);
   const outcomes = useMemo(() => countsByOutcome(incidents), [incidents]);
@@ -78,6 +80,7 @@ export function StatsView() {
       </p>
       <ChartTable title="Incidents by year" rows={years} />
       <ChartTable title="Incidents by country" rows={countries} />
+      <ChartTable title="Incidents by type" rows={types} />
       <ChartTable title="Incidents by cause" rows={causes} />
       <ChartTable title="Incidents by severity" rows={severities} />
       <ChartTable title="Incidents by outcome" rows={outcomes} />

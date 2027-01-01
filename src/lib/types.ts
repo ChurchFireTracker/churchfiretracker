@@ -1,4 +1,10 @@
-export const CAUSES = ["confirmed_arson", "suspected_arson", "accidental", "undetermined"] as const;
+export const INCIDENT_TYPES = ["fire", "explosion", "vandalism", "break_in_theft"] as const;
+export const CAUSES = [
+  "confirmed_criminal",
+  "suspected_criminal",
+  "accidental",
+  "undetermined",
+] as const;
 export const SEVERITIES = ["total_loss", "major_damage", "minor_damage"] as const;
 export const OUTCOMES = [
   "arrested",
@@ -27,6 +33,7 @@ export const SUPPORT_FIELDS = [
   "history",
 ] as const;
 
+export type IncidentType = (typeof INCIDENT_TYPES)[number];
 export type Cause = (typeof CAUSES)[number];
 export type Severity = (typeof SEVERITIES)[number];
 export type Outcome = (typeof OUTCOMES)[number];
@@ -58,6 +65,7 @@ export type IncidentProperties = {
   location_precision: LocationPrecision;
   incident_date: string;
   date_precision: DatePrecision;
+  incident_type: IncidentType;
   description: string;
   cause: Cause;
   severity: Severity;
@@ -91,6 +99,7 @@ export type Filters = {
   yearFrom: number;
   yearTo: number;
   country: string;
+  incidentType: IncidentType | "";
   cause: Cause | "";
   severity: Severity | "";
   outcome: Outcome | "";

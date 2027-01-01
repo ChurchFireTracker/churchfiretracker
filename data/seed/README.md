@@ -14,8 +14,8 @@ Draft seed data: 15 church fire incidents from 2015 to 2026 in 11 countries (Fra
 1. Candidate incidents were chosen to cover several continents and a mix of causes (confirmed arson, suspected arson, accidental, undetermined) and severities.
 2. Each incident was checked against at least one strong source: an official or court statement where available (U.S. Department of Justice, German Federal Court of Justice, New Zealand Police), otherwise major or established news outlets reporting official findings.
 3. Cause, severity and outcome follow the project rules:
-   - `confirmed_arson` only with a conviction, guilty plea or court finding.
-   - `suspected_arson` only where police or prosecutors allege arson (here, an arson charge).
+   - `confirmed_criminal` only with a conviction, guilty plea or court finding.
+   - `suspected_criminal` only where police or prosecutors allege arson (here, an arson charge).
    - `accidental` only where fire officials or prosecutors made that determination.
    - `undetermined` otherwise.
 4. `outcome_as_of` is the publication date of the latest source reviewed that confirms the outcome. Where no source states an investigative outcome, the outcome is `unknown`, even for accidental fires.
@@ -27,7 +27,7 @@ Draft seed data: 15 church fire incidents from 2015 to 2026 in 11 countries (Fra
 ## Per-incident uncertainties
 
 - **inc_001 Notre-Dame de Paris (FR, 2019-04-15):** The cause was still not established as of November 2024. Prosecutors said evidence leaned toward an accident, but there was no official accidental determination, so it is `undetermined`. No charges had been filed, but no formal closure was found, so the outcome is `unknown`. Later developments after November 2024 were not checked.
-- **inc_002 Nantes Cathedral (FR, 2020-07-18):** The conviction was for "destruction and damage to the property of others" by fire, after the defendant admitted setting three fires. Treated as `confirmed_arson` because a court convicted him of deliberately setting the fire.
+- **inc_002 Nantes Cathedral (FR, 2020-07-18):** The conviction was for "destruction and damage to the property of others" by fire, after the defendant admitted setting three fires. Treated as `confirmed_criminal` because a court convicted him of deliberately setting the fire.
 - **inc_003 St. Mary Baptist Church, Port Barre (US, 2019-03-26):** Location is city-level only. The two other churches burned by the same person are not included.
 - **inc_004 Middle Collegiate Church (US, 2020-12-05):** FDNY called the cause accidental but said its investigation was ongoing. A later report gives the date as December 7; December 5 is used. Severity is `total_loss` although the facade initially survived; it was later demolished. The street address differs between the church website (50 East 7th Street) and Wikipedia (112 Second Avenue).
 - **inc_005 Mission San Gabriel (US, 2020-07-11):** The case was dismissed by a judge in 2021 and later pursued again. The defendant pleaded no contest in August 2025 and was sentenced in February 2026.
@@ -40,7 +40,7 @@ Draft seed data: 15 church fire incidents from 2015 to 2026 in 11 countries (Fra
 - **inc_012 St Paul's Presbyterian, Napier (NZ, 2026-10-26):** Police said the fire was on "last Sunday, 25 October", but 25 October 2026 was a Sunday and the fire started about 1 a.m. on Monday 26 October (Labour Day). 26 October is used. Severity is `total_loss` as a judgment: the church was described as destroyed or gutted and the sanctuary was to be demolished, but the offices were untouched and part of the 1931 rebuild may be salvageable. No court outcome after the charge was found.
 - **inc_013 St. George Coptic Orthodox Church, Surrey (CA, 2021-07-19):** Sentence reported as four years in 2022 and "nearly five years" in 2024; four years is used. One CBC article says "October 2021" in its text, but the same article's caption and other reports say July 19, 2021.
 - **inc_014 Church of the Multiplication, Tabgha (IL, 2015-06-18):** A search result suggested another defendant was acquitted, but that article could not be loaded, so it is not recorded as fact. A report on an appeal that may have extended the sentence could not be loaded either; the conviction itself is confirmed.
-- **inc_015 St Kilian's Church, Bendigo (AU, 2026-07-31):** Fire Rescue Victoria initially said there was no evidence the fire was suspicious; police later charged a man with arson, so it is `suspected_arson`. Severity `minor_damage` is a judgment: the sacristy was destroyed, but the main church was undamaged and reopened within about three months. One sentence in the charging report misstates the fire date as August 19, the court date. The accused was due back in court on November 2, 2026; no later outcome was found. Location is city-level.
+- **inc_015 St Kilian's Church, Bendigo (AU, 2026-07-31):** Fire Rescue Victoria initially said there was no evidence the fire was suspicious; police later charged a man with arson, so it is `suspected_criminal`. Severity `minor_damage` is a judgment: the sacristy was destroyed, but the main church was undamaged and reopened within about three months. One sentence in the charging report misstates the fire date as August 19, the court date. The accused was due back in court on November 2, 2026; no later outcome was found. Location is city-level.
 
 ## Candidates considered but not included
 

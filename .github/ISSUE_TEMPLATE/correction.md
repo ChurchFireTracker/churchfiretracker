@@ -8,6 +8,7 @@ labels: data
 ## Incident
 
 - Incident ID or church name:
+- Incident type, if known:
 - Field that appears to be wrong:
 
 ## Correction

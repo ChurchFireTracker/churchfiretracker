@@ -2,9 +2,15 @@
 
 import { countryName } from "@/lib/countries";
 import { currentYear } from "@/lib/format";
-import { CAUSE_LABELS, OUTCOME_LABELS, SEVERITY_LABELS } from "@/lib/labels";
+import {
+  accidentalAllowed,
+  causeLabel,
+  INCIDENT_TYPE_LABELS,
+  OUTCOME_LABELS,
+  SEVERITY_LABELS,
+} from "@/lib/labels";
 import type { Filters } from "@/lib/types";
-import { CAUSES, OUTCOMES, SEVERITIES } from "@/lib/types";
+import { CAUSES, INCIDENT_TYPES, OUTCOMES, SEVERITIES } from "@/lib/types";
 
 type Props = {
   filters: Filters;
@@ -104,6 +110,23 @@ export function FilterBar({
           </select>
         </div>
         <div className="field">
+          <label htmlFor="incident-type">Incident type</label>
+          <select
+            id="incident-type"
+            value={filters.incidentType}
+            onChange={(event) =>
+              update("incidentType", event.target.value as Filters["incidentType"])
+            }
+          >
+            <option value="">All types</option>
+            {INCIDENT_TYPES.map((incidentType) => (
+              <option key={incidentType} value={incidentType}>
+                {INCIDENT_TYPE_LABELS[incidentType]}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="field">
           <label htmlFor="cause">Cause</label>
           <select
             id="cause"
@@ -111,9 +134,14 @@ export function FilterBar({
             onChange={(event) => update("cause", event.target.value as Filters["cause"])}
           >
             <option value="">All causes</option>
-            {CAUSES.map((cause) => (
+            {CAUSES.filter(
+              (cause) =>
+                cause !== "accidental" ||
+                !filters.incidentType ||
+                accidentalAllowed(filters.incidentType),
+            ).map((cause) => (
               <option key={cause} value={cause}>
-                {CAUSE_LABELS[cause]}
+                {causeLabel(cause, filters.incidentType)}
               </option>
             ))}
           </select>

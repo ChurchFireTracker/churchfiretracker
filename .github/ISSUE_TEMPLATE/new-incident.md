@@ -1,6 +1,6 @@
 ---
 name: New incident
-about: Propose a church fire for inclusion. Source URLs are required.
+about: Propose a church damage incident for inclusion. Source URLs are required.
 title: "New incident: "
 labels: data
 ---
@@ -13,8 +13,10 @@ labels: data
 
 ## Incident
 
+- Incident type: fire, explosion, vandalism, or break-in / theft
 - Date (and whether the day, month, or only the year is known):
 - What the sources say happened:
+- Physical damage described by sources:
 - Cause, if an official source states one:
 - Severity, as described by sources:
 - Investigation outcome, if a source states one:
@@ -34,4 +36,4 @@ If a Wayback or other archive copy exists, include it.
 
 ## Notes
 
-Do not include motive speculation. Only include facts that a listed source supports.
+Do not include motive speculation. Only include facts that a listed source supports. Incidents with no physical damage, such as threats or hoaxes, are out of scope.

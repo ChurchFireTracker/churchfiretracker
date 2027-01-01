@@ -1,17 +1,18 @@
 import type {
   Cause,
   DatePrecision,
+  IncidentType,
   LocationPrecision,
   Outcome,
   Severity,
   SourceType,
 } from "./types";
 
-export const CAUSE_LABELS: Record<Cause, string> = {
-  confirmed_arson: "Confirmed arson",
-  suspected_arson: "Suspected arson",
-  accidental: "Accidental",
-  undetermined: "Undetermined",
+export const INCIDENT_TYPE_LABELS: Record<IncidentType, string> = {
+  fire: "Fire",
+  explosion: "Explosion",
+  vandalism: "Vandalism",
+  break_in_theft: "Break-in / theft",
 };
 
 export const SEVERITY_LABELS: Record<Severity, string> = {
@@ -60,8 +61,47 @@ export const SUPPORT_LABELS: Record<string, string> = {
 };
 
 export const CAUSE_SHAPES: Record<Cause, string> = {
-  confirmed_arson: "Diamond",
-  suspected_arson: "Triangle",
+  confirmed_criminal: "Diamond",
+  suspected_criminal: "Triangle",
   accidental: "Circle",
   undetermined: "Square",
 };
+
+const FIRE_CAUSE_LABELS: Record<Cause, string> = {
+  confirmed_criminal: "Confirmed arson",
+  suspected_criminal: "Suspected arson",
+  accidental: "Accidental",
+  undetermined: "Undetermined",
+};
+
+const OTHER_CAUSE_LABELS: Record<Cause, string> = {
+  confirmed_criminal: "Confirmed criminal act",
+  suspected_criminal: "Suspected criminal act",
+  accidental: "Accidental",
+  undetermined: "Undetermined",
+};
+
+const MIXED_CAUSE_LABELS: Record<Cause, string> = {
+  confirmed_criminal: "Confirmed arson or criminal act",
+  suspected_criminal: "Suspected arson or criminal act",
+  accidental: "Accidental",
+  undetermined: "Undetermined",
+};
+
+export function causeLabel(cause: Cause, incidentType?: IncidentType | "" | null): string {
+  if (incidentType === "fire") {
+    return FIRE_CAUSE_LABELS[cause];
+  }
+  if (incidentType) {
+    return OTHER_CAUSE_LABELS[cause];
+  }
+  return MIXED_CAUSE_LABELS[cause];
+}
+
+export function incidentTypeLabel(incidentType: IncidentType): string {
+  return INCIDENT_TYPE_LABELS[incidentType];
+}
+
+export function accidentalAllowed(incidentType: IncidentType): boolean {
+  return incidentType === "fire" || incidentType === "explosion";
+}
