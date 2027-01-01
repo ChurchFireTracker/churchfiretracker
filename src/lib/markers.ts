@@ -46,49 +46,52 @@ function drawType(
   }
 }
 
+const markerCache = new Map<string, string>();
+
+export function markerCacheKey(
+  incidentType: IncidentType,
+  precision: LocationPrecision,
+  severity: Severity,
+): string {
+  return `${incidentType}:${precision}:${severity}`;
+}
+
 export function markerDataUrl(
   incidentType: IncidentType,
   precision: LocationPrecision,
   severity: Severity,
-  pulse = 0,
 ): string {
+  const key = markerCacheKey(incidentType, precision, severity);
+  const cached = markerCache.get(key);
+  if (cached) return cached;
+
   const canvas = document.createElement("canvas");
-  canvas.width = 80;
-  canvas.height = 80;
+  canvas.width = 64;
+  canvas.height = 64;
   const ctx = canvas.getContext("2d");
   if (!ctx) return "";
 
-  const cx = 40;
-  const cy = 40;
-  const size = 13 * severityScale(severity);
+  const cx = 32;
+  const cy = 32;
+  const size = 8.5 * severityScale(severity);
   const color = TYPE_COLORS[incidentType];
 
-  const glow = ctx.createRadialGradient(cx, cy, 4, cx, cy, 28 + pulse * 8);
+  const glow = ctx.createRadialGradient(cx, cy, 2, cx, cy, 20);
   glow.addColorStop(0, color);
   glow.addColorStop(1, "rgba(0,0,0,0)");
-  ctx.globalAlpha = 0.55;
+  ctx.globalAlpha = 0.42;
   ctx.fillStyle = glow;
   ctx.beginPath();
-  ctx.arc(cx, cy, 28 + pulse * 8, 0, Math.PI * 2);
+  ctx.arc(cx, cy, 20, 0, Math.PI * 2);
   ctx.fill();
   ctx.globalAlpha = 1;
 
-  if (pulse > 0) {
-    ctx.beginPath();
-    ctx.arc(cx, cy, 18 + pulse * 16, 0, Math.PI * 2);
-    ctx.strokeStyle = color;
-    ctx.globalAlpha = 0.7 * (1 - pulse);
-    ctx.lineWidth = 2;
-    ctx.stroke();
-    ctx.globalAlpha = 1;
-  }
-
   if (precision !== "exact") {
     ctx.beginPath();
-    ctx.arc(cx, cy, 26, 0, Math.PI * 2);
-    ctx.setLineDash([4, 3]);
+    ctx.arc(cx, cy, 18, 0, Math.PI * 2);
+    ctx.setLineDash([3, 2.5]);
     ctx.strokeStyle = "#F5F6F8";
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 1.6;
     ctx.stroke();
     ctx.setLineDash([]);
   }
@@ -96,29 +99,10 @@ export function markerDataUrl(
   drawType(ctx, incidentType, cx, cy, size);
   ctx.fillStyle = color;
   ctx.fill();
-  ctx.lineWidth = 2;
+  ctx.lineWidth = 1.5;
   ctx.strokeStyle = "#ffffff";
   ctx.stroke();
-  return canvas.toDataURL();
-}
-
-export function clusterDataUrl(count: number): string {
-  const canvas = document.createElement("canvas");
-  canvas.width = 64;
-  canvas.height = 64;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return "";
-  ctx.beginPath();
-  ctx.arc(32, 32, 22, 0, Math.PI * 2);
-  ctx.fillStyle = "#0E1014";
-  ctx.fill();
-  ctx.lineWidth = 3;
-  ctx.strokeStyle = "#E3262B";
-  ctx.stroke();
-  ctx.fillStyle = "#F5F6F8";
-  ctx.font = "bold 18px sans-serif";
-  ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  ctx.fillText(String(count), 32, 33);
-  return canvas.toDataURL();
+  const url = canvas.toDataURL();
+  markerCache.set(key, url);
+  return url;
 }
