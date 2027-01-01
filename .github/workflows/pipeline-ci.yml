@@ -9,6 +9,7 @@ on:
       - "supabase/migrations/20270101110000_pipeline.sql"
       - "supabase/migrations/20270101120000_pipeline_cron.sql"
       - "supabase/migrations/20270101130000_pipeline_lease.sql"
+      - "supabase/migrations/20270101140000_church_images.sql"
       - "supabase/scripts/**"
       - "supabase/config.toml"
   push:

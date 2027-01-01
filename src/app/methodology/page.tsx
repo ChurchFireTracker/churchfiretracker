@@ -134,6 +134,19 @@ export default function MethodologyPage() {
         use a distinct dashed ring and are labelled in the detail panel.
       </p>
 
+      <h2>Images</h2>
+      <p>
+        Each published church may show one photograph. The first choice is a Wikimedia Commons file
+        with a free license: CC0, public domain, CC BY, or CC BY-SA. The caption credits the artist
+        and license and links to the Commons file page.
+      </p>
+      <p>
+        If no free Commons image is found, the site may hotlink a preview image from a cited article.
+        Those previews are not rehosted. The caption names the outlet, links to the article, and
+        labels the picture as a preview from the cited article. Broken image URLs are marked during
+        the weekly link check and then hidden.
+      </p>
+
       <h2>Public change log</h2>
       <p>
         Changes to published incidents are recorded in a public change log. The initial seed set of

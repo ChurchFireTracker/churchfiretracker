@@ -12,3 +12,6 @@ verify_jwt = false
 
 [functions.linkcheck]
 verify_jwt = false
+
+[functions.images]
+verify_jwt = false

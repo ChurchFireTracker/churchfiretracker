@@ -1,5 +1,6 @@
 import type {
   Cause,
+  ChurchImage,
   DatePrecision,
   IncidentCollection,
   IncidentFeature,
@@ -32,6 +33,26 @@ function asString(value: unknown): string | null {
 function asNullableString(value: unknown): string | null {
   if (value == null) return null;
   return typeof value === "string" ? value : null;
+}
+
+function parseImage(value: unknown): ChurchImage | null {
+  if (!value || typeof value !== "object") return null;
+  const image = value as Record<string, unknown>;
+  const imageUrl = asString(image.image_url);
+  const sourcePage = asString(image.source_page_url);
+  const credit = asString(image.credit);
+  if (!imageUrl || !sourcePage || !credit) return null;
+  if (image.kind !== "commons" && image.kind !== "article_preview") return null;
+  return {
+    kind: image.kind,
+    image_url: imageUrl,
+    source_page_url: sourcePage,
+    credit,
+    license: asNullableString(image.license),
+    license_url: asNullableString(image.license_url),
+    width: typeof image.width === "number" ? image.width : null,
+    height: typeof image.height === "number" ? image.height : null,
+  };
 }
 
 function parseSource(value: unknown): IncidentSource | null {
@@ -127,6 +148,7 @@ export function parseIncidentFeature(value: unknown): IncidentFeature | null {
       year_built_note: asNullableString(props.year_built_note),
       history_note: asNullableString(props.history_note),
       history_source_id: asNullableString(props.history_source_id),
+      image: parseImage(props.image),
       sources,
     },
   };

@@ -1,5 +1,5 @@
 import { BROWSER_UA, RESOLVE_TIMEOUT_MS } from "./config.ts";
-import { politeFetch } from "./http.ts";
+import { isBudgetExhausted, politeFetch } from "./http.ts";
 import { isGoogleNewsUrl } from "./url.ts";
 
 const COOKIE = "CONSENT=YES+cb; SOCS=CAI";
@@ -42,7 +42,8 @@ export async function resolveGoogleNewsUrl(link: string, deadlineMs?: number): P
     if (!payload) return link;
     const url = JSON.parse(JSON.parse(payload)[0][2])[1];
     return typeof url === "string" && url.startsWith("http") ? url : link;
-  } catch {
+  } catch (error) {
+    if (isBudgetExhausted(error)) throw error;
     return link;
   }
 }
