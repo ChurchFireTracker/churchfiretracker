@@ -5,6 +5,20 @@
   <updated>2026-09-01T00:00:00Z</updated>
   <id>https://churchfiretracker.com/feed/us.xml</id>
   <entry>
+    <title>South Bushwick Reformed Church (2026-06-19)</title>
+    <link href="https://churchfiretracker.com/incident/inc_136/"/>
+    <id>https://churchfiretracker.com/incident/inc_136/</id>
+    <updated>2026-08-05T00:00:00Z</updated>
+    <summary>On June 19, 2026, a fire significantly damaged the historic 1850s South Bushwick Reformed Church at 855 Bushwick Avenue in Brooklyn, New York. Federal prosecutors unsealed a criminal complaint on August 5, 2026, charging John Jones with intentionally setting the fire.</summary>
+  </entry>
+  <entry>
+    <title>St. Genevieve's Catholic Church (2026-05-04)</title>
+    <link href="https://churchfiretracker.com/incident/inc_135/"/>
+    <id>https://churchfiretracker.com/incident/inc_135/</id>
+    <updated>2026-08-03T00:00:00Z</updated>
+    <summary>On May 4, 2026, a gunman fired multiple rounds into the front glass entrance of St. Genevieve's Catholic Church in Las Cruces, New Mexico, leaving five bullet holes in the doorway. Federal prosecutors charged Matthew Albain Alarcon in connection with the shooting.</summary>
+  </entry>
+  <entry>
     <title>St. John Chapel (2026-03-27)</title>
     <link href="https://churchfiretracker.com/incident/inc_101/"/>
     <id>https://churchfiretracker.com/incident/inc_101/</id>
@@ -52,6 +66,13 @@
     <id>https://churchfiretracker.com/incident/inc_100/</id>
     <updated>2026-02-03T00:00:00Z</updated>
     <summary>On July 5 and July 7, 2024, Stefan Day Rowold broke into the Church of Jesus Christ of Latter-day Saints building in Wiggins, Mississippi, vandalized interior walls, and set two fires inside the building. Fire damage prevented the congregation from holding services in the building for months, with court-ordered restitution of $176,564.</summary>
+  </entry>
+  <entry>
+    <title>The Retreat Church (2024-04-24)</title>
+    <link href="https://churchfiretracker.com/incident/inc_118/"/>
+    <id>https://churchfiretracker.com/incident/inc_118/</id>
+    <updated>2025-01-17T00:00:00Z</updated>
+    <summary>On April 24, 2024, Jonathan A. Barajas Nava poured gasoline on the front door of The Retreat Church in Yucaipa, California, and ignited it while staff and preschool children were inside. The fire damaged the church's interior carpet, doorframe seal, and an outdoor mat before occupants evacuated.</summary>
   </entry>
   <entry>
     <title>Shiloh Gospel Temple Ministries (2024-02-11)</title>
@@ -117,10 +138,73 @@
     <summary>A four-alarm fire reported at 4:24 a.m. caused extensive damage to the historic San Gabriel Mission church, spreading to the roof and along the building. Crews stopped the fire before it reached the altar, museum and rectory.</summary>
   </entry>
   <entry>
+    <title>Priest Lake Community Baptist Church (2019-06-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_133/"/>
+    <id>https://churchfiretracker.com/incident/inc_133/</id>
+    <updated>2022-02-16T00:00:00Z</updated>
+    <summary>On June 26, 2019, Alan Douglas Fox intentionally set fire to Priest Lake Community Baptist Church in Nashville, Tennessee, as the fourth church in his 10-day arson spree. The fire caused significant damage to the church.</summary>
+  </entry>
+  <entry>
+    <title>Crievewood Baptist Church (2019-06-25)</title>
+    <link href="https://churchfiretracker.com/incident/inc_131/"/>
+    <id>https://churchfiretracker.com/incident/inc_131/</id>
+    <updated>2022-02-16T00:00:00Z</updated>
+    <summary>On June 25, 2019, Alan Douglas Fox broke into Crievewood Baptist Church in Nashville, Tennessee, and intentionally set fire to the building as part of a four-church arson spree. The fire caused significant damage to the church.</summary>
+  </entry>
+  <entry>
+    <title>Saint Ignatius of Antioch Catholic Church (2019-06-25)</title>
+    <link href="https://churchfiretracker.com/incident/inc_132/"/>
+    <id>https://churchfiretracker.com/incident/inc_132/</id>
+    <updated>2022-02-16T00:00:00Z</updated>
+    <summary>On June 25, 2019, Alan Douglas Fox intentionally set fire to Saint Ignatius of Antioch Catholic Church in Nashville, Tennessee, as part of a four-church arson spree. The fire caused significant damage to the church.</summary>
+  </entry>
+  <entry>
+    <title>Crievewood United Methodist Church (2019-06-17)</title>
+    <link href="https://churchfiretracker.com/incident/inc_130/"/>
+    <id>https://churchfiretracker.com/incident/inc_130/</id>
+    <updated>2022-02-16T00:00:00Z</updated>
+    <summary>On June 17, 2019, Alan Douglas Fox intentionally set fire to Crievewood United Methodist Church in Nashville, Tennessee, as the first of four church arsons he committed over 10 days. The fire caused significant damage to the church.</summary>
+  </entry>
+  <entry>
+    <title>Mount Pleasant Baptist Church (2019-04-04)</title>
+    <link href="https://churchfiretracker.com/incident/inc_115/"/>
+    <id>https://churchfiretracker.com/incident/inc_115/</id>
+    <updated>2020-11-02T00:00:00Z</updated>
+    <summary>On April 4, 2019, Holden Matthews intentionally set fire to Mount Pleasant Baptist Church in Opelousas, Louisiana, as the third of three St. Landry Parish church arsons over a 10-day period. The fire completely destroyed the church building, with court-ordered restitution of $1,100,000.</summary>
+  </entry>
+  <entry>
+    <title>Greater Union Baptist Church (2019-04-02)</title>
+    <link href="https://churchfiretracker.com/incident/inc_114/"/>
+    <id>https://churchfiretracker.com/incident/inc_114/</id>
+    <updated>2020-11-02T00:00:00Z</updated>
+    <summary>On April 2, 2019, Holden Matthews intentionally set fire to Greater Union Baptist Church in Opelousas, Louisiana, as the second of three St. Landry Parish church arsons over a 10-day period. The fire completely destroyed the church building, with court-ordered restitution of $970,213.30.</summary>
+  </entry>
+  <entry>
     <title>St. Mary Baptist Church (2019-03-26)</title>
     <link href="https://churchfiretracker.com/incident/inc_003/"/>
     <id>https://churchfiretracker.com/incident/inc_003/</id>
     <updated>2020-11-02T00:00:00Z</updated>
     <summary>St. Mary Baptist Church in Port Barre was set on fire, the first of three Baptist churches in St. Landry Parish burned over a 10-day period. The church building was completely destroyed.</summary>
+  </entry>
+  <entry>
+    <title>First Baptist Church of Wakefield (2018-10-23)</title>
+    <link href="https://churchfiretracker.com/incident/inc_116/"/>
+    <id>https://churchfiretracker.com/incident/inc_116/</id>
+    <updated>2024-09-08T00:00:00Z</updated>
+    <summary>On the night of October 23, 2018, a seven-alarm fire destroyed the historic First Baptist Church on Lafayette Street in Wakefield, Massachusetts, collapsing its 180-foot steeple. Authorities determined the blaze was caused by a lightning strike.</summary>
+  </entry>
+  <entry>
+    <title>St. Basil's Church (Mossman Church) (2015-07-19)</title>
+    <link href="https://churchfiretracker.com/incident/inc_134/"/>
+    <id>https://churchfiretracker.com/incident/inc_134/</id>
+    <updated>2016-04-23T00:00:00Z</updated>
+    <summary>On July 19, 2015, three men from Eagle Butte broke into and vandalized the 98-year-old St. Basil's Church (also known as Mossman Church) on the Cheyenne River Indian Reservation near Ridgeview, South Dakota, and burned it down.</summary>
+  </entry>
+  <entry>
+    <title>Cathedral of St. John the Divine (2001-12-18)</title>
+    <link href="https://churchfiretracker.com/incident/inc_117/"/>
+    <id>https://churchfiretracker.com/incident/inc_117/</id>
+    <updated>2001-12-20T00:00:00Z</updated>
+    <summary>On the morning of December 18, 2001, a five-alarm fire broke out in an office adjacent to the gift shop at the Cathedral of St. John the Divine in New York City, ravaging the unfinished north wing, destroying the gift shop, seriously damaging two 17th-century Italian tapestries, and causing heavy smoke and water damage to the nave. Fire marshals determined the blaze was caused by an overloaded power strip.</summary>
   </entry>
 </feed>

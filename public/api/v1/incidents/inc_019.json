@@ -5,6 +5,16 @@
     "id": "inc_019",
     "city": "Damascus",
     "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BBC News",
+      "height": null,
+      "license": null,
+      "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/c5c3/live/17cf3e10-4f93-11f0-a466-d54f65b60deb.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bbc.com/news/articles/c307n9p43z9o"
+    },
     "region": "Damascus",
     "outcome": "unknown",
     "sources": [

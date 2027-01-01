@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_407",
+    "city": "Santiago",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Región Metropolitana",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3015",
+        "url": "https://www.adnradio.cl/2026/01/06/ladrones-habrian-dormido-al-interior-todo-lo-que-se-sabe-del-robo-perpetrado-en-la-catedral-metropolitana-de-santiago/",
+        "title": "Ladrones habrían dormido al interior: todo lo que se sabe del robo perpetrado en la Catedral Metropolitana de Santiago",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "ADN Radio",
+        "archive_url": "https://web.archive.org/web/20260309023532/https://www.adnradio.cl/2026/01/06/ladrones-habrian-dormido-al-interior-todo-lo-que-se-sabe-del-robo-perpetrado-en-la-catedral-metropolitana-de-santiago/",
+        "source_type": "news",
+        "published_at": "2026-01-06"
+      },
+      {
+        "id": "src_3016",
+        "url": "https://www.latercera.com/nacional/noticia/piezas-ornamentales-y-candelabros-de-plata-el-detalle-de-los-objetos-robados-en-la-catedral-de-santiago/",
+        "title": "Piezas ornamentales y candelabros de plata: el detalle de los objetos robados en la Catedral de Santiago",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "La Tercera",
+        "archive_url": "https://web.archive.org/web/20260311164307/https://www.latercera.com/nacional/noticia/piezas-ornamentales-y-candelabros-de-plata-el-detalle-de-los-objetos-robados-en-la-catedral-de-santiago/",
+        "source_type": "news",
+        "published_at": "2026-01-06"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_407",
+    "data_notes": "Cause: suspected_criminal based on forced entry reported by church authorities and police. Severity: minor_damage (forced locks/security systems and damaged silver candelabrum).",
+    "year_built": null,
+    "church_name": "Catedral Metropolitana de Santiago",
+    "description": "Burglars forced padlocks, chains, and security systems to enter Santiago's Metropolitan Cathedral early on January 6, 2026. They stole 18th-century silver candelabra and religious figures and damaged a silver candelabrum.",
+    "country_iso2": "CL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2026-01-06",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2026-01-06",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": -70.6657789,
+    "latitude": -33.4386942
+  }
+}

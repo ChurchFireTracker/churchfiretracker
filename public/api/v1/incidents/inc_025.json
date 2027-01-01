@@ -5,6 +5,16 @@
     "id": "inc_025",
     "city": "Langtoft",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BBC News",
+      "height": null,
+      "license": null,
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11AF/production/_116372540_leadroof976.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bbc.co.uk/news/uk-england-55561596"
+    },
     "region": "East Riding of Yorkshire",
     "outcome": "convicted",
     "sources": [

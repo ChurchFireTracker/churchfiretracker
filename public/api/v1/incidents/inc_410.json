@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_410",
+    "city": "Rockdale",
+    "cause": "undetermined",
+    "image": null,
+    "region": "New South Wales",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3021",
+        "url": "https://www.smh.com.au/national/nsw/large-fire-engulfs-rockdale-church-hours-after-orthodox-easter-services-20160502-gojmew.html",
+        "title": "Large fire engulfs Rockdale church hours after Orthodox Easter services",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Sydney Morning Herald",
+        "archive_url": "https://web.archive.org/web/20240630170403/https://www.smh.com.au/national/nsw/large-fire-engulfs-rockdale-church-hours-after-orthodox-easter-services-20160502-gojmew.html",
+        "source_type": "news",
+        "published_at": "2016-05-02"
+      },
+      {
+        "id": "src_3022",
+        "url": "https://www.sbs.com.au/news/article/investigations-into-gutted-sydney-church/14xswys22",
+        "title": "Investigations into gutted Sydney church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "SBS News",
+        "archive_url": "https://web.archive.org/web/20240419003119/https://www.sbs.com.au/news/article/investigations-into-gutted-sydney-church/14xswys22",
+        "source_type": "news",
+        "published_at": "2016-05-19"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_410",
+    "data_notes": "Cause: undetermined; fire investigators were examining the ruins as of May 19, 2016 without a published cause determination.",
+    "year_built": null,
+    "church_name": "Macedonian Orthodox Church of the Resurrection",
+    "description": "A large fire broke out around 9:45 p.m. on Orthodox Easter Sunday at the Macedonian Orthodox Church of the Resurrection on Frederick Street in Rockdale, southern Sydney, gutting and destroying the historic church building.",
+    "country_iso2": "AU",
+    "denomination": "Macedonian Orthodox",
+    "history_note": null,
+    "incident_date": "2016-05-01",
+    "incident_type": "fire",
+    "outcome_as_of": "2016-05-19",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 151.1403655,
+    "latitude": -33.9542619
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_118",
+    "city": "Yucaipa",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "California",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_1019",
+        "url": "https://www.justice.gov/usao-cdca/pr/new-mexico-man-pleads-guilty-federal-criminal-charge-setting-fire-san-bernardino",
+        "title": "New Mexico Man Pleads Guilty to Federal Criminal Charge for Setting a Fire at San Bernardino County Church and Preschool Last Year",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Central District of California",
+        "archive_url": "https://web.archive.org/web/20260524201431/https://www.justice.gov/usao-cdca/pr/new-mexico-man-pleads-guilty-federal-criminal-charge-setting-fire-san-bernardino",
+        "source_type": "official_statement",
+        "published_at": "2025-01-17"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_118",
+    "data_notes": "Pleaded guilty on 2025-01-17 to federal charge of damage to religious property. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "The Retreat Church",
+    "description": "On April 24, 2024, Jonathan A. Barajas Nava poured gasoline on the front door of The Retreat Church in Yucaipa, California, and ignited it while staff and preschool children were inside. The fire damaged the church's interior carpet, doorframe seal, and an outdoor mat before occupants evacuated.",
+    "country_iso2": "US",
+    "denomination": null,
+    "history_note": null,
+    "incident_date": "2024-04-24",
+    "incident_type": "fire",
+    "outcome_as_of": "2025-01-17",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -117.04309,
+    "latitude": 34.03363
+  }
+}

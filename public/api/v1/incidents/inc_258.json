@@ -1,0 +1,75 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_258",
+    "city": "Amsterdam",
+    "cause": "undetermined",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "DutchNews.nl",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.dutchnews.nl/wpcms/wp-content/uploads/2026/08/Vondelkerk-1-.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.dutchnews.nl/2026/08/vondelkerk-fire-investigation-ends-in-mystery-police-say/"
+    },
+    "region": "North Holland",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2017",
+        "url": "https://www.dutchnews.nl/2026/08/vondelkerk-fire-investigation-ends-in-mystery-police-say/",
+        "title": "Vondelkerk fire investigation ends in mystery, police say",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "location"
+        ],
+        "publisher": "DutchNews.nl",
+        "archive_url": "https://web.archive.org/web/20261113105133/https://www.dutchnews.nl/2026/08/vondelkerk-fire-investigation-ends-in-mystery-police-say/",
+        "source_type": "news",
+        "published_at": "2026-08-25"
+      },
+      {
+        "id": "src_2018",
+        "url": "https://www.nhnieuws.nl/nieuws/366691/brand-vondelkerk-amsterdam-jaargeleden",
+        "title": "Lang leek de toren van de Vondelkerk op straat te vallen, maar hij stortte in de kerk",
+        "language": "nl",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "NH Nieuws",
+        "archive_url": "https://web.archive.org/web/20261223003044/https://www.nhnieuws.nl/nieuws/366691/brand-vondelkerk-amsterdam-jaargeleden",
+        "source_type": "news",
+        "published_at": "2026-12-19"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_258",
+    "data_notes": "Police reported in August 2026 that forensic evidence was destroyed in the fire and neither arson nor fireworks could be established. Severity recorded as major_damage as plans were reported to rebuild over several years. Coordinates from Wikidata (Q2142834).",
+    "year_built": null,
+    "church_name": "Vondelkerk",
+    "description": "A major fire on New Year's Eve into 1 January 2026 largely destroyed the monumental Vondelkerk in Amsterdam, causing its tower to collapse into the building. In August 2026, Dutch police said the investigation had ended without establishing arson or fireworks as the cause.",
+    "country_iso2": "NL",
+    "denomination": "Former Roman Catholic",
+    "history_note": null,
+    "incident_date": "2026-01-01",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-08-25",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 4.87361,
+    "latitude": 52.36111
+  }
+}

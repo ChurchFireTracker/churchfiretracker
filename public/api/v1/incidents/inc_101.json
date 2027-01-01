@@ -5,6 +5,7 @@
     "id": "inc_101",
     "city": "Columbia",
     "cause": "confirmed_criminal",
+    "image": null,
     "region": "Louisiana",
     "outcome": "convicted",
     "sources": [

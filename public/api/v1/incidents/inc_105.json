@@ -5,6 +5,7 @@
     "id": "inc_105",
     "city": "Plainfield",
     "cause": "confirmed_criminal",
+    "image": null,
     "region": "Indiana",
     "outcome": "convicted",
     "sources": [

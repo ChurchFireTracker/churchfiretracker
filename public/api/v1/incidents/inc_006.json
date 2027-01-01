@@ -5,6 +5,16 @@
     "id": "inc_006",
     "city": "Dallas",
     "cause": "undetermined",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Christianity Today (Baptist Press)",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.christianitytoday.com/wp-content/uploads/2024/07/141542.jpg?w=624&h=351&crop=1",
+      "license_url": null,
+      "source_page_url": "https://www.christianitytoday.com/2024/07/first-baptist-dallas-fire-church-robert-jeffress-sanctuary/"
+    },
     "region": "Texas",
     "outcome": "unknown",
     "sources": [

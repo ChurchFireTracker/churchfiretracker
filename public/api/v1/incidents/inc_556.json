@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_556",
+    "city": "Jerusalem",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Jerusalem",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_4006",
+        "url": "https://apnews.com/article/arrests-israel-jerusalem-0c503c8032209805878a9e5219e35a80",
+        "title": "Israel arrests man who doused inside of church with fuel",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Associated Press",
+        "archive_url": "http://web.archive.org/web/20260221210042/https://apnews.com/article/arrests-israel-jerusalem-0c503c8032209805878a9e5219e35a80",
+        "source_type": "news",
+        "published_at": "2020-12-04"
+      },
+      {
+        "id": "src_4007",
+        "url": "https://www.timesofisrael.com/liveblog_entry/prosecution-says-church-arson-suspect-motivated-by-racism/",
+        "title": "Prosecution says church arson suspect motivated by racism",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome",
+          "date"
+        ],
+        "publisher": "The Times of Israel",
+        "archive_url": "http://web.archive.org/web/20201211134012/https://www.timesofisrael.com/liveblog_entry/prosecution-says-church-arson-suspect-motivated-by-racism/",
+        "source_type": "news",
+        "published_at": "2020-12-10"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_556",
+    "data_notes": "Cause: suspected_criminal (police described as criminal arson and prosecutors charged a suspect; no final conviction cited in linked sources). Severity: minor_damage (several pews damaged before fire was put out).",
+    "year_built": 1924,
+    "church_name": "Church of All Nations (Basilica of the Agony)",
+    "description": "An arsonist poured flammable liquid inside the Church of All Nations near the Garden of Gethsemane in East Jerusalem and ignited a fire that damaged wooden pews before being extinguished. Israeli police arrested a suspect at the scene and prosecutors later filed charges.",
+    "country_iso2": "IL",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2020-12-04",
+    "incident_type": "fire",
+    "outcome_as_of": "2020-12-10",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 35.2396,
+    "latitude": 31.7792
+  }
+}

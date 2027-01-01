@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_414",
+    "city": "Dandenong",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Victoria",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3027",
+        "url": "https://www.bbc.com/news/world-australia-32126847",
+        "title": "Victoria police probe church fires",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "https://web.archive.org/web/20260418050213/https://www.bbc.com/news/world-australia-32126847",
+        "source_type": "news",
+        "published_at": "2015-04-01"
+      },
+      {
+        "id": "src_3028",
+        "url": "https://www.news.com.au/national/crime/melbourne-church-blaze-sites-house-shameful-history-of-abuse/news-story/b23939b06ee6e1614df3964cf9190ee8",
+        "title": "Melbourne church blaze sites house shameful history of abuse",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "news.com.au",
+        "archive_url": "https://web.archive.org/web/20260103062857/https://www.news.com.au/national/crime/melbourne-church-blaze-sites-house-shameful-history-of-abuse/news-story/b23939b06ee6e1614df3964cf9190ee8",
+        "source_type": "news",
+        "published_at": "2015-04-02"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_414",
+    "data_notes": "Cause: suspected_criminal per Victoria Police treating the fire as suspicious. Severity: major_damage based on BBC reporting extensive damage.",
+    "year_built": null,
+    "church_name": "St Mary's Catholic Church (Dandenong)",
+    "description": "An early-morning suspicious fire caused extensive damage to the 151-year-old St Mary's Catholic Church in Dandenong, Melbourne, with flames lit on the altar and in a storeroom.",
+    "country_iso2": "AU",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2015-03-31",
+    "incident_type": "fire",
+    "outcome_as_of": "2015-04-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 145.2179749,
+    "latitude": -37.9890617
+  }
+}

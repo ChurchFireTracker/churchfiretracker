@@ -1,0 +1,76 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_263",
+    "city": "Saint-Omer",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "franceinfo",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.franceinfo.fr/pictures/pHUVgIp9UYzNh5bgeL058PFPiLk/0x119:2048x1270/1500x843/2024/09/04/maxradiofr029021-66d813bd068bc329443632.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.franceinfo.fr/faits-divers/justice-proces/incendie-dans-une-eglise-a-saint-omer-le-suspect-en-garde-a-vue-a-reconnu-les-faits_6762367.html"
+    },
+    "region": "Hauts-de-France",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_2026",
+        "url": "https://www.franceinfo.fr/faits-divers/justice-proces/incendie-dans-une-eglise-a-saint-omer-le-suspect-en-garde-a-vue-a-reconnu-les-faits_6762367.html",
+        "title": "Incendie dans une église à Saint-Omer : le suspect en garde à vue a reconnu les faits",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "franceinfo",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2024-09-04"
+      },
+      {
+        "id": "src_2027",
+        "url": "https://www.franceinfo.fr/faits-divers/justice-proces/incendie-dans-une-eglise-a-saint-omer-le-suspect-recidiviste-a-ete-mis-en-examen_6763111.html",
+        "title": "Incendie dans une église à Saint-Omer : le suspect, récidiviste, a été mis en examen",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "franceinfo",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2024-09-04"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_263",
+    "data_notes": "Suspect confessed and was placed under formal investigation (mis en examen) and jailed by the Boulogne-sur-Mer prosecutor on 2024-09-04. Coordinates from Wikidata (Q38381089).",
+    "year_built": null,
+    "church_name": "Église de l'Immaculée-Conception de Saint-Omer",
+    "description": "A fire broke out overnight on 1–2 September 2024 at Église de l'Immaculée-Conception in Saint-Omer, partially destroying the church. A 39-year-old man previously convicted of church arsons confessed in police custody and was formally indicted and remanded in custody on 4 September 2024.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2024-09-02",
+    "incident_type": "fire",
+    "outcome_as_of": "2024-09-04",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 2.261918,
+    "latitude": 50.758897
+  }
+}

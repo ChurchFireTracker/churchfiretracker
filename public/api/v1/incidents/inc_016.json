@@ -5,6 +5,16 @@
     "id": "inc_016",
     "city": "Negombo",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Vatican News",
+      "height": null,
+      "license": null,
+      "image_url": "https://media.vaticannews.va/media/content/dam-archive/vaticannews/multimedia/2019/05/20/2a%20Megombo.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
+      "license_url": null,
+      "source_page_url": "https://www.vaticannews.va/en/church/news/2019-07/sri-lanka-easter-attacks-church-rededicated-sebastian-negombo.html"
+    },
     "region": "Western Province",
     "outcome": "convicted",
     "sources": [

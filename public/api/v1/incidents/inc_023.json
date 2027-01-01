@@ -5,6 +5,16 @@
     "id": "inc_023",
     "city": "Ambala Cantonment",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "The Indian Express",
+      "height": null,
+      "license": null,
+      "image_url": "https://images.indianexpress.com/2021/12/church22.jpg",
+      "license_url": null,
+      "source_page_url": "https://indianexpress.com/article/cities/chandigarh/jesus-christ-statue-holy-redeemer-church-ambala-vandalised-7691516/"
+    },
     "region": "Haryana",
     "outcome": "convicted",
     "sources": [

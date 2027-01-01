@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_574",
+    "city": "Narayanpur",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Chhattisgarh",
+    "outcome": "arrested",
+    "sources": [
+      {
+        "id": "src_4036",
+        "url": "https://www.ucanews.com/news/catholic-church-attacked-in-indias-chhattisgarh-state/99905",
+        "title": "Catholic church attacked in India's Chhattisgarh state",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "UCA News",
+        "archive_url": "http://web.archive.org/web/20260722190135/https://www.ucanews.com/news/catholic-church-attacked-in-indias-chhattisgarh-state/99905",
+        "source_type": "news",
+        "published_at": "2023-01-02"
+      },
+      {
+        "id": "src_4037",
+        "url": "https://thewire.in/law/chhattisgarh-narayanpur-church-vandalised-arrests-bjp",
+        "title": "Chhattisgarh: Five, Including BJP Leader, Arrested After Church Vandalised in Narayanpur",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "The Wire",
+        "archive_url": "http://web.archive.org/web/20260811110148/https://thewire.in/law/chhattisgarh-narayanpur-church-vandalised-arrests-bjp",
+        "source_type": "news",
+        "published_at": "2023-01-04"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_574",
+    "data_notes": "Cause: suspected_criminal (police registered FIRs and arrested five suspects). Severity: major_damage (windows, altar, crucifix, statues, furniture, and grotto destroyed).",
+    "year_built": null,
+    "church_name": "Sacred Heart Church, Edka (Narayanpur)",
+    "description": "A crowd armed with sticks and iron rods stormed Sacred Heart Church in Narayanpur district, Chhattisgarh, smashing glass windows, destroying the altar, crucifix, and statues, and damaging furniture and an outdoor grotto. Police registered three First Information Reports and arrested five suspects.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2023-01-02",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2023-01-04",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 81.245,
+    "latitude": 19.719
+  }
+}

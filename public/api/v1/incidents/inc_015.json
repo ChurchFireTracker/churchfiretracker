@@ -5,6 +5,16 @@
     "id": "inc_015",
     "city": "Bendigo",
     "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Bendigo Advertiser",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.bendigoadvertiser.com.au/images/transform/v1/crop/frm/Tom.OCallaghan/509952c8-d87d-4b6a-8cbe-e81047df162d.jpg/r0_373_5392_3204_w1200_h630_fmax.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bendigoadvertiser.com.au/story/9321184/historic-st-kilians-church-in-bendigo-building-damaged-in-fire/"
+    },
     "region": "Victoria",
     "outcome": "charged",
     "sources": [

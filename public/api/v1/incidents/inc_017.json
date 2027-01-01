@@ -5,6 +5,16 @@
     "id": "inc_017",
     "city": "Jolo",
     "cause": "suspected_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Al Jazeera",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2019/01/dfe9b7b427e846d58af7fabf4814c53f_18.jpeg?resize=1200%2C675",
+      "license_url": null,
+      "source_page_url": "https://www.aljazeera.com/news/2019/1/27/philippines-church-bombing-twin-blasts-hit-jolo-cathedral"
+    },
     "region": "Sulu",
     "outcome": "charged",
     "sources": [

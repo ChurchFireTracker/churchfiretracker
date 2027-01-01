@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_136",
+    "city": "New York City",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "New York",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_1037",
+        "url": "https://www.justice.gov/usao-edny/pr/individual-arrested-arson-historic-brooklyn-church",
+        "title": "Individual Arrested for Arson of Historic Brooklyn Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "U.S. Attorney's Office, Eastern District of New York",
+        "archive_url": "https://web.archive.org/web/20261022205756/https://www.justice.gov/usao-edny/pr/individual-arrested-arson-historic-brooklyn-church",
+        "source_type": "official_statement",
+        "published_at": "2026-08-05"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_136",
+    "data_notes": "Defendant arrested and charged by federal criminal complaint on 2026-08-05; classified as suspected_criminal pending conviction. Exact address geocoded via US Census Geocoder.",
+    "year_built": null,
+    "church_name": "South Bushwick Reformed Church",
+    "description": "On June 19, 2026, a fire significantly damaged the historic 1850s South Bushwick Reformed Church at 855 Bushwick Avenue in Brooklyn, New York. Federal prosecutors unsealed a criminal complaint on August 5, 2026, charging John Jones with intentionally setting the fire.",
+    "country_iso2": "US",
+    "denomination": "Reformed",
+    "history_note": null,
+    "incident_date": "2026-06-19",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-08-05",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:05.78414+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -73.926289826,
+    "latitude": 40.694108079
+  }
+}

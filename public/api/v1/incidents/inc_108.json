@@ -5,6 +5,7 @@
     "id": "inc_108",
     "city": "Douglas",
     "cause": "confirmed_criminal",
+    "image": null,
     "region": "Arizona",
     "outcome": "convicted",
     "sources": [

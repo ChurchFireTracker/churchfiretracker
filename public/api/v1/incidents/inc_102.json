@@ -5,6 +5,7 @@
     "id": "inc_102",
     "city": "Byron",
     "cause": "confirmed_criminal",
+    "image": null,
     "region": "Georgia",
     "outcome": "convicted",
     "sources": [

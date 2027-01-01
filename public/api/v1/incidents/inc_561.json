@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_561",
+    "city": "Colombo",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Western Province",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4016",
+        "url": "https://www.bbc.com/news/world-asia-48011886",
+        "title": "Sri Lanka attacks: St Anthony's 'church of miracles' a symbol of hope",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20250826100631/https://www.bbc.com/news/world-asia-48011886",
+        "source_type": "news",
+        "published_at": "2019-04-22"
+      },
+      {
+        "id": "src_4017",
+        "url": "https://www.ft.lk/news/Funds-released-to-reconstruct-St-Anthony-s-Church-St-Sebastian-s-Church-and-Zion-Church/56-677931",
+        "title": "Funds released to reconstruct St. Anthony's Church, St. Sebastian's Church and Zion Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Daily FT",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2019-05-10"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_561",
+    "data_notes": "Part of the April 21, 2019 Easter Sunday bombings. Cause: confirmed_criminal per Sri Lankan government statements identifying suicide bomb attacks. Severity: major_damage (significant structural damage requiring state-funded reconstruction).",
+    "year_built": 1834,
+    "church_name": "St. Anthony's Shrine, Kochchikade",
+    "description": "A suicide bomb explosion struck St. Anthony's Shrine in Colombo's Kochchikade district during Easter Sunday services, causing significant structural damage to the historic church entrance and interior. Sri Lanka's Cabinet subsequently approved government reconstruction funds for the shrine.",
+    "country_iso2": "LK",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-04-21",
+    "incident_type": "explosion",
+    "outcome_as_of": "2019-05-10",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 79.8586,
+    "latitude": 6.9428
+  }
+}

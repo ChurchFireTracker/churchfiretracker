@@ -1,0 +1,87 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_251",
+    "city": "Ylivieska",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Yle",
+      "height": null,
+      "license": null,
+      "image_url": "https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/13-3-8770709",
+      "license_url": null,
+      "source_page_url": "https://yle.fi/a/3-8770925"
+    },
+    "region": "North Ostrobothnia",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_2002",
+        "url": "https://yle.fi/a/3-8770925",
+        "title": "Ylivieska church destroyed in fire, suspected arson",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Yle",
+        "archive_url": "https://web.archive.org/web/20241127071125/https://yle.fi/a/3-8770925",
+        "source_type": "news",
+        "published_at": "2016-03-27"
+      },
+      {
+        "id": "src_2003",
+        "url": "https://yle.fi/a/3-9064966",
+        "title": "Ylivieskan kirkonpoltosta on nostettu syyte – kirkon tuhonneesta palosta 7 miljoonan euron vahingot",
+        "language": "fi",
+        "supports": [
+          "cause",
+          "outcome",
+          "severity"
+        ],
+        "publisher": "Yle",
+        "archive_url": "https://web.archive.org/web/20250821035126/https://yle.fi/a/3-9064966",
+        "source_type": "news",
+        "published_at": "2016-08-01"
+      },
+      {
+        "id": "src_2004",
+        "url": "https://yle.fi/a/3-9377308",
+        "title": "Ylivieskan kirkkopalosta syytetty jätettiin tuomitsematta – määrättiin pakkohoitoon",
+        "language": "fi",
+        "supports": [
+          "cause",
+          "outcome"
+        ],
+        "publisher": "Yle",
+        "archive_url": "https://web.archive.org/web/20260508181016/https://yle.fi/a/3-9377308",
+        "source_type": "news",
+        "published_at": "2016-12-29"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_251",
+    "data_notes": "Outcome recorded as charged because the Ylivieska-Raahe District Court found the defendant committed the arson but declined to impose a criminal sentence due to lack of criminal responsibility, ordering involuntary psychiatric care. Coordinates from Wikidata (Q87764590).",
+    "year_built": null,
+    "church_name": "Ylivieska Church (Ylivieskan kirkko)",
+    "description": "A 230-year-old wooden church in Ylivieska was completely destroyed by fire on Easter Saturday evening after flammable liquids were used to set it alight. A local man born in 1989 was charged with aggravated criminal damage; the district court found he committed the act but left him unsentenced due to criminal non-responsibility and ordered involuntary psychiatric care.",
+    "country_iso2": "FI",
+    "denomination": "Evangelical Lutheran",
+    "history_note": null,
+    "incident_date": "2016-03-26",
+    "incident_type": "fire",
+    "outcome_as_of": "2016-12-29",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 24.532416667,
+    "latitude": 64.074361111
+  }
+}

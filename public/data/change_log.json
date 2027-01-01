@@ -2,19 +2,1291 @@
   "license": "CC BY 4.0",
   "rows": [
     {
-      "record_id": "inc_104",
+      "record_id": "inc_587",
       "field": "status",
-      "reason": "Verified North America backfill insert.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
     },
     {
-      "record_id": "inc_104",
+      "record_id": "inc_579",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_579",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_580",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_580",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_581",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_581",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_582",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_582",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_583",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_583",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_584",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_584",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_585",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_585",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_586",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_586",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_587",
+      "field": "status",
+      "reason": "Batch 4 (Southeast Asia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:08:52.659393+00:00"
+    },
+    {
+      "record_id": "inc_135",
       "field": "status",
       "reason": "Published after verifying linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
     },
     {
-      "record_id": "inc_105",
+      "record_id": "inc_139",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_139",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_138",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_138",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_137",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_137",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_136",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_136",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_135",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_134",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_134",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_133",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_133",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_132",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_132",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_131",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_131",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_130",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_130",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:08:05.78414+00:00"
+    },
+    {
+      "record_id": "inc_410",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_418",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_417",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_416",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_415",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_414",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_413",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_412",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_411",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_410",
+      "field": "status",
+      "reason": "Batch 2 (Australia): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_418",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_417",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_416",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_415",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_414",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_413",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_412",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_411",
+      "field": "status",
+      "reason": "Batch 2 (Australia): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:41.559529+00:00"
+    },
+    {
+      "record_id": "inc_572",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_578",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_578",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_577",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_577",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_571",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_576",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_576",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_575",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_575",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_574",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_574",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_573",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_573",
+      "field": "status",
+      "reason": "Batch 3 (India): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_572",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_571",
+      "field": "status",
+      "reason": "Batch 3 (India): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:07:18.897695+00:00"
+    },
+    {
+      "record_id": "inc_128",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_129",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_129",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_128",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_127",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_127",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_126",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_126",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_125",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_125",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_124",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_124",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_123",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_123",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_122",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_122",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_121",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_121",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_120",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_120",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_119",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_119",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:06:23.603034+00:00"
+    },
+    {
+      "record_id": "inc_260",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_269",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_269",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_268",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_268",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_267",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_267",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_266",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_266",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_265",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_265",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_264",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_264",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_263",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_263",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_262",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_262",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_261",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_261",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 2 (France 1)).",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_260",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:59.978136+00:00"
+    },
+    {
+      "record_id": "inc_563",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_570",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_570",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_569",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_569",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_568",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_568",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_567",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_567",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_566",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_566",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_565",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_565",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_564",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_564",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_563",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_561",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_562",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_562",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_561",
+      "field": "status",
+      "reason": "Batch 2 (Sri Lanka & Pakistan): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:05:48.709909+00:00"
+    },
+    {
+      "record_id": "inc_118",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_118",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_117",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_117",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_116",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_116",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_115",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_115",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_114",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_114",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_113",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_113",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_112",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_112",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_111",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_111",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_110",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_110",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:04:58.981209+00:00"
+    },
+    {
+      "record_id": "inc_409",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_400",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_401",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_402",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_403",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_404",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_405",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_406",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_407",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_408",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_409",
+      "field": "status",
+      "reason": "Batch 1 (Chile): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_400",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_401",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_402",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_403",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_404",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_405",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_406",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_407",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_408",
+      "field": "status",
+      "reason": "Batch 1 (Chile): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:37.479505+00:00"
+    },
+    {
+      "record_id": "inc_250",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_256",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_255",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_255",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_254",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_257",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_254",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_257",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_258",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_258",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_259",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_259",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_256",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_253",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_253",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_252",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_252",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_251",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_251",
+      "field": null,
+      "reason": "Europe verified backfill insert (Batch 1 (Nordics/IE/NL)).",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_250",
+      "field": "status",
+      "reason": "Europe verified backfill publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:08.791262+00:00"
+    },
+    {
+      "record_id": "inc_552",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_560",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_560",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_559",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_559",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_558",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_558",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_557",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_557",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_556",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_556",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_555",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_555",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_554",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_554",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_553",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_553",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_552",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_551",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_551",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_550",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_550",
+      "field": "status",
+      "reason": "Batch 1 (Egypt & Middle East): initial verified backfill insert.",
+      "changed_at": "2027-01-01T12:04:04.079997+00:00"
+    },
+    {
+      "record_id": "inc_102",
       "field": "status",
       "reason": "Verified North America backfill insert.",
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
@@ -32,42 +1304,6 @@
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
     },
     {
-      "record_id": "inc_100",
-      "field": "status",
-      "reason": "Verified North America backfill insert.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
-    },
-    {
-      "record_id": "inc_100",
-      "field": "status",
-      "reason": "Published after verifying linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
-    },
-    {
-      "record_id": "inc_101",
-      "field": "status",
-      "reason": "Verified North America backfill insert.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
-    },
-    {
-      "record_id": "inc_101",
-      "field": "status",
-      "reason": "Published after verifying linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
-    },
-    {
-      "record_id": "inc_103",
-      "field": "status",
-      "reason": "Published after verifying linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
-    },
-    {
-      "record_id": "inc_103",
-      "field": "status",
-      "reason": "Verified North America backfill insert.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
-    },
-    {
       "record_id": "inc_108",
       "field": "status",
       "reason": "Published after verifying linked sources support description, cause, and severity.",
@@ -80,13 +1316,25 @@
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
     },
     {
-      "record_id": "inc_102",
+      "record_id": "inc_107",
       "field": "status",
       "reason": "Published after verifying linked sources support description, cause, and severity.",
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
     },
     {
-      "record_id": "inc_102",
+      "record_id": "inc_107",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_106",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_106",
       "field": "status",
       "reason": "Verified North America backfill insert.",
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
@@ -98,28 +1346,94 @@
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
     },
     {
-      "record_id": "inc_106",
-      "field": "status",
-      "reason": "Verified North America backfill insert.",
-      "changed_at": "2027-01-01T12:03:09.478681+00:00"
-    },
-    {
-      "record_id": "inc_106",
+      "record_id": "inc_101",
       "field": "status",
       "reason": "Published after verifying linked sources support description, cause, and severity.",
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
     },
     {
-      "record_id": "inc_107",
+      "record_id": "inc_101",
       "field": "status",
       "reason": "Verified North America backfill insert.",
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
     },
     {
-      "record_id": "inc_107",
+      "record_id": "inc_100",
       "field": "status",
       "reason": "Published after verifying linked sources support description, cause, and severity.",
       "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_100",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_104",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_104",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_105",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_103",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_103",
+      "field": "status",
+      "reason": "Verified North America backfill insert.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_102",
+      "field": "status",
+      "reason": "Published after verifying linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T12:03:09.478681+00:00"
+    },
+    {
+      "record_id": "inc_017",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_028",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_027",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_026",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_025",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
     },
     {
       "record_id": "inc_024",
@@ -128,7 +1442,37 @@
       "changed_at": "2027-01-01T10:11:29.648127+00:00"
     },
     {
-      "record_id": "inc_028",
+      "record_id": "inc_023",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_022",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_021",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_020",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_019",
+      "field": "status",
+      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T10:11:29.648127+00:00"
+    },
+    {
+      "record_id": "inc_018",
       "field": "status",
       "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
       "changed_at": "2027-01-01T10:11:29.648127+00:00"
@@ -140,127 +1484,13 @@
       "changed_at": "2027-01-01T10:11:29.648127+00:00"
     },
     {
-      "record_id": "inc_017",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
       "record_id": "inc_018",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_019",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_020",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_021",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_022",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_023",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_027",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_025",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_026",
-      "field": "status",
-      "reason": "Second seed batch publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T10:11:29.648127+00:00"
-    },
-    {
-      "record_id": "inc_028",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_027",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_026",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_025",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_024",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_023",
       "field": "status",
       "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
       "changed_at": "2027-01-01T10:11:26.577957+00:00"
     },
     {
       "record_id": "inc_022",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_021",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_020",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_019",
-      "field": "status",
-      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
-      "changed_at": "2027-01-01T10:11:26.577957+00:00"
-    },
-    {
-      "record_id": "inc_018",
       "field": "status",
       "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
       "changed_at": "2027-01-01T10:11:26.577957+00:00"
@@ -278,67 +1508,127 @@
       "changed_at": "2027-01-01T10:11:26.577957+00:00"
     },
     {
+      "record_id": "inc_021",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_026",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_027",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_028",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_020",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_023",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_024",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_025",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_019",
+      "field": "status",
+      "reason": "Second seed batch: non-fire criminal damage incident loaded for review.",
+      "changed_at": "2027-01-01T10:11:26.577957+00:00"
+    },
+    {
+      "record_id": "inc_010",
+      "field": "data_notes",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_015",
+      "field": "data_notes",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_014",
+      "field": "data_notes",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_013",
+      "field": "data_notes",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
       "record_id": "inc_012",
       "field": "data_notes",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_001",
-      "field": "incident_type",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_002",
-      "field": "incident_type",
+      "record_id": "inc_005",
+      "field": "data_notes",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
       "record_id": "inc_003",
+      "field": "data_notes",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_002",
+      "field": "data_notes",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_015",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_004",
+      "record_id": "inc_014",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_005",
+      "record_id": "inc_013",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_006",
-      "field": "incident_type",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_007",
-      "field": "incident_type",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_008",
-      "field": "incident_type",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_009",
-      "field": "incident_type",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_010",
+      "record_id": "inc_012",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
@@ -350,151 +1640,115 @@
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_012",
+      "record_id": "inc_010",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_013",
+      "record_id": "inc_009",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_014",
+      "record_id": "inc_008",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_015",
+      "record_id": "inc_007",
+      "field": "incident_type",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_006",
+      "field": "incident_type",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_005",
+      "field": "incident_type",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_004",
+      "field": "incident_type",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_003",
       "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
       "record_id": "inc_002",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_003",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_005",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_010",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_012",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_013",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_014",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_015",
-      "field": "cause",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_002",
-      "field": "data_notes",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_003",
-      "field": "data_notes",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_005",
-      "field": "data_notes",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_010",
-      "field": "data_notes",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_013",
-      "field": "data_notes",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_014",
-      "field": "data_notes",
-      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
-      "changed_at": "2027-01-01T09:54:07.990195+00:00"
-    },
-    {
-      "record_id": "inc_015",
-      "field": "data_notes",
+      "field": "incident_type",
       "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
       "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
       "record_id": "inc_001",
-      "field": "status",
-      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+      "field": "incident_type",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
       "record_id": "inc_015",
-      "field": "status",
-      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
       "record_id": "inc_014",
-      "field": "status",
-      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
       "record_id": "inc_013",
-      "field": "status",
-      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
       "record_id": "inc_012",
-      "field": "status",
-      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
-      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
     },
     {
-      "record_id": "inc_011",
+      "record_id": "inc_010",
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_005",
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_003",
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_002",
+      "field": "cause",
+      "reason": "Schema: scope widened to all criminal damage; cause values renamed (arson to criminal); incident_type=fire backfilled",
+      "changed_at": "2027-01-01T09:54:07.990195+00:00"
+    },
+    {
+      "record_id": "inc_001",
       "field": "status",
       "reason": "Initial seed publication: linked sources support description, cause, and severity.",
       "changed_at": "2027-01-01T09:35:36.366707+00:00"
@@ -549,6 +1803,36 @@
     },
     {
       "record_id": "inc_002",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+    },
+    {
+      "record_id": "inc_015",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+    },
+    {
+      "record_id": "inc_014",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+    },
+    {
+      "record_id": "inc_013",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+    },
+    {
+      "record_id": "inc_012",
+      "field": "status",
+      "reason": "Initial seed publication: linked sources support description, cause, and severity.",
+      "changed_at": "2027-01-01T09:35:36.366707+00:00"
+    },
+    {
+      "record_id": "inc_011",
       "field": "status",
       "reason": "Initial seed publication: linked sources support description, cause, and severity.",
       "changed_at": "2027-01-01T09:35:36.366707+00:00"

@@ -5,6 +5,16 @@
     "id": "inc_026",
     "city": "Dublin",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Dublin People",
+      "height": null,
+      "license": null,
+      "image_url": "https://dublinpeople.com/wp-content/uploads/2022/07/03-new-court-scaled.jpg",
+      "license_url": null,
+      "source_page_url": "https://dublinpeople.com/news/court/articles/2026/11/16/church-theft/"
+    },
     "region": "Dublin",
     "outcome": "convicted",
     "sources": [

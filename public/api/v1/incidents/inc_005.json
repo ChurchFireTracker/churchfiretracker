@@ -5,6 +5,16 @@
     "id": "inc_005",
     "city": "San Gabriel",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "MyNewsLA.com",
+      "height": null,
+      "license": null,
+      "image_url": "https://mynewsla.com/wp-content/uploads/2023/07/San_Gabriel_Fire_Thumbnail.jpeg",
+      "license_url": null,
+      "source_page_url": "https://mynewsla.com/crime/2026/02/13/man-sentenced-in-fire-that-damaged-san-gabriel-mission/"
+    },
     "region": "California",
     "outcome": "convicted",
     "sources": [

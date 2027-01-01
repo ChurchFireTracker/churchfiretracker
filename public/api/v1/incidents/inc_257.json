@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_257",
+    "city": "Longford",
+    "cause": "accidental",
+    "image": null,
+    "region": "County Longford",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2015",
+        "url": "https://www.irishtimes.com/news/inquiry-into-fire-at-cathedral-1.851118",
+        "title": "Inquiry into fire at cathedral",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Irish Times",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2009-12-26"
+      },
+      {
+        "id": "src_2016",
+        "url": "https://www.irishtimes.com/news/social-affairs/religion-and-beliefs/reconstruction-of-st-mel-s-in-longford-documented-by-rte-1.2050480",
+        "title": "Reconstruction of St Mel's in Longford documented by RTÉ",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Irish Times",
+        "archive_url": "https://web.archive.org/web/20250805131515/https://www.irishtimes.com/news/social-affairs/religion-and-beliefs/reconstruction-of-st-mel-s-in-longford-documented-by-rte-1.2050480",
+        "source_type": "news",
+        "published_at": "2014-12-29"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_257",
+    "data_notes": "Severity recorded as major_damage because the exterior shell survived and was reconstructed. Cause recorded as accidental based on reporting that the fire originated in a heating-system chimney flue. Coordinates from Wikidata (Q281026).",
+    "year_built": null,
+    "church_name": "St Mel's Cathedral",
+    "description": "A fire broke out in a chimney flue in the heating system of St Mel's Cathedral in Longford on Christmas morning 2009, gutting the neo-classical cathedral to a shell and destroying historic artefacts. The cathedral was later reconstructed in a €30 million rebuilding project.",
+    "country_iso2": "IE",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2009-12-25",
+    "incident_type": "fire",
+    "outcome_as_of": "2014-12-29",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -7.796463,
+    "latitude": 53.727458
+  }
+}

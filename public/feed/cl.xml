@@ -2,13 +2,83 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ChurchFireTracker incidents in Chile</title>
   <link href="https://churchfiretracker.com/feed/cl.xml" rel="self"/>
-  <updated>2024-11-08T00:00:00Z</updated>
+  <updated>2026-09-28T00:00:00Z</updated>
   <id>https://churchfiretracker.com/feed/cl.xml</id>
+  <entry>
+    <title>Parroquia Inmaculada Concepción de Cerro Castillo (2026-09-26)</title>
+    <link href="https://churchfiretracker.com/incident/inc_406/"/>
+    <id>https://churchfiretracker.com/incident/inc_406/</id>
+    <updated>2026-09-28T00:00:00Z</updated>
+    <summary>Intruders broke into Parroquia Inmaculada Concepción in Viña del Mar's Cerro Castillo neighborhood, damaging the church's infrastructure and stealing copper pipes, liturgical vestments, and sacred vessels valued at roughly 20 million pesos.</summary>
+  </entry>
+  <entry>
+    <title>Capilla Santa Ana (2026-01-12)</title>
+    <link href="https://churchfiretracker.com/incident/inc_409/"/>
+    <id>https://churchfiretracker.com/incident/inc_409/</id>
+    <updated>2026-01-14T00:00:00Z</updated>
+    <summary>A fire completely destroyed the historic Capilla Santa Ana in the Las Compañías sector of La Serena, collapsing its dome and wooden structure. The unused chapel had been awaiting restoration following an earlier fire in 2019.</summary>
+  </entry>
+  <entry>
+    <title>Catedral Metropolitana de Santiago (2026-01-06)</title>
+    <link href="https://churchfiretracker.com/incident/inc_407/"/>
+    <id>https://churchfiretracker.com/incident/inc_407/</id>
+    <updated>2026-01-06T00:00:00Z</updated>
+    <summary>Burglars forced padlocks, chains, and security systems to enter Santiago's Metropolitan Cathedral early on January 6, 2026. They stole 18th-century silver candelabra and religious figures and damaged a silver candelabrum.</summary>
+  </entry>
   <entry>
     <title>Iglesia San Antonio de Padua (2024-10-11)</title>
     <link href="https://churchfiretracker.com/incident/inc_008/"/>
     <id>https://churchfiretracker.com/incident/inc_008/</id>
     <updated>2024-11-08T00:00:00Z</updated>
     <summary>A fire on October 11, 2024 destroyed almost all of the historic Franciscan church of San Antonio de Padua in Iquique. Firefighters traced the origin to an electrical fault on the second floor above the altar dome.</summary>
+  </entry>
+  <entry>
+    <title>Capilla Nuestra Señora de Fátima (Allipén) (2022-05-18)</title>
+    <link href="https://churchfiretracker.com/incident/inc_408/"/>
+    <id>https://churchfiretracker.com/incident/inc_408/</id>
+    <updated>2022-05-20T00:00:00Z</updated>
+    <summary>An early-morning fire completely destroyed Capilla Nuestra Señora de Fátima in the Allipén area along the road between Freire and Radal. Carabineros stated that initial investigative findings ruled out intentional third-party involvement.</summary>
+  </entry>
+  <entry>
+    <title>Parroquia de la Asunción (2020-10-18)</title>
+    <link href="https://churchfiretracker.com/incident/inc_400/"/>
+    <id>https://churchfiretracker.com/incident/inc_400/</id>
+    <updated>2026-05-05T00:00:00Z</updated>
+    <summary>A fire was set at Parroquia de la Asunción in central Santiago during protests marking the anniversary of the October 2019 unrest. The blaze engulfed much of the church and caused its bell tower to collapse.</summary>
+  </entry>
+  <entry>
+    <title>Iglesia de San Francisco de Borja (2020-10-18)</title>
+    <link href="https://churchfiretracker.com/incident/inc_401/"/>
+    <id>https://churchfiretracker.com/incident/inc_401/</id>
+    <updated>2020-10-18T00:00:00Z</updated>
+    <summary>Masked individuals broke into Iglesia de San Francisco de Borja, the institutional church of Carabineros in Santiago, looted furnishings for barricades, and set the building on fire during protests. After firefighters extinguished an initial blaze, the church burned again that night, destroying much of its interior.</summary>
+  </entry>
+  <entry>
+    <title>Iglesia San Francisco de Ancud (2020-01-22)</title>
+    <link href="https://churchfiretracker.com/incident/inc_403/"/>
+    <id>https://churchfiretracker.com/incident/inc_403/</id>
+    <updated>2021-07-02T00:00:00Z</updated>
+    <summary>An early-morning fire completely destroyed the century-old Iglesia San Francisco in Ancud, on Chiloé Island. The wooden structure collapsed and the flames also reached the adjacent parish house.</summary>
+  </entry>
+  <entry>
+    <title>Iglesia de la Veracruz (2019-11-12)</title>
+    <link href="https://churchfiretracker.com/incident/inc_402/"/>
+    <id>https://churchfiretracker.com/incident/inc_402/</id>
+    <updated>2026-05-05T00:00:00Z</updated>
+    <summary>A fire damaged the interior of Iglesia de la Veracruz, a 19th-century national historic monument in Santiago's Barrio Lastarria, during protests in November 2019. Heritage and municipal authorities inspected the damage the following day.</summary>
+  </entry>
+  <entry>
+    <title>Iglesia Evangélica del Sector Niágara (2016-01-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_405/"/>
+    <id>https://churchfiretracker.com/incident/inc_405/</id>
+    <updated>2021-10-15T00:00:00Z</updated>
+    <summary>An evangelical church in the Niágara sector of Padre Las Casas was burned during a religious service in 2016. The Temuco Oral Criminal Court convicted two brothers, Pablo and Benito Trangol Galindo, of arson and sentenced them to 10 years and one day in prison, a verdict upheld on appeal.</summary>
+  </entry>
+  <entry>
+    <title>Iglesia San Francisco del Cerro Barón (2013-08-02)</title>
+    <link href="https://churchfiretracker.com/incident/inc_404/"/>
+    <id>https://churchfiretracker.com/incident/inc_404/</id>
+    <updated>2014-06-26T00:00:00Z</updated>
+    <summary>A fire completely destroyed the historic Iglesia San Francisco del Cerro Barón in Valparaíso. An investigation by Carabineros' Labocar unit determined the blaze originated from an overheated grill at adjacent university premises.</summary>
   </entry>
 </feed>

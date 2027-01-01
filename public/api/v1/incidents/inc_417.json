@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_417",
+    "city": "Roma",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Queensland",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_3031",
+        "url": "https://www.abc.net.au/news/2023-07-27/roma-church-suspicious-fire-queensland/102653910",
+        "title": "'Suspicious' fire destroys abandoned church in Roma, western Queensland",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "location"
+        ],
+        "publisher": "ABC News (Australia)",
+        "archive_url": "https://web.archive.org/web/20240301040908/https://www.abc.net.au/news/2023-07-27/roma-church-suspicious-fire-queensland/102653910",
+        "source_type": "news",
+        "published_at": "2023-07-27"
+      },
+      {
+        "id": "src_3032",
+        "url": "https://mypolice.qld.gov.au/news/2023/08/16/arson-charges-roma/",
+        "title": "Arson charges, Roma",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Queensland Police Service",
+        "archive_url": "https://web.archive.org/web/20260723233956/https://mypolice.qld.gov.au/news/2023/08/16/arson-charges-roma/",
+        "source_type": "police_fire_record",
+        "published_at": "2023-08-16"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_417",
+    "data_notes": "Cause: suspected_criminal; Queensland Police charged a 39-year-old Roma man with arson, endangering property by fire, and stealing on Aug 16, 2023.",
+    "year_built": null,
+    "church_name": "Former Christian Outreach Centre (Roma)",
+    "description": "An early-morning fire destroyed an abandoned former Christian Outreach Centre church building on Arthur Street in Roma, western Queensland. Queensland Police treated the fire as suspicious and later charged a 39-year-old man with arson.",
+    "country_iso2": "AU",
+    "denomination": "Pentecostal",
+    "history_note": null,
+    "incident_date": "2023-07-26",
+    "incident_type": "fire",
+    "outcome_as_of": "2023-08-16",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": 148.7884743,
+    "latitude": -26.5786988
+  }
+}

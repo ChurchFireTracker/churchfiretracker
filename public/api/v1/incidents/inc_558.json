@@ -1,0 +1,65 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_558",
+    "city": "Baghdad",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Baghdad",
+    "outcome": "arrested",
+    "sources": [
+      {
+        "id": "src_4010",
+        "url": "https://www.bbc.co.uk/news/world-middle-east-11463544",
+        "title": "Baghdad church hostage drama ends in bloodbath",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20261115051618/https://www.bbc.co.uk/news/world-middle-east-11463544",
+        "source_type": "news",
+        "published_at": "2010-11-01"
+      },
+      {
+        "id": "src_4011",
+        "url": "https://www.reuters.com/article/world/iraq-arrests-12-suspects-in-baghdad-church-attack-idUSTRE6AQ18O/",
+        "title": "Iraq arrests 12 suspects in Baghdad church attack",
+        "language": "en",
+        "supports": [
+          "cause",
+          "outcome",
+          "date"
+        ],
+        "publisher": "Reuters",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2010-11-27"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_558",
+    "data_notes": "Cause: confirmed_criminal (Islamic State of Iraq claimed responsibility; Iraqi authorities confirmed terrorist attack and arrested 12 suspects). Severity: major_damage to interior from explosives and assault.",
+    "year_built": 1968,
+    "church_name": "Our Lady of Salvation Syriac Catholic Cathedral (Sayidat al-Nejat)",
+    "description": "An explosion outside Our Lady of Salvation Syriac Catholic Cathedral in Baghdad's Karrada district was followed by an armed siege inside the church during evening Mass, leaving the church interior heavily damaged. The Islamic State of Iraq claimed responsibility, and Iraqi authorities later reported arresting 12 suspects.",
+    "country_iso2": "IQ",
+    "denomination": "Syriac Catholic",
+    "history_note": null,
+    "incident_date": "2010-10-31",
+    "incident_type": "explosion",
+    "outcome_as_of": "2010-11-27",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 44.4264,
+    "latitude": 33.3016
+  }
+}

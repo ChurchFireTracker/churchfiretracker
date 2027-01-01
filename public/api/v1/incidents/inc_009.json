@@ -5,6 +5,16 @@
     "id": "inc_009",
     "city": "Treze de Maio",
     "cause": "accidental",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "ND Mais",
+      "height": null,
+      "license": null,
+      "image_url": "https://static.ndmais.com.br/2026/11/incendio-em-treze-de-maio-1300x731-1-1200x675.jpg",
+      "license_url": null,
+      "source_page_url": "https://ndmais.com.br/seguranca/laudo-pericial-revela-causa-do-incendio-que-destruiu-completamente-igreja-sc/"
+    },
     "region": "Santa Catarina",
     "outcome": "unknown",
     "sources": [

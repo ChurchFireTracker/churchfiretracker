@@ -1,0 +1,68 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_567",
+    "city": "Jaranwala",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Punjab",
+    "outcome": "arrested",
+    "sources": [
+      {
+        "id": "src_4025",
+        "url": "https://www.bbc.com/news/world-asia-66517901",
+        "title": "Pakistan: More than 100 arrested after churches burned",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20261109032600/https://www.bbc.com/news/world-asia-66517901",
+        "source_type": "news",
+        "published_at": "2023-08-17"
+      },
+      {
+        "id": "src_4026",
+        "url": "https://apnews.com/article/pakistan-churches-christians-attacked-blasphemy-43ef3eea286f5da8f269d1f12f524b85",
+        "title": "Pakistan arrests 129 Muslims after mob attacks on churches and homes of minority Christians",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Associated Press",
+        "archive_url": "http://web.archive.org/web/20251211161338/https://apnews.com/article/pakistan-churches-christians-attacked-blasphemy-43ef3eea286f5da8f269d1f12f524b85",
+        "source_type": "news",
+        "published_at": "2023-08-17"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_567",
+    "data_notes": "Cause: suspected_criminal (mob arson with mass arrests; court outcomes across Jaranwala cases varied). Severity: total_loss (BBC described the church as smoldering ruins).",
+    "year_built": null,
+    "church_name": "Salvation Army Church, Jaranwala",
+    "description": "A mob set fire to the historic Salvation Army Church in Jaranwala during unrest following blasphemy allegations, leaving the church in smoldering ruins. Punjab police confirmed the arrest of more than 120 suspects in connection with the attacks on churches and homes.",
+    "country_iso2": "PK",
+    "denomination": "Salvation Army",
+    "history_note": null,
+    "incident_date": "2023-08-16",
+    "incident_type": "fire",
+    "outcome_as_of": "2023-08-17",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 73.4187,
+    "latitude": 31.3338
+  }
+}

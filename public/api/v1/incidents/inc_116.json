@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_116",
+    "city": "Wakefield",
+    "cause": "accidental",
+    "image": null,
+    "region": "Massachusetts",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1016",
+        "url": "https://www.boston.com/news/local-news/2018/10/24/wakefield-first-baptist-church-statement-after-fire/",
+        "title": "'We are grateful to God and to you': Wakefield church shares statement after fire destroys historic sanctuary",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Boston.com",
+        "archive_url": "https://web.archive.org/web/20250818115009/https://www.boston.com/news/local-news/2018/10/24/wakefield-first-baptist-church-statement-after-fire/",
+        "source_type": "news",
+        "published_at": "2018-10-24"
+      },
+      {
+        "id": "src_1017",
+        "url": "https://www.cbsnews.com/boston/news/wakefield-first-baptist-church-fire-reopening/",
+        "title": "6 years after destructive fire, Massachusetts church celebrates grand reopening",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "location"
+        ],
+        "publisher": "CBS Boston",
+        "archive_url": "https://web.archive.org/web/20251107193453/https://www.cbsnews.com/boston/news/wakefield-first-baptist-church-fire-reopening/",
+        "source_type": "news",
+        "published_at": "2024-09-08"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_116",
+    "data_notes": "Both Boston.com (2018-10-24) and CBS Boston (2024-09-08) report the fire was sparked by a lightning strike and destroyed the nearly 150-year-old building; congregation reopened in a new building in September 2024. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "First Baptist Church of Wakefield",
+    "description": "On the night of October 23, 2018, a seven-alarm fire destroyed the historic First Baptist Church on Lafayette Street in Wakefield, Massachusetts, collapsing its 180-foot steeple. Authorities determined the blaze was caused by a lightning strike.",
+    "country_iso2": "US",
+    "denomination": "Baptist",
+    "history_note": null,
+    "incident_date": "2018-10-23",
+    "incident_type": "fire",
+    "outcome_as_of": "2024-09-08",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -71.07283,
+    "latitude": 42.50648
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_563",
+    "city": "Peshawar",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Khyber Pakhtunkhwa",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4019",
+        "url": "https://www.bbc.com/news/world-asia-24193734",
+        "title": "Pakistan church blast kills dozens",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20250816014045/https://www.bbc.com/news/world-asia-24193734",
+        "source_type": "news",
+        "published_at": "2013-09-22"
+      },
+      {
+        "id": "src_4020",
+        "url": "https://www.theguardian.com/world/2013/sep/23/pakistan-church-bombings-christian-minority",
+        "title": "Pakistan church bomb: Christians mourn 85 killed in Peshawar suicide attack",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Guardian",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2013-09-23"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_563",
+    "data_notes": "Cause: confirmed_criminal per Pakistani police statements and Taliban-linked militant claim of responsibility.",
+    "year_built": 1883,
+    "church_name": "All Saints Church",
+    "description": "Two suicide bombers detonated explosives outside Peshawar's historic All Saints Church as worshippers exited Sunday Mass, damaging the church exterior and entrance area. Militants linked to the Pakistani Taliban claimed responsibility.",
+    "country_iso2": "PK",
+    "denomination": "Church of Pakistan (Anglican)",
+    "history_note": null,
+    "incident_date": "2013-09-22",
+    "incident_type": "explosion",
+    "outcome_as_of": "2013-09-25",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 71.5739,
+    "latitude": 34.0067
+  }
+}

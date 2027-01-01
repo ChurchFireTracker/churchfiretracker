@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Indonesia</title>
+  <link href="https://churchfiretracker.com/feed/id.xml" rel="self"/>
+  <updated>2021-03-28T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/id.xml</id>
+  <entry>
+    <title>Sacred Heart of Jesus Cathedral (2021-03-28)</title>
+    <link href="https://churchfiretracker.com/incident/inc_582/"/>
+    <id>https://churchfiretracker.com/incident/inc_582/</id>
+    <updated>2021-03-28T00:00:00Z</updated>
+    <summary>A suicide bomb exploded outside Sacred Heart of Jesus Cathedral in Makassar on Palm Sunday after security guards turned away an attacker on a motorbike attempting to enter the cathedral grounds, damaging the cathedral gate and exterior.</summary>
+  </entry>
+  <entry>
+    <title>Santa Maria Tak Bercela Catholic Church (2018-05-13)</title>
+    <link href="https://churchfiretracker.com/incident/inc_579/"/>
+    <id>https://churchfiretracker.com/incident/inc_579/</id>
+    <updated>2018-05-13T00:00:00Z</updated>
+    <summary>Two suicide bombers on motorcycles detonated explosives near the entrance of Santa Maria Tak Bercela Catholic Church in Surabaya between Sunday morning services, scattering debris and damaging the church entrance area. Indonesian police said the attack was part of coordinated family-led bombings across three Surabaya churches, and the Islamic State group claimed responsibility.</summary>
+  </entry>
+  <entry>
+    <title>GKI Diponegoro (Indonesian Christian Church Diponegoro) (2018-05-13)</title>
+    <link href="https://churchfiretracker.com/incident/inc_580/"/>
+    <id>https://churchfiretracker.com/incident/inc_580/</id>
+    <updated>2018-05-13T00:00:00Z</updated>
+    <summary>Suicide bombers struck GKI Diponegoro Church in Surabaya minutes after a bombing at Santa Maria Catholic Church, damaging the church compound. Indonesian police attributed the bombing to the same family behind two other church blasts that morning.</summary>
+  </entry>
+  <entry>
+    <title>Surabaya Center Pentecostal Church (GPdI Pantekosta Pusat Surabaya) (2018-05-13)</title>
+    <link href="https://churchfiretracker.com/incident/inc_581/"/>
+    <id>https://churchfiretracker.com/incident/inc_581/</id>
+    <updated>2018-05-13T00:00:00Z</updated>
+    <summary>A car bomb was driven into the Surabaya Center Pentecostal Church on Jalan Arjuno as part of coordinated Sunday morning bombings across three Surabaya churches, sparking a fire and causing heavy damage to the church front and parking area.</summary>
+  </entry>
+  <entry>
+    <title>Oikumene Christian Church, Sengkotek (2016-11-13)</title>
+    <link href="https://churchfiretracker.com/incident/inc_583/"/>
+    <id>https://churchfiretracker.com/incident/inc_583/</id>
+    <updated>2016-11-17T00:00:00Z</updated>
+    <summary>An assailant threw a homemade Molotov-style explosive device at the Oikumene Christian Church in Sengkotek subdistrict, Samarinda, damaging the church grounds and parked motorcycles. Indonesian National Police identified and detained the perpetrator and later named additional suspects.</summary>
+  </entry>
+  <entry>
+    <title>Bethel Injil Sepenuh Church (GBIS Kepunton) (2011-09-25)</title>
+    <link href="https://churchfiretracker.com/incident/inc_584/"/>
+    <id>https://churchfiretracker.com/incident/inc_584/</id>
+    <updated>2011-09-25T00:00:00Z</updated>
+    <summary>A suicide bomber detonated an explosive device near the entrance of Bethel Injil Sepenuh Church (GBIS Kepunton) in Solo, Central Java, as worshippers exited a Sunday service, damaging the church entrance.</summary>
+  </entry>
+</feed>

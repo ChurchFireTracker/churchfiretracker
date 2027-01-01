@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_412",
+    "city": "Carlton",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Victoria",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3025",
+        "url": "https://www.theage.com.au/national/victoria/st-judes-anglican-church-damaged-in-carlton-fire-20141018-1180oy.html",
+        "title": "St Jude's Anglican Church damaged in Carlton fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Age",
+        "archive_url": "https://web.archive.org/web/20231011190113/https://www.theage.com.au/national/victoria/st-judes-anglican-church-damaged-in-carlton-fire-20141018-1180oy.html",
+        "source_type": "news",
+        "published_at": "2014-10-18"
+      },
+      {
+        "id": "src_3026",
+        "url": "https://sydneyanglicans.net/news/st-judes-carlton-damaged-by-fire/42442",
+        "title": "St Jude’s Carlton damaged by fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Sydney Anglicans",
+        "archive_url": "https://web.archive.org/web/20260815125751/https://sydneyanglicans.net/news/st-judes-carlton-damaged-by-fire/42442",
+        "source_type": "news",
+        "published_at": "2014-10-24"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_412",
+    "data_notes": "Cause: suspected_criminal because police treated the blaze as suspicious and interviewed two men, who were released without charge while inquiries continued.",
+    "year_built": null,
+    "church_name": "St Jude's Anglican Church",
+    "description": "An early-morning fire broke out at St Jude's Anglican Church on Lygon Street in Carlton, Melbourne, engulfing the roof, windows, and basement and causing more than A$500,000 in damage before firefighters contained it to one end of the building.",
+    "country_iso2": "AU",
+    "denomination": "Anglican",
+    "history_note": null,
+    "incident_date": "2014-10-18",
+    "incident_type": "fire",
+    "outcome_as_of": "2014-10-24",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 144.9684343,
+    "latitude": -37.8004228
+  }
+}

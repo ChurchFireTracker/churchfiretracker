@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_551",
+    "city": "Alexandria",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Alexandria",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4000",
+        "url": "https://apnews.com/article/88b8fef3a96e433c902a303cd5db928e",
+        "title": "Suicide bombers kill 44 at Palm Sunday services in Egypt",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Associated Press",
+        "archive_url": "http://web.archive.org/web/20240904231019/https://apnews.com/article/88b8fef3a96e433c902a303cd5db928e",
+        "source_type": "news",
+        "published_at": "2017-04-09"
+      },
+      {
+        "id": "src_4001",
+        "url": "https://www.cbc.ca/news/world/egypt-church-bombing-1.4062795",
+        "title": "Twin church bombings in Egypt kill more than 40",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "http://web.archive.org/web/20261119024648/https://www.cbc.ca/news/world/egypt-church-bombing-1.4062795",
+        "source_type": "news",
+        "published_at": "2017-04-09"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_551",
+    "data_notes": "Cause: confirmed_criminal per Egyptian Interior Ministry and ISIS claim. Severity: major_damage at cathedral entrance and compound.",
+    "year_built": null,
+    "church_name": "Saint Mark's Coptic Orthodox Cathedral",
+    "description": "An explosion struck Saint Mark's Coptic Orthodox Cathedral in Alexandria during Palm Sunday services, hours after a bombing in Tanta. Egypt's Interior Ministry identified the blast as a suicide bombing, and the Islamic State group claimed responsibility.",
+    "country_iso2": "EG",
+    "denomination": "Coptic Orthodox",
+    "history_note": null,
+    "incident_date": "2017-04-09",
+    "incident_type": "explosion",
+    "outcome_as_of": "2017-04-09",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 29.8998,
+    "latitude": 31.1981
+  }
+}

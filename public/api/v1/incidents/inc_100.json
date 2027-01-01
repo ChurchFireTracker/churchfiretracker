@@ -5,6 +5,16 @@
     "id": "inc_100",
     "city": "Wiggins",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "U.S. Department of Justice",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png",
+      "license_url": null,
+      "source_page_url": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-federal-civil-rights-and-arson-charges-setting-fire-mormon-church"
+    },
     "region": "Mississippi",
     "outcome": "convicted",
     "sources": [

@@ -5,6 +5,7 @@
     "id": "inc_103",
     "city": "Rockford",
     "cause": "confirmed_criminal",
+    "image": null,
     "region": "Illinois",
     "outcome": "convicted",
     "sources": [

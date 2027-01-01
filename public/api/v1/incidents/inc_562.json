@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_562",
+    "city": "Batticaloa",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Eastern Province",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4017",
+        "url": "https://www.ft.lk/news/Funds-released-to-reconstruct-St-Anthony-s-Church-St-Sebastian-s-Church-and-Zion-Church/56-677931",
+        "title": "Funds released to reconstruct St. Anthony's Church, St. Sebastian's Church and Zion Church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Daily FT",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2019-05-10"
+      },
+      {
+        "id": "src_4018",
+        "url": "https://www.tamilguardian.com/content/batticaloa-mourns-children-killed-zion-church-bombing",
+        "title": "Batticaloa mourns children killed in Zion church bombing",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "Tamil Guardian",
+        "archive_url": "http://web.archive.org/web/20240908153108/https://www.tamilguardian.com/content/batticaloa-mourns-children-killed-zion-church-bombing",
+        "source_type": "news",
+        "published_at": "2019-04-27"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_562",
+    "data_notes": "Part of the April 21, 2019 Easter Sunday bombings. Cause: confirmed_criminal per Sri Lankan government statements.",
+    "year_built": null,
+    "church_name": "Zion Church",
+    "description": "A suicide bomb explosion struck Zion Church in Batticaloa during Easter Sunday services, causing significant damage to the church building. Sri Lanka's Cabinet later approved reconstruction and rehabilitation funds for the church.",
+    "country_iso2": "LK",
+    "denomination": "Evangelical",
+    "history_note": null,
+    "incident_date": "2019-04-21",
+    "incident_type": "explosion",
+    "outcome_as_of": "2019-05-10",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:48.709909+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 81.6989,
+    "latitude": 7.7171
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_559",
+    "city": "Mosul",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Nineveh",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4012",
+        "url": "https://www.unesco.org/en/revive-mosul/al-saaa-convent",
+        "title": "Al-Saa'a Convent",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "UNESCO",
+        "archive_url": "http://web.archive.org/web/20260907090355/https://www.unesco.org/en/revive-mosul/al-saaa-convent",
+        "source_type": "official_statement",
+        "published_at": "2022-03-04"
+      },
+      {
+        "id": "src_4013",
+        "url": "https://www.catholicnewsagency.com/news/256504/church-destroyed-by-isis-in-iraq-completely-restored-10-years-later",
+        "title": "Church destroyed by ISIS in Iraq completely restored 10 years later",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Catholic News Agency",
+        "archive_url": "http://web.archive.org/web/20251214005536/https://www.catholicnewsagency.com/news/256504/church-destroyed-by-isis-in-iraq-completely-restored-10-years-later",
+        "source_type": "news",
+        "published_at": "2024-01-11"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_559",
+    "data_notes": "Date: year precision (2014) covering damage inflicted during Daesh occupation of Mosul. Severity: major_damage (church damaged and convent ransacked; later restored rather than total loss).",
+    "year_built": 1873,
+    "church_name": "Dominican Church of Our Lady of the Hour (Al-Saa'a)",
+    "description": "During the Islamic State occupation of Mosul beginning in 2014, the Dominican Church of Our Lady of the Hour (Al-Saa'a) suffered severe structural damage and its convent was looted and ransacked. UNESCO and the Dominican Order later led a multi-year restoration of the complex.",
+    "country_iso2": "IQ",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2014-06-01",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2024-01-11",
+    "date_precision": "year",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 43.1283,
+    "latitude": 36.3422
+  }
+}

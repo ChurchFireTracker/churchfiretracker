@@ -5,6 +5,16 @@
     "id": "inc_028",
     "city": "El Campo",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Crossroads Today (KAVU)",
+      "height": null,
+      "license": null,
+      "image_url": "https://bloximages.newyork1.vip.townnews.com/crossroadstoday.com/content/tncms/assets/v3/editorial/c/32/c321195e-57de-11ee-a196-7facad50768a/650b3202c4b47.image.jpg?crop=1920%2C1008%2C0%2C35&amp;resize=1200%2C630&amp;order=crop%2Cresize",
+      "license_url": null,
+      "source_page_url": "https://www.crossroadstoday.com/news/crime/el-campo-man-sentenced-for-stealing-church-tabernacle/article_c1f5641b-51de-45ac-9f3e-e04995bf960f.html"
+    },
     "region": "Texas",
     "outcome": "convicted",
     "sources": [

@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_413",
+    "city": "Brighton",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Victoria",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3027",
+        "url": "https://www.bbc.com/news/world-australia-32126847",
+        "title": "Victoria police probe church fires",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "https://web.archive.org/web/20260418050213/https://www.bbc.com/news/world-australia-32126847",
+        "source_type": "news",
+        "published_at": "2015-04-01"
+      },
+      {
+        "id": "src_3028",
+        "url": "https://www.news.com.au/national/crime/melbourne-church-blaze-sites-house-shameful-history-of-abuse/news-story/b23939b06ee6e1614df3964cf9190ee8",
+        "title": "Melbourne church blaze sites house shameful history of abuse",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "news.com.au",
+        "archive_url": "https://web.archive.org/web/20260103062857/https://www.news.com.au/national/crime/melbourne-church-blaze-sites-house-shameful-history-of-abuse/news-story/b23939b06ee6e1614df3964cf9190ee8",
+        "source_type": "news",
+        "published_at": "2015-04-02"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_413",
+    "data_notes": "Cause: suspected_criminal per Victoria Police treating the blaze as suspicious. Severity: major_damage (BBC reported the church was 'almost destroyed').",
+    "year_built": null,
+    "church_name": "St James Catholic Church",
+    "description": "A suspicious fire nearly destroyed the 123-year-old St James Catholic Church on North Road in Brighton, Melbourne. Victoria Police investigated the blaze alongside two other church fires in Melbourne that week.",
+    "country_iso2": "AU",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2015-03-30",
+    "incident_type": "fire",
+    "outcome_as_of": "2015-04-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 144.9957991,
+    "latitude": -37.9081962
+  }
+}

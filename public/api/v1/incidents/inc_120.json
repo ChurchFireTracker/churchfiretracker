@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_120",
+    "city": "Oliver",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "British Columbia",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1021",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/catholic-churches-burned-osoyoos-penticton-1.6073976",
+        "title": "Overnight fires destroy 2 Catholic churches in Okanagan",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20260830134642/https://www.cbc.ca/news/canada/british-columbia/catholic-churches-burned-osoyoos-penticton-1.6073976",
+        "source_type": "news",
+        "published_at": "2021-06-21"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_120",
+    "data_notes": "RCMP stated the fire was being treated as suspicious. City-level coordinates for Oliver via Open-Meteo.",
+    "year_built": null,
+    "church_name": "St. Gregory's Church (Osoyoos Indian Band)",
+    "description": "Around 3:10 a.m. on June 21, 2021, an overnight fire burned St. Gregory's Church on Osoyoos Indian Band lands near Oliver, British Columbia, to the ground. RCMP treated the fire as suspicious, and the local volunteer fire chief said early indications pointed to a liquid accelerant.",
+    "country_iso2": "CA",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2021-06-21",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-06-21",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:06:23.603034+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -119.5524,
+    "latitude": 49.18306
+  }
+}

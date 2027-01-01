@@ -5,6 +5,16 @@
     "id": "inc_001",
     "city": "Paris",
     "cause": "undetermined",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "The Local France",
+      "height": null,
+      "license": null,
+      "image_url": "https://assets.thelocal.com/cdn-cgi/rs:fill:1200:675/quality:75/plain/https://apiwp.thelocal.com/wp-content/uploads/2024/11/watermarks-logo-AFP__20241109__36LR6Q4__v1__Preview__NotreDameFilesFranceReligionHeritageSecurityFir.jpg@webp",
+      "license_url": null,
+      "source_page_url": "https://www.thelocal.fr/20241109/no-culprit-found-five-years-on-from-notre-dame-fire"
+    },
     "region": "Île-de-France",
     "outcome": "unknown",
     "sources": [

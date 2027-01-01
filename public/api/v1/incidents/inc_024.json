@@ -5,6 +5,16 @@
     "id": "inc_024",
     "city": "Geita",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "ACI Africa",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.aciafrica.org/index.php/images/tanzania_1677737904_1705531674.webp?w=1200&amp;format=jpeg",
+      "license_url": null,
+      "source_page_url": "https://www.aciafrica.org/index.php/news/10041/desecrator-of-catholic-cathedral-in-tanzania-sentenced-to-three-years-in-prison"
+    },
     "region": "Geita",
     "outcome": "convicted",
     "sources": [

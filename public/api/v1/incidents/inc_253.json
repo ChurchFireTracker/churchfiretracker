@@ -1,0 +1,74 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_253",
+    "city": "Porvoo",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Yle",
+      "height": null,
+      "license": null,
+      "image_url": "https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/39-12692236617e49e05397",
+      "license_url": null,
+      "source_page_url": "https://yle.fi/a/3-5225846"
+    },
+    "region": "Uusimaa",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_2007",
+        "url": "https://yle.fi/a/3-5225846",
+        "title": "Arson Likely Cause of Porvoo Cathedral Fire",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Yle",
+        "archive_url": "https://web.archive.org/web/20260223202126/https://yle.fi/a/3-5225846",
+        "source_type": "news",
+        "published_at": "2006-05-29"
+      },
+      {
+        "id": "src_2008",
+        "url": "https://yle.fi/a/3-5750801",
+        "title": "Jail Sentence for Porvoo Cathedral Arsonist",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome"
+        ],
+        "publisher": "Yle",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2006-08-31"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_253",
+    "data_notes": "Severity recorded as major_damage because the roof was destroyed while the medieval stone structure survived. Coordinates from Wikidata (Q1236616).",
+    "year_built": null,
+    "church_name": "Porvoo Cathedral (Porvoon tuomiokirkko)",
+    "description": "An arson fire originating outside the 15th-century Porvoo Cathedral destroyed its roof and caused extensive damage to the historic Lutheran building. In August 2006, the Porvoo District Court sentenced an 18-year-old man to three years and two months in prison for the attack.",
+    "country_iso2": "FI",
+    "denomination": "Evangelical Lutheran",
+    "history_note": null,
+    "incident_date": "2006-05-29",
+    "incident_type": "fire",
+    "outcome_as_of": "2006-08-31",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 25.65784595,
+    "latitude": 60.3971901
+  }
+}

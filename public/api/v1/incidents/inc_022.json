@@ -5,6 +5,7 @@
     "id": "inc_022",
     "city": "Wichita",
     "cause": "confirmed_criminal",
+    "image": null,
     "region": "Kansas",
     "outcome": "convicted",
     "sources": [

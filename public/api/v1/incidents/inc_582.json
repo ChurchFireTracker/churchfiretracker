@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_582",
+    "city": "Makassar",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "South Sulawesi",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4044",
+        "url": "https://www.catholicnewsagency.com/news/247091/palm-sunday-bombing-at-cathedral-in-indonesia-injures-catholics-leaving-mass",
+        "title": "Palm Sunday bombing at cathedral in Indonesia injures Catholics leaving Mass",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Catholic News Agency",
+        "archive_url": "http://web.archive.org/web/20260114160916/https://www.catholicnewsagency.com/news/247091/palm-sunday-bombing-at-cathedral-in-indonesia-injures-catholics-leaving-mass",
+        "source_type": "news",
+        "published_at": "2021-03-28"
+      },
+      {
+        "id": "src_4045",
+        "url": "https://www.independent.co.uk/asia/southeast-asia/palm-sunday-indonesia-suicide-bomb-pope-b1823608.html",
+        "title": "Pope calls for prayers for 20 injured in Palm Sunday suicide bombing in Indonesia",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "date",
+          "location"
+        ],
+        "publisher": "The Independent",
+        "archive_url": "http://web.archive.org/web/20260203194420/https://www.independent.co.uk/asia/southeast-asia/palm-sunday-indonesia-suicide-bomb-pope-b1823608.html",
+        "source_type": "news",
+        "published_at": "2021-03-28"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_582",
+    "data_notes": "Cause: confirmed_criminal (suicide bombing at cathedral gate during Palm Sunday Mass). Severity: minor_damage (blast occurred at outer gate after guards blocked entry).",
+    "year_built": 1900,
+    "church_name": "Sacred Heart of Jesus Cathedral",
+    "description": "A suicide bomb exploded outside Sacred Heart of Jesus Cathedral in Makassar on Palm Sunday after security guards turned away an attacker on a motorbike attempting to enter the cathedral grounds, damaging the cathedral gate and exterior.",
+    "country_iso2": "ID",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2021-03-28",
+    "incident_type": "explosion",
+    "outcome_as_of": "2021-03-28",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:52.659393+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 119.4094,
+    "latitude": -5.1342
+  }
+}

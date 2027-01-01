@@ -5,6 +5,7 @@ import { countryName } from "@/lib/countries";
 import { formatIncidentDate } from "@/lib/format";
 import { causeLabel, incidentTypeLabel, SEVERITY_LABELS } from "@/lib/labels";
 import type { IncidentFeature } from "@/lib/types";
+import { ChurchPhoto } from "./ChurchPhoto";
 
 type SortKey = "church" | "date" | "country" | "type" | "cause" | "severity";
 
@@ -74,6 +75,11 @@ export function IncidentTable({
             <tr key={incident.id}>
               <td>
                 <button type="button" className="icon-button" onClick={() => onSelect(incident.id)}>
+                  <ChurchPhoto
+                    image={incident.properties.image}
+                    churchName={incident.properties.church_name}
+                    compact
+                  />
                   {incident.properties.church_name}
                 </button>
               </td>

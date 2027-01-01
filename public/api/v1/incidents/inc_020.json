@@ -5,6 +5,16 @@
     "id": "inc_020",
     "city": "Hopkinsville",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Christian County Now",
+      "height": null,
+      "license": null,
+      "image_url": "https://christiancountynow.com/wp-content/blogs.dir/276/files/2023/09/shutterstock_517017550.jpg",
+      "license_url": null,
+      "source_page_url": "https://christiancountynow.com/news/267762-vandal-arrested-after-inflicting-20000-worth-of-damage-to-hopkinsville-church/"
+    },
     "region": "Kentucky",
     "outcome": "convicted",
     "sources": [

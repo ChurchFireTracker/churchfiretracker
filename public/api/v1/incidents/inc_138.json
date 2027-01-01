@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_138",
+    "city": "Tofino",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "British Columbia",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1039",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/tofino-kitwanga-anglican-church-fire-1.6088601",
+        "title": "Overnight fires at 2 Anglican churches in B.C. deemed suspicious",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20261011161108/https://www.cbc.ca/news/canada/british-columbia/tofino-kitwanga-anglican-church-fire-1.6088601",
+        "source_type": "news",
+        "published_at": "2021-07-02"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_138",
+    "data_notes": "RCMP deemed the fire suspicious; CBC headline notes minimal damage and body notes part of a wall was destroyed before extinguishment. City-level coordinates via Open-Meteo.",
+    "year_built": null,
+    "church_name": "St. Columba Anglican Church",
+    "description": "Around 4 a.m. on July 2, 2021, an Anglican church in Tofino, British Columbia, was set ablaze, destroying part of a wall before firefighters extinguished the flames with minimal overall damage. RCMP deemed the fire suspicious.",
+    "country_iso2": "CA",
+    "denomination": "Anglican",
+    "history_note": null,
+    "incident_date": "2021-07-02",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-07-02",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:05.78414+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": -125.90744,
+    "latitude": 49.15314
+  }
+}

@@ -5,6 +5,16 @@
     "id": "inc_027",
     "city": "London",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BBC News",
+      "height": null,
+      "license": null,
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68f9/live/f60309d0-1bb9-11f1-801d-ed3cff6bf876.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bbc.co.uk/news/articles/cqxd10y1egjo"
+    },
     "region": "Greater London",
     "outcome": "convicted",
     "sources": [

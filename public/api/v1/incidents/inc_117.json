@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_117",
+    "city": "New York City",
+    "cause": "accidental",
+    "image": null,
+    "region": "New York",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1018",
+        "url": "https://nypost.com/2001/12/20/power-strip-sparked-fire-at-st-john/",
+        "title": "POWER STRIP SPARKED FIRE AT ST. JOHN",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "New York Post",
+        "archive_url": "https://web.archive.org/web/20240712152515/https://nypost.com/2001/12/20/power-strip-sparked-fire-at-st-john/",
+        "source_type": "news",
+        "published_at": "2001-12-20"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_117",
+    "data_notes": "Fire marshals determined an overloaded power strip caused the accidental blaze; main cathedral structure survived. Exact address geocoded via US Census Geocoder.",
+    "year_built": null,
+    "church_name": "Cathedral of St. John the Divine",
+    "description": "On the morning of December 18, 2001, a five-alarm fire broke out in an office adjacent to the gift shop at the Cathedral of St. John the Divine in New York City, ravaging the unfinished north wing, destroying the gift shop, seriously damaging two 17th-century Italian tapestries, and causing heavy smoke and water damage to the nave. Fire marshals determined the blaze was caused by an overloaded power strip.",
+    "country_iso2": "US",
+    "denomination": "Episcopal",
+    "history_note": null,
+    "incident_date": "2001-12-18",
+    "incident_type": "fire",
+    "outcome_as_of": "2001-12-20",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -73.963712176,
+    "latitude": 40.803057724
+  }
+}

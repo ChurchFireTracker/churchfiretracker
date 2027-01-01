@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_550",
+    "city": "Tanta",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Gharbia",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4000",
+        "url": "https://apnews.com/article/88b8fef3a96e433c902a303cd5db928e",
+        "title": "Suicide bombers kill 44 at Palm Sunday services in Egypt",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Associated Press",
+        "archive_url": "http://web.archive.org/web/20240904231019/https://apnews.com/article/88b8fef3a96e433c902a303cd5db928e",
+        "source_type": "news",
+        "published_at": "2017-04-09"
+      },
+      {
+        "id": "src_4001",
+        "url": "https://www.cbc.ca/news/world/egypt-church-bombing-1.4062795",
+        "title": "Twin church bombings in Egypt kill more than 40",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "http://web.archive.org/web/20261119024648/https://www.cbc.ca/news/world/egypt-church-bombing-1.4062795",
+        "source_type": "news",
+        "published_at": "2017-04-09"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_550",
+    "data_notes": "Cause: confirmed_criminal based on Egyptian official statements identifying a suicide bombing and ISIS claim of responsibility. Severity: major_damage to interior during Palm Sunday service.",
+    "year_built": null,
+    "church_name": "St. George's Coptic Orthodox Church (Mar Girgis)",
+    "description": "An explosion tore through St. George's Coptic Orthodox Church in Tanta during Palm Sunday services. Officials reported the blast was caused by a suicide bomber, and the Islamic State group claimed responsibility.",
+    "country_iso2": "EG",
+    "denomination": "Coptic Orthodox",
+    "history_note": null,
+    "incident_date": "2017-04-09",
+    "incident_type": "explosion",
+    "outcome_as_of": "2017-04-09",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": 30.9982,
+    "latitude": 30.7916
+  }
+}

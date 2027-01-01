@@ -5,6 +5,16 @@
     "id": "inc_007",
     "city": "Imbaba",
     "cause": "accidental",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "The Guardian",
+      "height": null,
+      "license": null,
+      "image_url": "https://i.guim.co.uk/img/media/0b08ff210d59abcba912276a3997cd3f9968294d/0_132_1280_768/master/1280.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctYWdlLTIwMjIucG5n&enable=upscale&s=1d2d7887a55b4dcbd5869bbb0db73fe9",
+      "license_url": null,
+      "source_page_url": "https://www.theguardian.com/world/2022/aug/14/egypt-church-fire-giza"
+    },
     "region": "Giza",
     "outcome": "unknown",
     "sources": [

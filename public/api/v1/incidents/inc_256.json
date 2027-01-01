@@ -1,0 +1,74 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_256",
+    "city": "Gullspång",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "SVT Nyheter",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/2f93ba843f7e400a13c86112e65490896499522866cbeab7a04aa887efed39b6",
+      "license_url": null,
+      "source_page_url": "https://www.svt.se/nyheter/lokalt/vast/fran-arkivet-2001-nar-den-unika-sodra-rada-kyrka-totalforstordes-i-en-anlagd-brand"
+    },
+    "region": "Västra Götaland",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2013",
+        "url": "https://www.svt.se/nyheter/lokalt/vast/fran-arkivet-2001-nar-den-unika-sodra-rada-kyrka-totalforstordes-i-en-anlagd-brand",
+        "title": "Återblick: Unika Södra Råda kyrka – totalförstörd i anlagd brand 2001",
+        "language": "sv",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "location"
+        ],
+        "publisher": "SVT Nyheter",
+        "archive_url": "https://web.archive.org/web/20250115090023/https://www.svt.se/nyheter/lokalt/vast/fran-arkivet-2001-nar-den-unika-sodra-rada-kyrka-totalforstordes-i-en-anlagd-brand",
+        "source_type": "news",
+        "published_at": "2022-06-01"
+      },
+      {
+        "id": "src_2014",
+        "url": "https://www.expressen.se/gt/24-aringen-brande-ner-kyrkan-tva-ar-senare-knivmordade-han-5-aring-9/",
+        "title": "24-åringen brände ner kyrkan - två år senare knivmördade han 5-åring",
+        "language": "sv",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date"
+        ],
+        "publisher": "Expressen / GT",
+        "archive_url": "https://web.archive.org/web/20220602152613/https://www.expressen.se/gt/24-aringen-brande-ner-kyrkan-tva-ar-senare-knivmordade-han-5-aring-9/",
+        "source_type": "news",
+        "published_at": "2007-04-07"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_256",
+    "data_notes": "Outcome recorded as unknown because the linked retrospective articles confirm the perpetrator's responsibility without stating the formal verdict on the 2001 arson count separately. Coordinates from Wikidata (Q435812).",
+    "year_built": null,
+    "church_name": "Södra Råda Old Church (Södra Råda gamla kyrka)",
+    "description": "The medieval wooden Södra Råda Old Church near Gullspång was completely destroyed in an arson fire on the evening of 12 November 2001, destroying its preserved medieval interior paintings. A 24-year-old man was found to be responsible for setting the blaze.",
+    "country_iso2": "SE",
+    "denomination": "Church of Sweden",
+    "history_note": null,
+    "incident_date": "2001-11-12",
+    "incident_type": "fire",
+    "outcome_as_of": "2022-06-01",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 14.204011,
+    "latitude": 59.003917
+  }
+}

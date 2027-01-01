@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_416",
+    "city": "Herberton",
+    "cause": "undetermined",
+    "image": null,
+    "region": "Queensland",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3029",
+        "url": "https://www.abc.net.au/news/2022-11-25/heritage-church-herberton-destroyed-fire/101699948",
+        "title": "Heritage-listed Herberton church destroyed by fire in Far North Queensland",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "ABC News (Australia)",
+        "archive_url": "https://web.archive.org/web/20260722201958/https://www.abc.net.au/news/2022-11-25/heritage-church-herberton-destroyed-fire/101699948",
+        "source_type": "news",
+        "published_at": "2022-11-25"
+      },
+      {
+        "id": "src_3030",
+        "url": "https://mypolice.qld.gov.au/farnorth/2022/11/25/building-fire-in-herberton/",
+        "title": "Building fire in Herberton",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Queensland Police Service",
+        "archive_url": null,
+        "source_type": "police_fire_record",
+        "published_at": "2022-11-25"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_416",
+    "data_notes": "Cause: undetermined; Queensland Police declared a crime scene and fire authorities were investigating with no confirmed cause reported.",
+    "year_built": null,
+    "church_name": "Herberton Uniting Church",
+    "description": "A morning fire burned the heritage-listed, 130-year-old Herberton Uniting Church on Lilian Street in Far North Queensland to the ground. Queensland Police declared a crime scene and investigated the cause.",
+    "country_iso2": "AU",
+    "denomination": "Uniting Church",
+    "history_note": null,
+    "incident_date": "2022-11-25",
+    "incident_type": "fire",
+    "outcome_as_of": "2022-11-25",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 145.3869435,
+    "latitude": -17.3897835
+  }
+}

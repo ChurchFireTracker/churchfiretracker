@@ -1,0 +1,51 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_110",
+    "city": "Toronto",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Ontario",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_1010",
+        "url": "https://www.cbc.ca/news/canada/toronto/st-annes-church-fire-toronto-9.6990094",
+        "title": "St. Anne's Church fire being investigated as arson, police confirm",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "CBC News",
+        "archive_url": "https://web.archive.org/web/20260919172400/https://www.cbc.ca/news/canada/toronto/st-annes-church-fire-toronto-9.6990094",
+        "source_type": "news",
+        "published_at": "2025-11-24"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_110",
+    "data_notes": "Office of the Fire Marshal and Toronto police confirmed suspected arson investigation on 2025-11-24; no arrests reported as of that date. Approximate coordinates for Gladstone Ave near Dundas St W, Toronto.",
+    "year_built": 1908,
+    "church_name": "St. Anne's Anglican Church",
+    "description": "On June 9, 2024, a four-alarm fire gutted the historic St. Anne's Anglican Church on Gladstone Avenue in Toronto's Little Portugal neighborhood, destroying the building and most of its interior murals. In November 2025, Toronto police confirmed the Office of the Fire Marshal concluded its investigation and deemed the fire a suspected arson.",
+    "country_iso2": "CA",
+    "denomination": "Anglican",
+    "history_note": null,
+    "incident_date": "2024-06-09",
+    "incident_type": "fire",
+    "outcome_as_of": "2025-11-24",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:58.981209+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": -79.4307,
+    "latitude": 43.6502
+  }
+}

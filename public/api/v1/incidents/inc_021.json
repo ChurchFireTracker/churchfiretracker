@@ -5,6 +5,16 @@
     "id": "inc_021",
     "city": "Vancouver",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "True North",
+      "height": null,
+      "license": null,
+      "image_url": "https://static.tnc.news/media/2022/04/website-church.jpg",
+      "license_url": null,
+      "source_page_url": "https://tnc.news/2022/04/04/no-criminal-record-for-woman-who-vandalized-vancouver-church/"
+    },
     "region": "British Columbia",
     "outcome": "convicted",
     "sources": [

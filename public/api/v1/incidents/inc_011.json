@@ -5,6 +5,16 @@
     "id": "inc_011",
     "city": "Harleston",
     "cause": "accidental",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "BBC News",
+      "height": null,
+      "license": null,
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5be2/live/9ba9d170-9ef1-11f0-928c-71dbb8619e94.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.bbc.co.uk/news/articles/c5yk6deed47o"
+    },
     "region": "Norfolk",
     "outcome": "unknown",
     "sources": [

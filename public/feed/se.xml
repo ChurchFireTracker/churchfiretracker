@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Sweden</title>
+  <link href="https://churchfiretracker.com/feed/se.xml" rel="self"/>
+  <updated>2022-06-01T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/se.xml</id>
+  <entry>
+    <title>Södra Råda Old Church (Södra Råda gamla kyrka) (2001-11-12)</title>
+    <link href="https://churchfiretracker.com/incident/inc_256/"/>
+    <id>https://churchfiretracker.com/incident/inc_256/</id>
+    <updated>2022-06-01T00:00:00Z</updated>
+    <summary>The medieval wooden Södra Råda Old Church near Gullspång was completely destroyed in an arson fire on the evening of 12 November 2001, destroying its preserved medieval interior paintings. A 24-year-old man was found to be responsible for setting the blaze.</summary>
+  </entry>
+</feed>

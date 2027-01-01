@@ -5,6 +5,16 @@
     "id": "inc_018",
     "city": "Cairo",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Mada Masr",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.madamasr.com/wp-content/uploads/2016/12/060A8366.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.madamasr.com/en/2016/12/11/feature/politics/from-the-flood-of-fury-and-tears-what-happened-at-st-peter-and-st-paul-church/"
+    },
     "region": "Cairo",
     "outcome": "convicted",
     "sources": [

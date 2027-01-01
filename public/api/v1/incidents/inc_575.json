@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_575",
+    "city": "Sugnu",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Manipur",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4038",
+        "url": "https://www.ucanews.com/news/church-arson-reported-in-indias-strife-torn-manipur-state/101543",
+        "title": "Church arson reported in India's strife-torn Manipur state",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "UCA News",
+        "archive_url": "http://web.archive.org/web/20240520173526/https://www.ucanews.com/news/church-arson-reported-in-indias-strife-torn-manipur-state/101543",
+        "source_type": "news",
+        "published_at": "2023-06-05"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_575",
+    "data_notes": "Cause: suspected_criminal (reported as arson by Archdiocese of Imphal officials during Manipur violence). Severity: total_loss (reported burned down).",
+    "year_built": null,
+    "church_name": "St. Joseph Parish Church, Sugnu",
+    "description": "St. Joseph Parish Church in Sugnu township, Kakching district, Manipur, was set on fire and burned down along with its adjoining presbytery and boarding school during ethnic violence in the state, according to officials of the Archdiocese of Imphal.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2023-06-04",
+    "incident_type": "fire",
+    "outcome_as_of": "2023-06-05",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 93.8819,
+    "latitude": 24.2931
+  }
+}

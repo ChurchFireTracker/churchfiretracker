@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Malaysia</title>
+  <link href="https://churchfiretracker.com/feed/my.xml" rel="self"/>
+  <updated>2010-08-13T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/my.xml</id>
+  <entry>
+    <title>Metro Tabernacle Church, Desa Melawati (2010-01-08)</title>
+    <link href="https://churchfiretracker.com/incident/inc_585/"/>
+    <id>https://churchfiretracker.com/incident/inc_585/</id>
+    <updated>2010-08-13T00:00:00Z</updated>
+    <summary>Firebombs were thrown at the Metro Tabernacle Church in Kuala Lumpur during a series of attacks following a court ruling on non-Muslim use of the word 'Allah', destroying the church's ground-floor offices and causing extensive fire damage. Two brothers were later convicted of mischief by fire and sentenced to five years in prison.</summary>
+  </entry>
+</feed>

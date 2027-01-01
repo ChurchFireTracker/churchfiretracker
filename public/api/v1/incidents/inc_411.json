@@ -1,0 +1,66 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_411",
+    "city": "Caveat",
+    "cause": "undetermined",
+    "image": null,
+    "region": "Victoria",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_3023",
+        "url": "https://melbournecatholic.org/news/our-lady-of-seven-sorrows-church-ravaged-by-victorian-bushfires",
+        "title": "Our Lady of Seven Sorrows Church ravaged by Victorian bushfires",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Melbourne Catholic",
+        "archive_url": "https://web.archive.org/web/20260119233432/https://melbournecatholic.org/news/our-lady-of-seven-sorrows-church-ravaged-by-victorian-bushfires",
+        "source_type": "official_statement",
+        "published_at": "2026-01-14"
+      },
+      {
+        "id": "src_3024",
+        "url": "https://cathnews.com/2026/01/15/parish-mourns-loss-of-church-in-victoria-bushfires/",
+        "title": "Parish mourns loss of church in Victoria bushfires",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CathNews",
+        "archive_url": "https://web.archive.org/web/20260815013424/https://cathnews.com/2026/01/15/parish-mourns-loss-of-church-in-victoria-bushfires/",
+        "source_type": "news",
+        "published_at": "2026-01-15"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_411",
+    "data_notes": "Date precision: month because sources report destruction during the January 2026 Victorian bushfires prior to Jan 14 without confirming the exact day. Cause: undetermined because no official finding on the bushfire's ignition cause is cited.",
+    "year_built": null,
+    "church_name": "Our Lady of Seven Sorrows Catholic Church",
+    "description": "Our Lady of Seven Sorrows Catholic Church in Caveat, part of the Yea–Alexandra parish in Victoria, was destroyed during the January 2026 Victorian bushfires, leaving only the bell tower and crucifix standing.",
+    "country_iso2": "AU",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2026-01-01",
+    "incident_type": "fire",
+    "outcome_as_of": "2026-01-15",
+    "date_precision": "month",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:41.559529+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 145.4965244,
+    "latitude": -37.0583195
+  }
+}

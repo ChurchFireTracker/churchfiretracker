@@ -20,6 +20,7 @@ import { EvidenceBadge } from "./EvidenceBadge";
 import { CiteThisRecord } from "./CiteThisRecord";
 import { correctionUrl } from "@/lib/evidence";
 import { SourceFavicon } from "./SourceFavicon";
+import { ChurchPhoto } from "./ChurchPhoto";
 
 export function IncidentArticle({
   incident,
@@ -63,6 +64,7 @@ export function IncidentArticle({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <ChurchPhoto image={props.image} churchName={props.church_name} />
       <p className="detail-kicker">
         {formatIncidentDate(props.incident_date, props.date_precision)}
       </p>

@@ -587,6 +587,36 @@ button,
   line-height: 1;
 }
 
+.church-photo {
+  margin: 0 0 0.9rem;
+}
+
+.church-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #07080a;
+}
+
+.church-photo figcaption {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.church-photo-compact {
+  display: inline-block;
+  width: 2.4rem;
+  margin: 0 0.45rem 0 0;
+  vertical-align: middle;
+}
+
+.church-photo-compact img {
+  width: 2.4rem;
+  height: 1.35rem;
+  aspect-ratio: 16 / 9;
+}
+
 .detail-hero {
   height: 7.5rem;
   margin: -1.1rem -1.1rem 0.9rem;

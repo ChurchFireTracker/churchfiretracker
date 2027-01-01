@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_554",
+    "city": "Sohag",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Sohag",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4004",
+        "url": "https://www.cnn.com/2013/08/15/world/meast/egypt-church-attacks",
+        "title": "‘Horrible’: Christian churches across Egypt stormed, torched",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "CNN",
+        "archive_url": "http://web.archive.org/web/20260527032503/https://www.cnn.com/2013/08/15/world/meast/egypt-church-attacks/",
+        "source_type": "news",
+        "published_at": "2013-08-15"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_554",
+    "data_notes": "Cause: suspected_criminal (reported as set ablaze during coordinated wave of attacks). Severity: major_damage (borderline total_loss/major_damage; recorded conservatively as major_damage).",
+    "year_built": null,
+    "church_name": "St. George Church (Mar Girgis), Sohag",
+    "description": "St. George Church in Sohag was set ablaze during a wave of attacks on Christian churches across Egypt on August 14, 2013.",
+    "country_iso2": "EG",
+    "denomination": "Coptic Orthodox",
+    "history_note": null,
+    "incident_date": "2013-08-14",
+    "incident_type": "fire",
+    "outcome_as_of": "2013-08-15",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "city",
+    "longitude": 31.6948,
+    "latitude": 26.5569
+  }
+}

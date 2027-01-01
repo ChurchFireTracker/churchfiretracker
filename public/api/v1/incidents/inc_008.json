@@ -5,6 +5,16 @@
     "id": "inc_008",
     "city": "Iquique",
     "cause": "accidental",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "ACI Prensa (EWTN News)",
+      "height": null,
+      "license": null,
+      "image_url": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/iglesia-chile-incendio-08112024?f=auto",
+      "license_url": null,
+      "source_page_url": "https://www.aciprensa.com/noticias/108223/bomberos-incendio-de-iglesia-historica-en-chile-no-fue-intencional"
+    },
     "region": "Tarapacá",
     "outcome": "unknown",
     "sources": [

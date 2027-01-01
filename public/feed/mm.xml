@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Myanmar (Burma)</title>
+  <link href="https://churchfiretracker.com/feed/mm.xml" rel="self"/>
+  <updated>2023-01-17T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/mm.xml</id>
+  <entry>
+    <title>Assumption Church, Chan Thar (2023-01-15)</title>
+    <link href="https://churchfiretracker.com/incident/inc_587/"/>
+    <id>https://churchfiretracker.com/incident/inc_587/</id>
+    <updated>2023-01-17T00:00:00Z</updated>
+    <summary>The 129-year-old Assumption Church in Chan Thar village, Ye-U township, Sagaing region, was set ablaze and completely destroyed during a raid by Myanmar military troops and pro-military militia, according to local residents and church reports. Only the outer brick shell remained standing after the roof, interior pillars, and bells were destroyed.</summary>
+  </entry>
+</feed>

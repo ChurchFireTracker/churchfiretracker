@@ -1,0 +1,59 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_266",
+    "city": "Oloron-Sainte-Marie",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "franceinfo",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.franceinfo.fr/pictures/iXTjEVZmf9w7HueXCZE-CAn2iIE/0x866:4608x3456/1500x843/2019/11/04/phppM9wDz.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-du-cambriolage-de-la-cathedrale-d-oloron-sainte-marie_3687987.html"
+    },
+    "region": "Nouvelle-Aquitaine",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_2031",
+        "url": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-du-cambriolage-de-la-cathedrale-d-oloron-sainte-marie_3687987.html",
+        "title": "Ce que l'on sait du cambriolage à la voiture bélier de la cathédrale d'Oloron-Sainte-Marie",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "franceinfo",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2019-11-04"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_266",
+    "data_notes": "Ram-raid forced entry damaged the historic cathedral door and treasury display case. Coordinates from Wikidata (Q2310816).",
+    "year_built": null,
+    "church_name": "Cathédrale Sainte-Marie d'Oloron",
+    "description": "Overnight on 3–4 November 2019, burglars rammed a vehicle into the door of the UNESCO-listed Cathédrale Sainte-Marie in Oloron-Sainte-Marie, breaking into the cathedral and stealing liturgical objects from its treasury display case.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-11-04",
+    "incident_type": "break_in_theft",
+    "outcome_as_of": "2019-11-04",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": -0.616111,
+    "latitude": 43.187778
+  }
+}

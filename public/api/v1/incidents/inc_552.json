@@ -1,0 +1,67 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_552",
+    "city": "Alexandria",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Alexandria",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4002",
+        "url": "https://www.bbc.com/news/world-middle-east-12101748",
+        "title": "Egypt bomb kills 21 at Alexandria Coptic church",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20261127185933/https://www.bbc.com/news/world-middle-east-12101748",
+        "source_type": "news",
+        "published_at": "2011-01-01"
+      },
+      {
+        "id": "src_4003",
+        "url": "https://www.theguardian.com/world/2011/jan/01/egypt-bomb-kills-new-year-churchgoers",
+        "title": "Egypt bomb kills new year churchgoers",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Guardian",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2011-01-01"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_552",
+    "data_notes": "Cause: confirmed_criminal per Egyptian Interior Ministry statement identifying a suicide bomb attack.",
+    "year_built": null,
+    "church_name": "Al-Qiddissin (Saints) Coptic Orthodox Church",
+    "description": "A powerful explosion detonated outside Al-Qiddissin (Saints) Coptic Orthodox Church in Alexandria's Sidi Bishr district just after midnight following a New Year's Eve service, damaging the church facade and nearby vehicles. Egypt's Interior Ministry said the blast was likely carried out by a suicide bomber.",
+    "country_iso2": "EG",
+    "denomination": "Coptic Orthodox",
+    "history_note": null,
+    "incident_date": "2011-01-01",
+    "incident_type": "explosion",
+    "outcome_as_of": "2011-01-01",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:04.079997+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 29.9896,
+    "latitude": 31.2614
+  }
+}

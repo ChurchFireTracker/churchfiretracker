@@ -1,0 +1,68 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_585",
+    "city": "Kuala Lumpur",
+    "cause": "confirmed_criminal",
+    "image": null,
+    "region": "Kuala Lumpur",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_4049",
+        "url": "https://www.bbc.com/news/world-asia-pacific-10961282",
+        "title": "Malaysia men guilty in 'Allah' row church attack",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "BBC News",
+        "archive_url": "http://web.archive.org/web/20240604195508/https://www.bbc.com/news/world-asia-pacific-10961282",
+        "source_type": "news",
+        "published_at": "2010-08-13"
+      },
+      {
+        "id": "src_4050",
+        "url": "https://www.theguardian.com/world/2010/jan/08/malaysia-churches-firebomb-attack",
+        "title": "Malaysian churches attacked with firebombs",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "The Guardian",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2010-01-08"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_585",
+    "data_notes": "Cause: confirmed_criminal (court conviction for mischief by fire on August 13, 2010). Outcome: convicted (two brothers jailed 5 years).",
+    "year_built": null,
+    "church_name": "Metro Tabernacle Church, Desa Melawati",
+    "description": "Firebombs were thrown at the Metro Tabernacle Church in Kuala Lumpur during a series of attacks following a court ruling on non-Muslim use of the word 'Allah', destroying the church's ground-floor offices and causing extensive fire damage. Two brothers were later convicted of mischief by fire and sentenced to five years in prison.",
+    "country_iso2": "MY",
+    "denomination": "Assemblies of God",
+    "history_note": null,
+    "incident_date": "2010-01-08",
+    "incident_type": "fire",
+    "outcome_as_of": "2010-08-13",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:08:52.659393+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 101.7495,
+    "latitude": 3.2147
+  }
+}

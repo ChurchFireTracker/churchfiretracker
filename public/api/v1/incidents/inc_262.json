@@ -1,0 +1,75 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_262",
+    "city": "Lavaur",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "France 3 Occitanie",
+      "height": null,
+      "license": null,
+      "image_url": "https://france3-regions.franceinfo.fr/image/l4pxd_seN7439pyYCDljc3KPtLo/930x620/regions/2020/06/09/5edf7bbe8863a_incendie_cath-4077659.jpg",
+      "license_url": null,
+      "source_page_url": "https://france3-regions.franceinfo.fr/occitanie/tarn/albi/debut-incendie-eglise-lavaur-tarn-1619877.html"
+    },
+    "region": "Occitanie",
+    "outcome": "charged",
+    "sources": [
+      {
+        "id": "src_2024",
+        "url": "https://france3-regions.franceinfo.fr/occitanie/tarn/albi/debut-incendie-eglise-lavaur-tarn-1619877.html",
+        "title": "Début d'incendie dans une église de Lavaur dans le Tarn",
+        "language": "fr",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "France 3 Occitanie",
+        "archive_url": "https://web.archive.org/web/20250711062226/https://france3-regions.franceinfo.fr/occitanie/tarn/albi/debut-incendie-eglise-lavaur-tarn-1619877.html",
+        "source_type": "news",
+        "published_at": "2019-02-06"
+      },
+      {
+        "id": "src_2025",
+        "url": "https://www.ladepeche.fr/2019/02/08/tarn-un-lyceen-de-17-ans-avoue-etre-lauteur-des-actes-de-vandalisme-a-la-cathedrale-de-lavaur,8002817.php",
+        "title": "Cathédrale de Lavaur profanée : deux adolescents convoqués devant le juge des enfants",
+        "language": "fr",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "La Dépêche du Midi",
+        "archive_url": "https://web.archive.org/web/20250109121918/https://www.ladepeche.fr/2019/02/08/tarn-un-lyceen-de-17-ans-avoue-etre-lauteur-des-actes-de-vandalisme-a-la-cathedrale-de-lavaur,8002817.php",
+        "source_type": "news",
+        "published_at": "2019-02-08"
+      }
+    ],
+    "severity": "minor_damage",
+    "church_id": "ch_262",
+    "data_notes": "Fire was contained early after being discovered by a parish employee; recorded as minor_damage. Two juveniles were summoned before the juge des enfants. Coordinates from Wikidata (Q1349239).",
+    "year_built": null,
+    "church_name": "Cathédrale Saint-Alain de Lavaur",
+    "description": "An arson fire and vandalism occurred inside Cathédrale Saint-Alain in Lavaur on 5 February 2019, starting in one of the cathedral's chapels. A 17-year-old student turned himself in to gendarmes and confessed, and two teenagers were summoned before the juvenile court.",
+    "country_iso2": "FR",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2019-02-05",
+    "incident_type": "fire",
+    "outcome_as_of": "2019-02-08",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:05:59.978136+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 1.82186111,
+    "latitude": 43.69922222
+  }
+}

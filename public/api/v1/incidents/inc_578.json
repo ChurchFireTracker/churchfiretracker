@@ -1,0 +1,50 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_578",
+    "city": "Mangalore",
+    "cause": "suspected_criminal",
+    "image": null,
+    "region": "Karnataka",
+    "outcome": "unknown",
+    "sources": [
+      {
+        "id": "src_4041",
+        "url": "https://www.asianews.it/en/south-asia/india/karnataka-20-churches-attacked-christians-accuse-police-of-inaction",
+        "title": "Karnataka: 20 churches attacked, Christians accuse police of inaction",
+        "language": "en",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "AsiaNews",
+        "archive_url": "http://web.archive.org/web/20260923012829/https://www.asianews.it/en/south-asia/india/karnataka-20-churches-attacked-christians-accuse-police-of-inaction",
+        "source_type": "news",
+        "published_at": "2008-09-15"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_578",
+    "data_notes": "Part of the September 2008 Karnataka church attacks. Cause: suspected_criminal (mob vandalism). Severity: major_damage (windows, furniture, and interior items destroyed).",
+    "year_built": null,
+    "church_name": "Church of St. Sebastian, Permannur",
+    "description": "Demonstrators attacked the Church of St. Sebastian in Permannur near Mangalore during a wave of attacks on churches across Karnataka, destroying windows, furniture, and interior items.",
+    "country_iso2": "IN",
+    "denomination": "Roman Catholic",
+    "history_note": null,
+    "incident_date": "2008-09-14",
+    "incident_type": "vandalism",
+    "outcome_as_of": "2008-09-15",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:07:18.897695+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 74.8639,
+    "latitude": 12.8152
+  }
+}

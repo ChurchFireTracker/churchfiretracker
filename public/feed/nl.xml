@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Netherlands</title>
+  <link href="https://churchfiretracker.com/feed/nl.xml" rel="self"/>
+  <updated>2026-08-25T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/nl.xml</id>
+  <entry>
+    <title>Vondelkerk (2026-01-01)</title>
+    <link href="https://churchfiretracker.com/incident/inc_258/"/>
+    <id>https://churchfiretracker.com/incident/inc_258/</id>
+    <updated>2026-08-25T00:00:00Z</updated>
+    <summary>A major fire on New Year's Eve into 1 January 2026 largely destroyed the monumental Vondelkerk in Amsterdam, causing its tower to collapse into the building. In August 2026, Dutch police said the investigation had ended without establishing arson or fireworks as the cause.</summary>
+  </entry>
+  <entry>
+    <title>Sint-Urbanuskerk (2018-09-15)</title>
+    <link href="https://churchfiretracker.com/incident/inc_259/"/>
+    <id>https://churchfiretracker.com/incident/inc_259/</id>
+    <updated>2018-09-16T00:00:00Z</updated>
+    <summary>A large fire broke out on the evening of 15 September 2018 at the Sint-Urbanuskerk in Amstelveen's Bovenkerk district, destroying the church's nave, roof, and newly restored historic organ. Firefighters saved the 65-metre bell tower.</summary>
+  </entry>
+</feed>

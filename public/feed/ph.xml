@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ChurchFireTracker incidents in Philippines</title>
   <link href="https://churchfiretracker.com/feed/ph.xml" rel="self"/>
-  <updated>2019-02-06T00:00:00Z</updated>
+  <updated>2020-07-13T00:00:00Z</updated>
   <id>https://churchfiretracker.com/feed/ph.xml</id>
+  <entry>
+    <title>Santo Niño de Pandacan Parish Church (2020-07-10)</title>
+    <link href="https://churchfiretracker.com/incident/inc_586/"/>
+    <id>https://churchfiretracker.com/incident/inc_586/</id>
+    <updated>2020-07-13T00:00:00Z</updated>
+    <summary>A fire broke out on the second floor of the centuries-old Santo Niño de Pandacan Parish Church in Manila on July 10, 2020, gutting the church's wooden interior and destroying its 400-year-old statue of the Child Jesus along with historic religious artifacts.</summary>
+  </entry>
   <entry>
     <title>Cathedral of Our Lady of Mount Carmel (Jolo Cathedral) (2019-01-27)</title>
     <link href="https://churchfiretracker.com/incident/inc_017/"/>

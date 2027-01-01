@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ChurchFireTracker incidents in Norway</title>
+  <link href="https://churchfiretracker.com/feed/no.xml" rel="self"/>
+  <updated>2021-09-21T00:00:00Z</updated>
+  <id>https://churchfiretracker.com/feed/no.xml</id>
+  <entry>
+    <title>Dombås Church (Dombås kirke) (2020-02-20)</title>
+    <link href="https://churchfiretracker.com/incident/inc_254/"/>
+    <id>https://churchfiretracker.com/incident/inc_254/</id>
+    <updated>2021-09-21T00:00:00Z</updated>
+    <summary>Dombås Church was badly damaged in an arson attack in 2020, leaving the church closed for four years before reopening after reconstruction. A 29-year-old man who admitted setting the fire was initially sentenced to prison and on appeal in September 2021 was sentenced to compulsory psychiatric care.</summary>
+  </entry>
+  <entry>
+    <title>Østre Porsgrunn Church (Østre Porsgrunn kirke) (2011-04-11)</title>
+    <link href="https://churchfiretracker.com/incident/inc_255/"/>
+    <id>https://churchfiretracker.com/incident/inc_255/</id>
+    <updated>2013-03-01T00:00:00Z</updated>
+    <summary>The historic 250-year-old Østre Porsgrunn Church burned to the ground overnight on 11 April 2011, with its tower collapsing and none of its contents saved. In March 2013, two men aged 19 and 20 were sentenced to four years and three and a half years in prison for setting the fire.</summary>
+  </entry>
+</feed>

@@ -5,6 +5,16 @@
     "id": "inc_004",
     "city": "New York City",
     "cause": "accidental",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "NBC New York",
+      "height": null,
+      "license": null,
+      "image_url": "https://media.nbcnewyork.com/2020/12/AP_20340554990429.jpg?quality=85&#038;strip=all&#038;resize=1200%2C675",
+      "license_url": null,
+      "source_page_url": "https://www.nbcnewyork.com/news/local/electrical-wiring-blamed-for-sparking-6-alarm-east-village-church-fire-fdny-says/2776858/"
+    },
     "region": "New York",
     "outcome": "unknown",
     "sources": [

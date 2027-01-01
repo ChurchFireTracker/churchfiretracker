@@ -1,0 +1,91 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_405",
+    "city": "Padre Las Casas",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Cooperativa",
+      "height": null,
+      "license": null,
+      "image_url": "https://www.cooperativa.cl/noticias/site/artic/20180427/imag/foto_0000000120180427123902.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.cooperativa.cl/noticias/pais/judicial/tribunal-condeno-a-hermanos-trangol-a-10-anos-de-carcel-por-incendio-a/2018-04-27/123902.html"
+    },
+    "region": "La Araucanía",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_3010",
+        "url": "https://www.cooperativa.cl/noticias/pais/judicial/tribunal-condeno-a-hermanos-trangol-a-10-anos-de-carcel-por-incendio-a/2018-04-27/123902.html",
+        "title": "Tribunal condenó a hermanos Trangol a 10 años de cárcel por incendio a iglesia evangélica",
+        "language": "es",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "Cooperativa",
+        "archive_url": "https://web.archive.org/web/20180506062627/https://www.cooperativa.cl/noticias/pais/judicial/tribunal-condeno-a-hermanos-trangol-a-10-anos-de-carcel-por-incendio-a/2018-04-27/123902.html",
+        "source_type": "news",
+        "published_at": "2018-04-27"
+      },
+      {
+        "id": "src_3011",
+        "url": "https://www.latercera.com/nacional/noticia/caso-iglesia-corte-apelaciones-temuco-confirmo-condena-hermanos-trangol/272435/",
+        "title": "Caso Iglesia: Corte de Apelaciones de Temuco confirmó condena contra hermanos Trangol",
+        "language": "es",
+        "supports": [
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "La Tercera",
+        "archive_url": "https://web.archive.org/web/20220118013310/https://www.latercera.com/nacional/noticia/caso-iglesia-corte-apelaciones-temuco-confirmo-condena-hermanos-trangol/272435/",
+        "source_type": "news",
+        "published_at": "2018-08-07"
+      },
+      {
+        "id": "src_3012",
+        "url": "https://www.cooperativa.cl/noticias/pais/region-de-la-araucania/comuneros-condenados-por-quema-de-iglesia-cumpliran-su-pena-con-arresto/2021-10-15/105147.html",
+        "title": "Comuneros condenados por quema de iglesia cumplirán su pena con arresto domiciliario",
+        "language": "es",
+        "supports": [
+          "description",
+          "outcome",
+          "location"
+        ],
+        "publisher": "Cooperativa",
+        "archive_url": "https://web.archive.org/web/20211205164140/https://www.cooperativa.cl/noticias/pais/region-de-la-araucania/comuneros-condenados-por-quema-de-iglesia-cumpliran-su-pena-con-arresto/2021-10-15/105147.html",
+        "source_type": "news",
+        "published_at": "2021-10-15"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_405",
+    "data_notes": "Date precision: year because cited court-verdict reports specify 2016 without printing the exact day. Cause: confirmed_criminal based on final arson convictions upheld by the Temuco Court of Appeals. Severity: major_damage (conservative; sources describe burning of the church without detailing structural remains). Outcome: convicted; in October 2021 the convicts were granted house arrest.",
+    "year_built": null,
+    "church_name": "Iglesia Evangélica del Sector Niágara",
+    "description": "An evangelical church in the Niágara sector of Padre Las Casas was burned during a religious service in 2016. The Temuco Oral Criminal Court convicted two brothers, Pablo and Benito Trangol Galindo, of arson and sentenced them to 10 years and one day in prison, a verdict upheld on appeal.",
+    "country_iso2": "CL",
+    "denomination": "Evangelical",
+    "history_note": null,
+    "incident_date": "2016-01-01",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-10-15",
+    "date_precision": "year",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:37.479505+00:00",
+    "history_source_id": null,
+    "location_precision": "approximate",
+    "longitude": -72.5878111,
+    "latitude": -38.7712388
+  }
+}

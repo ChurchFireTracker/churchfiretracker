@@ -1,0 +1,74 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_252",
+    "city": "Joensuu",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Yle",
+      "height": null,
+      "license": null,
+      "image_url": "https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/13-3-10418708",
+      "license_url": null,
+      "source_page_url": "https://yle.fi/a/3-10418870"
+    },
+    "region": "North Karelia",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_2005",
+        "url": "https://yle.fi/a/3-10418870",
+        "title": "Eastern Finland church burns to the ground, police suspect arson",
+        "language": "en",
+        "supports": [
+          "description",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "Yle",
+        "archive_url": "https://web.archive.org/web/20260830145454/https://yle.fi/a/3-10418870",
+        "source_type": "news",
+        "published_at": "2018-09-23"
+      },
+      {
+        "id": "src_2006",
+        "url": "https://yle.fi/a/3-10623773",
+        "title": "Kiihtelysvaaran kirkonpolttaja valittaa tuomiostaan: haluaa lyhyempää vankeusrangaistusta ja korvauksia pienemmiksi",
+        "language": "fi",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "outcome"
+        ],
+        "publisher": "Yle",
+        "archive_url": null,
+        "source_type": "news",
+        "published_at": "2019-01-31"
+      }
+    ],
+    "severity": "total_loss",
+    "church_id": "ch_252",
+    "data_notes": "Defendant indicated intent to appeal sentence length and damages in January 2019. Coordinates from Wikidata (Q19818300).",
+    "year_built": null,
+    "church_name": "Kiihtelysvaara Church (Kiihtelysvaaran kirkko)",
+    "description": "The 18th-century wooden Kiihtelysvaara Church in Joensuu burned to the ground in an arson attack. In January 2019, the North Karelia District Court sentenced a 30-year-old local man to two years and eight months in prison for aggravated criminal damage and ordered nearly €3 million in damages.",
+    "country_iso2": "FI",
+    "denomination": "Evangelical Lutheran",
+    "history_note": null,
+    "incident_date": "2018-09-23",
+    "incident_type": "fire",
+    "outcome_as_of": "2019-01-31",
+    "date_precision": "day",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 30.25212,
+    "latitude": 62.493888056
+  }
+}

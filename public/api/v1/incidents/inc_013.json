@@ -5,6 +5,16 @@
     "id": "inc_013",
     "city": "Surrey",
     "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "Chilliwack Progress (Surrey Now-Leader)",
+      "height": null,
+      "license": null,
+      "image_url": "https://theprogress.com/wp-content/uploads/sites/3/2022/04/28739216_web1_220414-SUL-ChurchArsonCourt-fire_1.jpg?w=1024",
+      "license_url": null,
+      "source_page_url": "https://theprogress.com/2022/04/08/surrey-church-arsonist-sentenced-to-four-years-in-prison/"
+    },
     "region": "British Columbia",
     "outcome": "convicted",
     "sources": [

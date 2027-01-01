@@ -1,0 +1,76 @@
+{
+  "license": "CC BY 4.0",
+  "attribution": "ChurchFireTracker, https://churchfiretracker.com",
+  "incident": {
+    "id": "inc_254",
+    "city": "Dombås",
+    "cause": "confirmed_criminal",
+    "image": {
+      "kind": "article_preview",
+      "width": null,
+      "credit": "NRK",
+      "height": null,
+      "license": null,
+      "image_url": "https://gfx.nrk.no/FD9hILFZjw7AQfPXXj3jawfdYbH263PqtzJR-JttUrng.jpg",
+      "license_url": null,
+      "source_page_url": "https://www.nrk.no/innlandet/domt-til-tvungent-psykisk-helsevern-etter-kirkebrann-pa-dombas-1.15659731"
+    },
+    "region": "Innlandet",
+    "outcome": "convicted",
+    "sources": [
+      {
+        "id": "src_2009",
+        "url": "https://www.nrk.no/innlandet/domt-til-tvungent-psykisk-helsevern-etter-kirkebrann-pa-dombas-1.15659731",
+        "title": "Dømt til tvungent psykisk helsevern etter kirkebrann på Dombås",
+        "language": "no",
+        "supports": [
+          "description",
+          "cause",
+          "outcome",
+          "date",
+          "location"
+        ],
+        "publisher": "NRK",
+        "archive_url": "https://web.archive.org/web/20241126135219/https://www.nrk.no/innlandet/domt-til-tvungent-psykisk-helsevern-etter-kirkebrann-pa-dombas-1.15659731",
+        "source_type": "news",
+        "published_at": "2021-09-21"
+      },
+      {
+        "id": "src_2010",
+        "url": "https://www.nrk.no/innlandet/dombas-kirke-blir-na-gjenapnet-etter-a-ha-vaert-stengt-i-fire-ar-pa-grunn-av-brannstiftelse-1.16850446",
+        "title": "Dombås kirke åpnet igjen – fire år etter brannstiftelse",
+        "language": "no",
+        "supports": [
+          "description",
+          "cause",
+          "severity",
+          "date",
+          "location"
+        ],
+        "publisher": "NRK",
+        "archive_url": "https://web.archive.org/web/20241204141149/https://www.nrk.no/innlandet/dombas-kirke-blir-na-gjenapnet-etter-a-ha-vaert-stengt-i-fire-ar-pa-grunn-av-brannstiftelse-1.16850446",
+        "source_type": "news",
+        "published_at": "2024-04-19"
+      }
+    ],
+    "severity": "major_damage",
+    "church_id": "ch_254",
+    "data_notes": "Date precision set to year because the two linked NRK follow-up reports state the year 2020 without the exact day. On appeal, Eidsivating Court of Appeal ordered compulsory psychiatric care (tvungent psykisk helsevern). Coordinates from Wikidata (Q12335081).",
+    "year_built": null,
+    "church_name": "Dombås Church (Dombås kirke)",
+    "description": "Dombås Church was badly damaged in an arson attack in 2020, leaving the church closed for four years before reopening after reconstruction. A 29-year-old man who admitted setting the fire was initially sentenced to prison and on appeal in September 2021 was sentenced to compulsory psychiatric care.",
+    "country_iso2": "NO",
+    "denomination": "Church of Norway",
+    "history_note": null,
+    "incident_date": "2020-02-20",
+    "incident_type": "fire",
+    "outcome_as_of": "2021-09-21",
+    "date_precision": "year",
+    "year_built_note": null,
+    "last_verified_at": "2027-01-01T12:04:08.791262+00:00",
+    "history_source_id": null,
+    "location_precision": "exact",
+    "longitude": 9.12459722,
+    "latitude": 62.07500556
+  }
+}
