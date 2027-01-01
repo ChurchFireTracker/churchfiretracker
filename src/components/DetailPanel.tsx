@@ -1,0 +1,132 @@
+"use client";
+
+import { countryName } from "@/lib/countries";
+import { formatAsOfDate, formatIncidentDate, formatLocation } from "@/lib/format";
+import {
+  CAUSE_LABELS,
+  LOCATION_PRECISION_LABELS,
+  OUTCOME_LABELS,
+  SEVERITY_LABELS,
+  SOURCE_TYPE_LABELS,
+  SUPPORT_LABELS,
+} from "@/lib/labels";
+import { hasHistory } from "@/lib/validate";
+import type { IncidentFeature } from "@/lib/types";
+
+type Props = {
+  incident: IncidentFeature;
+  onClose: () => void;
+};
+
+export function DetailPanel({ incident, onClose }: Props) {
+  const props = incident.properties;
+  const location = formatLocation({
+    city: props.city,
+    region: props.region,
+    country: countryName(props.country_iso2),
+  });
+  const asOf = formatAsOfDate(props.outcome_as_of);
+
+  return (
+    <aside className="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button type="button" className="icon-button" onClick={onClose}>
+        Close
+      </button>
+      <h2 id="detail-title">{props.church_name}</h2>
+      <p>{location}</p>
+      <p className="muted">{LOCATION_PRECISION_LABELS[props.location_precision]}</p>
+      {props.location_precision !== "exact" ? (
+        <p>
+          The marker is placed at a {props.location_precision === "city" ? "city" : "approximate"}{" "}
+          coordinate, not a confirmed building location.
+        </p>
+      ) : null}
+
+      <dl className="meta-list">
+        <div>
+          <dt>Incident date</dt>
+          <dd>
+            {formatIncidentDate(props.incident_date, props.date_precision)}
+            {props.date_precision !== "day" ? ` (${props.date_precision} precision)` : ""}
+          </dd>
+        </div>
+        <div>
+          <dt>Cause</dt>
+          <dd>{CAUSE_LABELS[props.cause]}</dd>
+        </div>
+        <div>
+          <dt>Severity</dt>
+          <dd>{SEVERITY_LABELS[props.severity]}</dd>
+        </div>
+        <div>
+          <dt>Investigation outcome</dt>
+          <dd>
+            {OUTCOME_LABELS[props.outcome]}
+            {asOf ? ` as of ${asOf}` : ""}
+          </dd>
+        </div>
+      </dl>
+
+      <section>
+        <h3>Description</h3>
+        <p>{props.description}</p>
+      </section>
+
+      {props.data_notes ? (
+        <section className="notes">
+          <h3>Data notes</h3>
+          <p>{props.data_notes}</p>
+        </section>
+      ) : null}
+
+      {hasHistory(incident) ? (
+        <section className="history">
+          <h3>Church history</h3>
+          {props.year_built ? <p>Year built: {props.year_built}</p> : null}
+          {props.year_built_note ? <p>{props.year_built_note}</p> : null}
+          {props.history_note ? <p>{props.history_note}</p> : null}
+        </section>
+      ) : null}
+
+      <section className="sources">
+        <h3>Sources</h3>
+        {props.sources.length === 0 ? (
+          <p>No sources are attached to this published record.</p>
+        ) : (
+          <ol>
+            {props.sources.map((source) => (
+              <li key={source.id} className="source-card">
+                <p>
+                  <strong>{source.publisher}</strong>
+                </p>
+                <p>
+                  <a href={source.url} rel="noreferrer" target="_blank">
+                    {source.title}
+                  </a>
+                </p>
+                <p>
+                  {SOURCE_TYPE_LABELS[source.source_type]}
+                  {source.published_at
+                    ? ` · ${formatIncidentDate(source.published_at, "day")}`
+                    : ""}
+                  {source.language ? ` · ${source.language}` : ""}
+                </p>
+                {source.archive_url ? (
+                  <p>
+                    <a href={source.archive_url} rel="noreferrer" target="_blank">
+                      Archive copy
+                    </a>
+                  </p>
+                ) : null}
+                <p>
+                  Supports:{" "}
+                  {source.supports.map((field) => SUPPORT_LABELS[field] ?? field).join(", ")}
+                </p>
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+    </aside>
+  );
+}
