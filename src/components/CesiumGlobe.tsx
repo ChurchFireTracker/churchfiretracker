@@ -138,7 +138,7 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
           viewer.scene.skyAtmosphere.brightnessShift = -0.35;
         }
         viewer.scene.globe.show = true;
-        viewer.imageryLayers.addImageryProvider(
+        const gridLayer = viewer.imageryLayers.addImageryProvider(
           new Cesium.GridImageryProvider({
             color: Cesium.Color.fromCssColorString("rgba(183, 189, 199, 0.12)"),
             glowColor: Cesium.Color.TRANSPARENT,
@@ -147,7 +147,58 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
             cells: 8,
           }),
         );
-        viewer.cesiumWidget.creditContainer.setAttribute("aria-hidden", "true");
+
+        let detailLayer: InstanceType<CesiumModule["ImageryLayer"]> | null = null;
+        let labelLayer: InstanceType<CesiumModule["ImageryLayer"]> | null = null;
+        try {
+          const detailBase = await Cesium.ArcGisMapServerImageryProvider.fromUrl(
+            "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer",
+            { enablePickFeatures: false },
+          );
+          const detailLabels = await Cesium.ArcGisMapServerImageryProvider.fromUrl(
+            "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer",
+            { enablePickFeatures: false },
+          );
+          if (cancelled) {
+            viewer.destroy();
+            return;
+          }
+          detailLayer = viewer.imageryLayers.addImageryProvider(detailBase);
+          labelLayer = viewer.imageryLayers.addImageryProvider(detailLabels);
+          detailLayer.show = false;
+          labelLayer.show = false;
+        } catch {
+          detailLayer = null;
+          labelLayer = null;
+        }
+
+        const updateBasemap = () => {
+          if (viewer.isDestroyed()) return;
+          const height = viewer.camera.positionCartographic.height;
+          const detailAlpha =
+            height >= 9_000_000 ? 0 : height <= 3_500_000 ? 1 : (9_000_000 - height) / 5_500_000;
+          const labelAlpha =
+            height >= 2_200_000 ? 0 : height <= 700_000 ? 1 : (2_200_000 - height) / 1_500_000;
+          if (detailLayer) {
+            detailLayer.show = detailAlpha > 0.02;
+            detailLayer.alpha = detailAlpha;
+          }
+          if (labelLayer) {
+            labelLayer.show = labelAlpha > 0.02;
+            labelLayer.alpha = labelAlpha;
+          }
+          gridLayer.alpha = 1 - detailAlpha * 0.85;
+          viewer.scene.requestRender();
+        };
+        viewer.camera.changed.addEventListener(updateBasemap);
+        viewer.camera.moveEnd.addEventListener(updateBasemap);
+        updateBasemap();
+
+        viewer.cesiumWidget.creditContainer.removeAttribute("aria-hidden");
+        viewer.cesiumWidget.creditContainer.setAttribute(
+          "aria-label",
+          "Map data: Esri, HERE, Garmin, OpenStreetMap contributors, and the GIS user community",
+        );
         viewer.camera.setView({
           destination: Cesium.Cartesian3.fromDegrees(-20, 18, 16_500_000),
         });
@@ -395,12 +446,23 @@ function CesiumGlobeInner({ incidents, selectedId, onSelect, onHover, onReady, o
   }, [selectedId, incidents, ready]);
 
   return (
-    <div
-      ref={containerRef}
-      className={`cesium-host${ready ? " is-ready" : ""}`}
-      role="application"
-      aria-label="Interactive globe of published church damage incidents"
-    />
+    <div className={`cesium-host${ready ? " is-ready" : ""}`}>
+      <div
+        ref={containerRef}
+        className="cesium-canvas"
+        role="application"
+        aria-label="Interactive globe of published church damage incidents"
+      />
+      {ready ? (
+        <p className="map-credit">
+          Map: Esri, HERE, Garmin, ©{" "}
+          <a href="https://www.openstreetmap.org/copyright" rel="noreferrer" target="_blank">
+            OpenStreetMap
+          </a>{" "}
+          contributors, and the GIS user community. Powered by Esri.
+        </p>
+      ) : null}
+    </div>
   );
 }
 
